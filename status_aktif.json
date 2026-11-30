@@ -1,6 +1,6 @@
 {
  "versi": 3,
- "data_sampai": "2026-11-27",
+ "data_sampai": "2026-11-30",
  "metode": "semua_sinyal_siap",
  "tanggal_regime": "sinyal",
  "preset": {
@@ -14,6 +14,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 195,
    "r6": -0.005279276645336388,
    "stress6": -0.3173503206252505,
@@ -54,6 +68,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 31,
    "r6": 0.08201685860502785,
    "stress6": -0.20834550498528406,
@@ -94,6 +122,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 422,
    "r6": 0.22208021725266489,
    "stress6": 0.11964775917541137,
@@ -134,6 +176,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "suara": [
     false,
     false,
@@ -154,6 +210,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "suara": [
     false,
     false,
@@ -174,6 +244,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 51,
    "r6": -0.15524550543473148,
    "stress6": -0.4037609966179073,
@@ -214,6 +298,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 24,
    "r6": 0.41948845392686923,
    "stress6": 0.07550628230657598,
@@ -254,6 +352,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 207,
    "r6": -0.2054315618151808,
    "stress6": -0.325961128028016,
@@ -294,6 +406,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 116,
    "r6": 0.13766022149954146,
    "stress6": -0.18068981522668912,
@@ -334,6 +460,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 116,
    "r6": 0.13766022149954146,
    "stress6": -0.18068981522668912,
@@ -374,6 +514,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 71,
    "r6": -0.14400830463255332,
    "stress6": -0.2935885144502713,
@@ -414,6 +568,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 90,
    "r6": -0.14085709674031738,
    "stress6": -0.28372213687336045,
@@ -454,6 +622,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 71,
    "r6": -0.14400830463255332,
    "stress6": -0.2935885144502713,
@@ -484,7 +666,7 @@
    "aktif": false,
    "duplikat_dengan": null
   },
-  "o_ma50_ftt_vol_normal_7ccfe42a": {
+  "o_ma50_ftt_vol_normal": {
    "jenis": "varian",
    "akar": "b_ftt",
    "profil_keluar": "b_ftt",
@@ -494,70 +676,44 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 61,
-   "r6": -0.1786500180962204,
-   "stress6": -0.31657420430334254,
-   "stress_pf6": 0.62,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 77,
+   "r6": -0.10539023225831845,
+   "stress6": -0.24313442449335357,
+   "stress_pf6": 0.73,
    "n6_12": 0,
    "r6_12": null,
    "stress6_12": null,
    "stress_pf6_12": null,
-   "n12_24": 75,
-   "r12_24": 0.40957252314605885,
-   "stress12_24": 0.28393949192881235,
-   "stress_pf12_24": 1.94,
-   "n12": 61,
-   "r12": -0.1786500180962204,
-   "stress12": -0.31657420430334254,
-   "stress_pf12": 0.62,
-   "n24": 136,
-   "r24": 0.14573741273591895,
-   "stress24": 0.014591437001154658,
-   "stress_pf24": 1.29,
+   "n12_24": 61,
+   "r12_24": 0.3288830364039819,
+   "stress12_24": 0.19802697010771234,
+   "stress_pf12_24": 1.56,
+   "n12": 77,
+   "r12": -0.10539023225831845,
+   "stress12": -0.24313442449335357,
+   "stress_pf12": 0.73,
+   "n24": 138,
+   "r24": 0.086571140121394,
+   "stress24": -0.04812830079288238,
+   "stress_pf24": 1.04,
    "suara": [
     false,
     false,
     true,
-    false
-   ],
-   "jumlah_suara": 1,
-   "aktif": false,
-   "duplikat_dengan": null
-  },
-  "o_pocket_pivot_breadth_lebar": {
-   "jenis": "varian",
-   "akar": "b_aseng",
-   "profil_keluar": "b_aseng",
-   "basis": "p_pocket_pivot",
-   "independen": false,
-   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
-   "pernah_aktif": false,
-   "n_forward": 0,
-   "r_forward": null,
-   "n6": 134,
-   "r6": 0.22579579215128712,
-   "stress6": 0.09299682985910407,
-   "stress_pf6": 1.2,
-   "n6_12": 266,
-   "r6_12": -0.25145973001597083,
-   "stress6_12": -0.35268236213807935,
-   "stress_pf6_12": 0.49,
-   "n12_24": 422,
-   "r12_24": 0.11105729842236738,
-   "stress12_24": -0.018834048456062423,
-   "stress_pf12_24": 1.38,
-   "n12": 400,
-   "r12": -0.09157913008993943,
-   "stress12": -0.20337983281902272,
-   "stress_pf12": 0.61,
-   "n24": 822,
-   "r24": 0.012450763866500198,
-   "stress24": -0.10863734984923044,
-   "stress_pf24": 0.94,
-   "suara": [
-    true,
-    false,
-    false,
     false
    ],
    "jumlah_suara": 1,
@@ -574,6 +730,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 60,
    "r6": -0.006510520484019648,
    "stress6": -0.18700724393546533,
@@ -604,7 +774,61 @@
    "aktif": false,
    "duplikat_dengan": null
   },
-  "o_golden_cross_dasar_samping": {
+  "o_pocket_pivot_breadth_lebar": {
+   "jenis": "varian",
+   "akar": "b_aseng",
+   "profil_keluar": "b_aseng",
+   "basis": "p_pocket_pivot",
+   "independen": false,
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+   "pernah_aktif": false,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 134,
+   "r6": 0.22579579215128712,
+   "stress6": 0.09299682985910407,
+   "stress_pf6": 1.2,
+   "n6_12": 266,
+   "r6_12": -0.25145973001597083,
+   "stress6_12": -0.35268236213807935,
+   "stress_pf6_12": 0.49,
+   "n12_24": 422,
+   "r12_24": 0.11105729842236738,
+   "stress12_24": -0.018834048456062423,
+   "stress_pf12_24": 1.38,
+   "n12": 400,
+   "r12": -0.09157913008993943,
+   "stress12": -0.20337983281902272,
+   "stress_pf12": 0.61,
+   "n24": 822,
+   "r24": 0.012450763866500198,
+   "stress24": -0.10863734984923044,
+   "stress_pf24": 0.94,
+   "suara": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "jumlah_suara": 1,
+   "aktif": false,
+   "duplikat_dengan": null
+  },
+  "o_golden_cross_dasar_samping_40588e98": {
    "jenis": "varian",
    "akar": "b_ftt",
    "profil_keluar": "b_ftt",
@@ -614,26 +838,40 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 31,
-   "r6": 0.5287207782578635,
-   "stress6": 0.40678139115186646,
-   "stress_pf6": 3.92,
-   "n6_12": 18,
-   "r6_12": -0.20181361154774694,
-   "stress6_12": -0.3314400038516869,
-   "stress_pf6_12": 0.13,
-   "n12_24": 24,
-   "r12_24": 0.35412889699589817,
-   "stress12_24": 0.24387175547776316,
-   "stress_pf12_24": 3.43,
-   "n12": 49,
-   "r12": 0.2603612064925372,
-   "stress12": 0.13559802155872444,
-   "stress_pf12": 1.63,
-   "n24": 73,
-   "r24": 0.2911889403566558,
-   "stress24": 0.17119486558690147,
-   "stress_pf24": 2.11,
+   "forward_siklus": {
+    "kunci": "2026-11-30",
+    "akhir_backtest": "2026-11-30",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 34,
+   "r6": 0.31527469255534935,
+   "stress6": 0.20069707131066972,
+   "stress_pf6": 2.4,
+   "n6_12": 17,
+   "r6_12": -0.07247161185446661,
+   "stress6_12": -0.1613952759519398,
+   "stress_pf6_12": 0.29,
+   "n12_24": 34,
+   "r12_24": 0.29700456678449383,
+   "stress12_24": 0.2062714730861979,
+   "stress_pf12_24": 2.42,
+   "n12": 51,
+   "r12": 0.18602592441874408,
+   "stress12": 0.07999962222313325,
+   "stress_pf12": 1.07,
+   "n24": 85,
+   "r24": 0.2304173813650439,
+   "stress24": 0.13050836256835904,
+   "stress_pf24": 1.52,
    "suara": [
     true,
     false,
@@ -644,7 +882,7 @@
    "aktif": true,
    "duplikat_dengan": null
   },
-  "o_golden_cross_dasar_breadth_lebar": {
+  "o_golden_cross_dasar_vol_normal": {
    "jenis": "varian",
    "akar": "b_ftt",
    "profil_keluar": "b_ftt",
@@ -654,26 +892,40 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 26,
-   "r6": 0.42616618323431454,
-   "stress6": 0.2590341933709526,
-   "stress_pf6": 2.21,
-   "n6_12": 19,
-   "r6_12": 0.00477358908321325,
-   "stress6_12": -0.17481201692176565,
-   "stress_pf6_12": 0.68,
-   "n12_24": 47,
-   "r12_24": 0.3313905167535898,
-   "stress12_24": 0.20816005584437233,
-   "stress_pf12_24": 3.0,
-   "n12": 45,
-   "r12": 0.24824486570384954,
-   "stress12": 0.0758546823584716,
-   "stress_pf12": 1.38,
-   "n24": 92,
-   "r24": 0.29072144830534724,
-   "stress24": 0.14344547098713828,
-   "stress_pf24": 2.14,
+   "forward_siklus": {
+    "kunci": "2026-11-30",
+    "akhir_backtest": "2026-11-30",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 17,
+   "r6": 0.34876444133239803,
+   "stress6": 0.20201766047014963,
+   "stress_pf6": 2.35,
+   "n6_12": 0,
+   "r6_12": null,
+   "stress6_12": null,
+   "stress_pf6_12": null,
+   "n12_24": 14,
+   "r12_24": 0.4255352982378806,
+   "stress12_24": 0.2538242665657352,
+   "stress_pf12_24": 3.05,
+   "n12": 17,
+   "r12": 0.34876444133239803,
+   "stress12": 0.20201766047014963,
+   "stress_pf12": 2.35,
+   "n24": 31,
+   "r24": 0.383435150902616,
+   "stress24": 0.22541419225525275,
+   "stress_pf24": 2.66,
    "suara": [
     true,
     false,
@@ -694,6 +946,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 64,
    "r6": 0.0850023609774855,
    "stress6": -0.11554344345753687,
@@ -734,26 +1000,40 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 47,
-   "r6": 0.16640689617350615,
-   "stress6": -0.0026121747897340504,
-   "stress_pf6": 1.0,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 49,
+   "r6": 0.11731194715259936,
+   "stress6": -0.05112641343118879,
+   "stress_pf6": 0.93,
    "n6_12": 0,
    "r6_12": null,
    "stress6_12": null,
    "stress_pf6_12": null,
-   "n12_24": 20,
-   "r12_24": 2.5466079905402745,
-   "stress12_24": 2.369218260682817,
-   "stress_pf12_24": 5.41,
-   "n12": 47,
-   "r12": 0.16640689617350615,
-   "stress12": -0.0026121747897340504,
-   "stress_pf12": 1.0,
-   "n24": 67,
-   "r24": 0.87691468553672,
-   "stress24": 0.7053969104259529,
-   "stress_pf24": 2.11,
+   "n12_24": 16,
+   "r12_24": 3.196033035862809,
+   "stress12_24": 3.0142534015924376,
+   "stress_pf12_24": 6.67,
+   "n12": 49,
+   "r12": 0.11731194715259936,
+   "stress12": -0.05112641343118879,
+   "stress_pf12": 0.93,
+   "n24": 65,
+   "r24": 0.8751509843735735,
+   "stress24": 0.7034286179592423,
+   "stress_pf24": 2.08,
    "suara": [
     false,
     false,
@@ -774,6 +1054,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 40,
    "r6": 0.31052829480887173,
    "stress6": 0.1277643874773921,
@@ -804,7 +1098,7 @@
    "aktif": true,
    "duplikat_dengan": null
   },
-  "o_lanjutan_lonjakan_vol_normal": {
+  "o_lanjutan_lonjakan_vol_normal_ddf8b7a7": {
    "jenis": "varian",
    "akar": "b_sw_kor",
    "profil_keluar": "b_sw_kor",
@@ -814,26 +1108,40 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 49,
-   "r6": 0.7627944676779697,
-   "stress6": 0.5654498074617014,
-   "stress_pf6": 1.78,
+   "forward_siklus": {
+    "kunci": "2026-11-30",
+    "akhir_backtest": "2026-11-30",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 32,
+   "r6": 0.29258521497812023,
+   "stress6": 0.10649011275696624,
+   "stress_pf6": 1.24,
    "n6_12": 0,
    "r6_12": null,
    "stress6_12": null,
    "stress_pf6_12": null,
-   "n12_24": 92,
-   "r12_24": 0.45143653351371266,
-   "stress12_24": 0.28703611200679785,
-   "stress_pf12_24": 1.29,
-   "n12": 49,
-   "r12": 0.7627944676779697,
-   "stress12": 0.5654498074617014,
-   "stress_pf12": 1.78,
-   "n24": 141,
-   "r24": 0.5596389361665397,
-   "stress24": 0.3837898075904167,
-   "stress_pf24": 1.44,
+   "n12_24": 56,
+   "r12_24": 0.35811571333007436,
+   "stress12_24": 0.17396211387771351,
+   "stress_pf12_24": 1.25,
+   "n12": 32,
+   "r12": 0.29258521497812023,
+   "stress12": 0.10649011275696624,
+   "stress_pf12": 1.24,
+   "n24": 88,
+   "r24": 0.334286441202091,
+   "stress24": 0.14942684074289642,
+   "stress_pf24": 1.24,
    "suara": [
     true,
     false,
@@ -854,6 +1162,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 58,
    "r6": 0.5052667646772001,
    "stress6": 0.1738830912113452,
@@ -881,79 +1203,53 @@
     false
    ],
    "jumlah_suara": 2,
-   "aktif": true,
-   "duplikat_dengan": null
-  },
-  "o_ma50_ftt_vol_normal_vol_normal": {
-   "jenis": "varian",
-   "akar": "b_ftt",
-   "profil_keluar": "b_ftt",
-   "basis": "o_ma50_ftt_vol_normal",
-   "independen": false,
-   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
-   "pernah_aktif": false,
-   "n_forward": 0,
-   "r_forward": null,
-   "n6": 57,
-   "r6": -0.20978014675183074,
-   "stress6": -0.33132815594665505,
-   "stress_pf6": 0.51,
-   "n6_12": 0,
-   "r6_12": null,
-   "stress6_12": null,
-   "stress_pf6_12": null,
-   "n12_24": 54,
-   "r12_24": 0.544767352462056,
-   "stress12_24": 0.4239335877039417,
-   "stress_pf12_24": 2.2,
-   "n12": 57,
-   "r12": -0.20978014675183074,
-   "stress12": -0.33132815594665505,
-   "stress_pf12": 0.51,
-   "n24": 111,
-   "r24": 0.15729701502789803,
-   "stress24": 0.03609647609958112,
-   "stress_pf24": 1.17,
-   "suara": [
-    false,
-    false,
-    true,
-    false
-   ],
-   "jumlah_suara": 1,
    "aktif": false,
-   "duplikat_dengan": null
+   "duplikat_dengan": "o_sw_kor_breadth_lebar_breadth_lebar"
   },
-  "o_koreksi_reli20_breadth_lebar_breadth_lebar": {
+  "o_sw_kor_breadth_lebar_breadth_lebar": {
    "jenis": "varian",
    "akar": "b_sw_kor",
    "profil_keluar": "b_sw_kor",
-   "basis": "o_koreksi_reli20_breadth_lebar",
+   "basis": "o_sw_kor_breadth_lebar",
    "independen": false,
-   "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 47,
-   "r6": 0.3044025173149737,
-   "stress6": 0.13793413717067168,
-   "stress_pf6": 1.2,
-   "n6_12": 11,
-   "r6_12": -0.8881348585164095,
-   "stress6_12": -1.2201471829640935,
-   "stress_pf6_12": 0.81,
-   "n12_24": 34,
-   "r12_24": 1.7116566779467917,
-   "stress12_24": 1.457653738621478,
-   "stress_pf12_24": 4.23,
-   "n12": 58,
-   "r12": 0.07823163569178038,
-   "stress12": -0.11963300975143894,
-   "stress_pf12": 1.09,
-   "n24": 92,
-   "r24": 0.6818887165251537,
-   "stress24": 0.4632773102994216,
-   "stress_pf24": 2.06,
+   "forward_siklus": {
+    "kunci": "2026-11-30",
+    "akhir_backtest": "2026-11-30",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 58,
+   "r6": 0.5052667646772001,
+   "stress6": 0.1738830912113452,
+   "stress_pf6": 1.21,
+   "n6_12": 22,
+   "r6_12": -0.9679567568949591,
+   "stress6_12": -1.293584814414099,
+   "stress_pf6_12": 0.04,
+   "n12_24": 75,
+   "r12_24": 0.4541825059390783,
+   "stress12_24": 0.11177120513952862,
+   "stress_pf12_24": 1.01,
+   "n12": 80,
+   "r12": 0.10013029624485617,
+   "stress12": -0.22967058283565178,
+   "stress_pf12": 0.77,
+   "n24": 155,
+   "r24": 0.27144588158076993,
+   "stress24": -0.06445681446056446,
+   "stress_pf24": 0.89,
    "suara": [
     true,
     false,
@@ -974,6 +1270,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 22,
    "r6": 0.24687104631479623,
    "stress6": -0.1750043706293685,
@@ -1018,6 +1328,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 192,
    "r6": -0.027828219758802064,
    "stress6": -0.5676328835788604,
@@ -1058,6 +1382,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 18,
    "r6": 0.010293939085605275,
    "stress6": -0.26911711344546285,
@@ -1098,6 +1436,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 175,
    "r6": -0.20030745682118947,
    "stress6": -0.3343692857235252,
@@ -1138,6 +1490,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 0,
    "r6": null,
    "stress6": null,
@@ -1178,6 +1544,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 0,
    "r6": null,
    "stress6": null,
@@ -1218,6 +1598,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 235,
    "r6": -0.15369147687912665,
    "stress6": -0.25860617546022685,
@@ -1258,6 +1652,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 338,
    "r6": 0.102763143560741,
    "stress6": -0.02556934821695191,
@@ -1298,6 +1706,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 273,
    "r6": 0.0945883325708172,
    "stress6": -0.12928528084696198,
@@ -1338,6 +1760,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 0,
    "r6": null,
    "stress6": null,
@@ -1378,6 +1814,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 29,
    "r6": -0.3435423913884095,
    "stress6": -0.4058705322079181,
@@ -1418,6 +1868,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 3,
    "r6": -0.6758773809523816,
    "stress6": -0.9269797619047613,
@@ -1458,6 +1922,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 25,
    "r6": -0.20472456308181117,
    "stress6": -0.5052199151464501,
@@ -1498,6 +1976,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 187,
    "r6": -0.07705002160898386,
    "stress6": -0.19523941705130216,
@@ -1538,6 +2030,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 309,
    "r6": -0.03148251359734304,
    "stress6": -0.30537814414297515,
@@ -1578,6 +2084,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 0,
    "r6": null,
    "stress6": null,
@@ -1618,6 +2138,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 56,
    "r6": -0.3388907007199908,
    "stress6": -0.6442124624365573,
@@ -1658,6 +2192,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 1,
    "r6": -1.0700714285714301,
    "stress6": -1.461499999999999,
@@ -1698,6 +2246,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 37,
    "r6": -0.0602323042417055,
    "stress6": -0.3750454558411493,
@@ -1738,6 +2300,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 18,
    "r6": -0.05903748553695635,
    "stress6": -0.27776736774147653,
@@ -1778,6 +2354,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 6,
    "r6": -0.8443898774714554,
    "stress6": -1.1594258771929804,
@@ -1818,6 +2408,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 8,
    "r6": 0.2678406764729171,
    "stress6": -0.05259965288776078,
@@ -1858,6 +2462,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 183,
    "r6": -0.08986687305566594,
    "stress6": -0.3441673416653296,
@@ -1898,6 +2516,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 3,
    "r6": 0.6285015386166563,
    "stress6": 0.5603908993748744,
@@ -1938,6 +2570,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 87,
    "r6": 0.11702422652173661,
    "stress6": -0.008367725119267592,
@@ -1978,6 +2624,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 22,
    "r6": -0.16010734636255303,
    "stress6": -0.49413443885210473,
@@ -2018,6 +2678,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 301,
    "r6": -0.038684041569082075,
    "stress6": -0.1988833039862634,
@@ -2027,16 +2701,16 @@
    "stress6_12": -0.3279826948578778,
    "stress_pf6_12": 0.53,
    "n12_24": 555,
-   "r12_24": 0.12554955001535156,
-   "stress12_24": -0.043152473121240584,
+   "r12_24": 0.12554296161664358,
+   "stress12_24": -0.043158981557748645,
    "stress_pf12_24": 1.04,
    "n12": 616,
    "r12": -0.10648960005919796,
    "stress12": -0.2649000379547027,
    "stress_pf12": 0.58,
    "n24": 1171,
-   "r24": 0.0034862567225057155,
-   "stress24": -0.1598019179866656,
+   "r24": 0.0034831341253383783,
+   "stress24": -0.15980500268543757,
    "stress_pf24": 0.77,
    "suara": [
     false,
@@ -2048,7 +2722,7 @@
    "aktif": false,
    "duplikat_dengan": null
   },
-  "o_ma50_ftt_vol_normal": {
+  "o_ma50_ftt_vol_normal_7ccfe42a": {
    "jenis": "varian",
    "akar": "b_ftt",
    "profil_keluar": "b_ftt",
@@ -2058,25 +2732,255 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
-   "n6": 76,
-   "r6": -0.13563653230683023,
-   "stress6": -0.2739126969960856,
-   "stress_pf6": 0.67,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 63,
+   "r6": -0.13471486098600463,
+   "stress6": -0.27109095109087444,
+   "stress_pf6": 0.69,
    "n6_12": 0,
    "r6_12": null,
    "stress6_12": null,
    "stress_pf6_12": null,
-   "n12_24": 67,
-   "r12_24": 0.36040811093967023,
-   "stress12_24": 0.23373944298446134,
-   "stress_pf12_24": 1.74,
-   "n12": 76,
-   "r12": -0.13563653230683023,
-   "stress12": -0.2739126969960856,
-   "stress_pf12": 0.67,
-   "n24": 143,
-   "r24": 0.09677599285062106,
-   "stress24": -0.03606169434785724,
+   "n12_24": 71,
+   "r12_24": 0.38154026113858436,
+   "stress12_24": 0.25312534999778846,
+   "stress_pf12_24": 1.82,
+   "n12": 63,
+   "r12": -0.13471486098600463,
+   "stress12": -0.27109095109087444,
+   "stress_pf12": 0.69,
+   "n24": 134,
+   "r24": 0.13882330073672536,
+   "stress24": 0.00666544724714844,
+   "stress_pf24": 1.26,
+   "suara": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "jumlah_suara": 1,
+   "aktif": false,
+   "duplikat_dengan": null
+  },
+  "o_golden_cross_dasar_samping": {
+   "jenis": "varian",
+   "akar": "b_ftt",
+   "profil_keluar": "b_ftt",
+   "basis": "p_golden_cross_dasar",
+   "independen": false,
+   "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
+   "pernah_aktif": true,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 31,
+   "r6": 0.5287207782578635,
+   "stress6": 0.40678139115186646,
+   "stress_pf6": 3.92,
+   "n6_12": 18,
+   "r6_12": -0.20181361154774694,
+   "stress6_12": -0.3314400038516869,
+   "stress_pf6_12": 0.13,
+   "n12_24": 24,
+   "r12_24": 0.35412889699589817,
+   "stress12_24": 0.24387175547776316,
+   "stress_pf12_24": 3.43,
+   "n12": 49,
+   "r12": 0.2603612064925372,
+   "stress12": 0.13559802155872444,
+   "stress_pf12": 1.63,
+   "n24": 73,
+   "r24": 0.2911889403566558,
+   "stress24": 0.17119486558690147,
+   "stress_pf24": 2.11,
+   "suara": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "jumlah_suara": 2,
+   "aktif": true,
+   "duplikat_dengan": null
+  },
+  "o_golden_cross_dasar_breadth_lebar": {
+   "jenis": "varian",
+   "akar": "b_ftt",
+   "profil_keluar": "b_ftt",
+   "basis": "p_golden_cross_dasar",
+   "independen": false,
+   "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
+   "pernah_aktif": true,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 26,
+   "r6": 0.42616618323431454,
+   "stress6": 0.2590341933709526,
+   "stress_pf6": 2.21,
+   "n6_12": 19,
+   "r6_12": 0.00477358908321325,
+   "stress6_12": -0.17481201692176565,
+   "stress_pf6_12": 0.68,
+   "n12_24": 47,
+   "r12_24": 0.3313905167535898,
+   "stress12_24": 0.20816005584437233,
+   "stress_pf12_24": 3.0,
+   "n12": 45,
+   "r12": 0.24824486570384954,
+   "stress12": 0.0758546823584716,
+   "stress_pf12": 1.38,
+   "n24": 92,
+   "r24": 0.29072144830534724,
+   "stress24": 0.14344547098713828,
+   "stress_pf24": 2.14,
+   "suara": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "jumlah_suara": 2,
+   "aktif": true,
+   "duplikat_dengan": null
+  },
+  "o_lanjutan_lonjakan_vol_normal": {
+   "jenis": "varian",
+   "akar": "b_sw_kor",
+   "profil_keluar": "b_sw_kor",
+   "basis": "p_lanjutan_lonjakan",
+   "independen": false,
+   "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "pernah_aktif": true,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 49,
+   "r6": 0.7627944676779697,
+   "stress6": 0.5654498074617014,
+   "stress_pf6": 1.78,
+   "n6_12": 0,
+   "r6_12": null,
+   "stress6_12": null,
+   "stress_pf6_12": null,
+   "n12_24": 86,
+   "r12_24": 0.5106785185424272,
+   "stress12_24": 0.34915810999889424,
+   "stress_pf12_24": 1.36,
+   "n12": 49,
+   "r12": 0.7627944676779697,
+   "stress12": 0.5654498074617014,
+   "stress_pf12": 1.78,
+   "n24": 135,
+   "r24": 0.6021872704508835,
+   "stress24": 0.4276639853742832,
+   "stress_pf24": 1.49,
+   "suara": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "jumlah_suara": 2,
+   "aktif": true,
+   "duplikat_dengan": null
+  },
+  "o_ma50_ftt_vol_normal_vol_normal": {
+   "jenis": "varian",
+   "akar": "b_ftt",
+   "profil_keluar": "b_ftt",
+   "basis": "o_ma50_ftt_vol_normal",
+   "independen": false,
+   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+   "pernah_aktif": false,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 58,
+   "r6": -0.16834723781768585,
+   "stress6": -0.28947742419388023,
+   "stress_pf6": 0.59,
+   "n6_12": 0,
+   "r6_12": null,
+   "stress6_12": null,
+   "stress_pf6_12": null,
+   "n12_24": 50,
+   "r12_24": 0.4920246822950732,
+   "stress12_24": 0.36796681877013504,
+   "stress_pf12_24": 1.9,
+   "n12": 58,
+   "r12": -0.16834723781768585,
+   "stress12": -0.28947742419388023,
+   "stress_pf12": 0.59,
+   "n24": 108,
+   "r24": 0.13738050297525814,
+   "stress24": 0.0148949105116824,
    "stress_pf24": 1.09,
    "suara": [
     false,
@@ -2086,6 +2990,60 @@
    ],
    "jumlah_suara": 1,
    "aktif": false,
+   "duplikat_dengan": null
+  },
+  "o_koreksi_reli20_breadth_lebar_breadth_lebar": {
+   "jenis": "varian",
+   "akar": "b_sw_kor",
+   "profil_keluar": "b_sw_kor",
+   "basis": "o_koreksi_reli20_breadth_lebar",
+   "independen": false,
+   "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "pernah_aktif": true,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 47,
+   "r6": 0.3044025173149737,
+   "stress6": 0.13793413717067168,
+   "stress_pf6": 1.2,
+   "n6_12": 11,
+   "r6_12": -0.8881348585164095,
+   "stress6_12": -1.2201471829640935,
+   "stress_pf6_12": 0.81,
+   "n12_24": 34,
+   "r12_24": 1.7116566779467917,
+   "stress12_24": 1.457653738621478,
+   "stress_pf12_24": 4.23,
+   "n12": 58,
+   "r12": 0.07823163569178038,
+   "stress12": -0.11963300975143894,
+   "stress_pf12": 1.09,
+   "n24": 92,
+   "r24": 0.6818887165251537,
+   "stress24": 0.4632773102994216,
+   "stress_pf24": 2.06,
+   "suara": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "jumlah_suara": 2,
+   "aktif": true,
    "duplikat_dengan": null
   },
   "p_bandar_kuat": {
@@ -2098,6 +3056,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 19,
    "r6": 0.4705136404874796,
    "stress6": 0.09233331874953599,
@@ -2138,6 +3110,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 12,
    "r6": 0.20818568218384578,
    "stress6": -0.0136298918017288,
@@ -2178,6 +3164,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 422,
    "r6": 0.22208021725266489,
    "stress6": 0.11964775917541137,
@@ -2218,6 +3218,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 9,
    "r6": 0.8566444398194405,
    "stress6": 0.5215997648647656,
@@ -2262,6 +3276,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 41,
    "r6": 0.13300140236555533,
    "stress6": -0.13202345504167,
@@ -2302,6 +3330,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 19,
    "r6": 1.0351142918961278,
    "stress6": 0.5031926608431645,
@@ -2342,6 +3384,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 67,
    "r6": 0.20308851114098853,
    "stress6": 0.08333531651967711,
@@ -2382,6 +3438,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 28,
    "r6": 0.20628034070831394,
    "stress6": -0.08716669233260874,
@@ -2422,6 +3492,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 196,
    "r6": -0.2608183792295847,
    "stress6": -0.3803882473014553,
@@ -2462,6 +3546,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 23,
    "r6": 0.4318229321608437,
    "stress6": 0.09859647639895672,
@@ -2502,6 +3600,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 662,
    "r6": 0.09937265056508639,
    "stress6": -0.07314628951100739,
@@ -2542,6 +3654,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 0,
    "r6": null,
    "stress6": null,
@@ -2582,6 +3708,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 14,
    "r6": 0.6361379977632086,
    "stress6": 0.27986114285457925,
@@ -2622,6 +3762,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 14,
    "r6": 0.056501874082966586,
    "stress6": -0.29803171428827807,
@@ -2666,6 +3820,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 93,
    "r6": 0.24449548411721306,
    "stress6": 0.12458010604053245,
@@ -2675,16 +3843,16 @@
    "stress6_12": -0.30470765664447436,
    "stress_pf6_12": 0.38,
    "n12_24": 220,
-   "r12_24": 0.2192367829769732,
-   "stress12_24": 0.11124013675813668,
+   "r12_24": 0.21923606006068158,
+   "stress12_24": 0.11123941668612948,
    "stress_pf12_24": 2.01,
    "n12": 219,
    "r12": -0.0033965642568504904,
    "stress12": -0.1224073738604304,
    "stress_pf12": 0.71,
    "n24": 439,
-   "r24": 0.10817367809267392,
-   "stress24": -0.005317505213312489,
+   "r24": 0.10817331581116103,
+   "stress24": -0.005317866069443657,
    "stress_pf24": 1.26,
    "suara": [
     true,
@@ -2706,6 +3874,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 16,
    "r6": 0.4069538828758131,
    "stress6": 0.28140216996682077,
@@ -2746,6 +3928,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 65,
    "r6": 0.16859407203220828,
    "stress6": 0.07591790663011773,
@@ -2786,6 +3982,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 88,
    "r6": -0.13337057692879944,
    "stress6": -0.22327124989227895,
@@ -2826,6 +4036,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 4,
    "r6": 0.6836524523133929,
    "stress6": 0.5949823414440413,
@@ -2866,6 +4090,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 16,
    "r6": 1.1491887603597866,
    "stress6": 0.9674525160553223,
@@ -2910,6 +4148,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 179,
    "r6": -0.383890407635006,
    "stress6": -0.5717653571047345,
@@ -2950,6 +4202,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 56,
    "r6": 0.4957159194178372,
    "stress6": 0.3005565507031208,
@@ -2990,6 +4256,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 14,
    "r6": 0.6079305257272617,
    "stress6": 0.4313759479786955,
@@ -3030,6 +4310,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 82,
    "r6": -0.04195724128136357,
    "stress6": -0.23566701279357,
@@ -3070,6 +4364,20 @@
    "pernah_aktif": true,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 105,
    "r6": 0.6030864746090985,
    "stress6": 0.410817551077353,
@@ -3110,6 +4418,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 17,
    "r6": -0.2192054028823735,
    "stress6": -0.40438454001682916,
@@ -3150,6 +4472,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 24,
    "r6": 0.4363113705935358,
    "stress6": 0.09227860373514746,
@@ -3194,6 +4530,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 422,
    "r6": 0.2456500940286857,
    "stress6": 0.14396439870935965,
@@ -3238,6 +4588,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 23,
    "r6": 0.4493772799869306,
    "stress6": 0.11609802919398782,
@@ -3282,6 +4646,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 14,
    "r6": 0.7006022834774941,
    "stress6": 0.3441315510178447,
@@ -3326,6 +4704,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 16,
    "r6": 0.4612700792008922,
    "stress6": 0.3355127160773884,
@@ -3370,6 +4762,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 97,
    "r6": -0.07121664165208896,
    "stress6": -0.16347750716182938,
@@ -3410,6 +4816,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "n6": 25,
    "r6": -0.08276456737224162,
    "stress6": -0.37698411654770153,
@@ -3450,6 +4870,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "suara": [
     false,
     false,
@@ -3470,6 +4904,20 @@
    "pernah_aktif": false,
    "n_forward": 0,
    "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-11-27",
+    "akhir_backtest": "2026-11-27",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
    "suara": [
     false,
     false,
@@ -3487,22 +4935,22 @@
   "parsial_dikecualikan": [],
   "hasil": {
    "modal_awal": 100000000,
-   "modal_akhir": 118381145,
-   "hasil_pct": 18.38,
-   "max_drawdown_pct": 12.41,
-   "trade_diambil": 55,
-   "trade_selesai": 48,
+   "modal_akhir": 117882912,
+   "hasil_pct": 17.88,
+   "max_drawdown_pct": 13.08,
+   "trade_diambil": 56,
+   "trade_selesai": 49,
    "trade_terbuka": 7,
-   "dilewati_posisi_penuh": 3203,
+   "dilewati_posisi_penuh": 3174,
    "dilewati_kas": 0,
    "dilewati_heat": 0,
    "dilewati_sektor": 0,
    "dilewati_batas_saham": 0,
-   "dilewati_duplikat": 372,
+   "dilewati_duplikat": 401,
    "dilewati_slot_sekunder": 0,
    "dilewati_batas_bulanan": 0,
    "hari_terkunci_bulanan": 0,
-   "eksposur_rata_pct": 37.78,
+   "eksposur_rata_pct": 37.6,
    "harga_hilang": 0
   }
  }

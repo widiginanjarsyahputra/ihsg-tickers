@@ -1,22 +1,22 @@
 {
  "versi": 1,
- "data_sampai": "2026-11-27",
+ "data_sampai": "2026-11-30",
  "usulan": [],
  "kandidat": [
   {
    "id": "b_dt",
-   "n": 23,
-   "hari": 14,
-   "rata_r": -0.624,
-   "ci80_bawah": -0.908,
-   "tumpang": 0.115,
+   "n": 25,
+   "hari": 15,
+   "rata_r": -0.566,
+   "ci80_bawah": -0.836,
+   "tumpang": 0.107,
    "backtest_lolos": false,
    "lulus": false,
    "alasan_gagal": [
-    "forward selesai 23 < 30",
-    "hari masuk berbeda 14 < 20",
+    "forward selesai 25 < 30",
+    "hari masuk berbeda 15 < 20",
     "rata R forward tidak positif",
-    "batas bawah CI80 -0.908 <= -0.1",
+    "batas bawah CI80 -0.836 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
@@ -68,6 +68,23 @@
     "hari masuk berbeda 1 < 20",
     "rata R forward tidak positif",
     "batas bawah CI80 -1.1 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_pullback_dangkal",
+   "n": 1,
+   "hari": 1,
+   "rata_r": -1.11,
+   "ci80_bawah": -1.11,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 1 < 30",
+    "hari masuk berbeda 1 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.11 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
