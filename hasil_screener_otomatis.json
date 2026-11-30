@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-11-27",
+ "data_sampai": "2026-11-30",
  "ihsg": "Sideways",
  "cakupan": 322,
  "total": 322,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 24.2,
+ "breadth_pct": 26.4,
  "vol": "NORMAL",
  "dd25": 3,
  "zona_distribusi": "normal",
@@ -1854,18 +1854,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-11-27"
    },
-   "kandidat": [
-    {
-     "kode": "SIMP",
-     "skor": 60,
-     "close": 560.0,
-     "sl": 494.0,
-     "tp": 760.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -7321,14 +7310,14 @@
    },
    "kandidat": [
     {
-     "kode": "SIMP",
-     "skor": 60,
-     "close": 560.0,
-     "sl": 494.0,
-     "tp": 760.0,
-     "label": "PANTAU",
+     "kode": "UNVR",
+     "skor": 75,
+     "close": 1690.0,
+     "sl": 1365.0,
+     "tp": 2670.0,
+     "label": "SIAP",
      "prioritas": false,
-     "siap_ai": false
+     "siap_ai": true
     }
    ]
   },
@@ -7531,11 +7520,21 @@
    },
    "kandidat": [
     {
-     "kode": "INTP",
-     "skor": 87,
-     "close": 6300.0,
-     "sl": 5375.0,
-     "tp": 10000.0,
+     "kode": "AYAM",
+     "skor": 80,
+     "close": 535.0,
+     "sl": 468.0,
+     "tp": 805.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "PGAS",
+     "skor": 77,
+     "close": 1530.0,
+     "sl": 1300.0,
+     "tp": 2450.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
@@ -7744,7 +7743,18 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-11-27"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "UNVR",
+     "skor": 75,
+     "close": 1690.0,
+     "sl": 1365.0,
+     "tp": 2670.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    }
+   ]
   },
   {
    "id": "p_rebut_ma50",
