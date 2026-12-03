@@ -1,6 +1,6 @@
 {
  "diperbarui": "2026-12-03",
- "data_sampai": "2026-12-02",
+ "data_sampai": "2026-12-03",
  "aturan": "maks 2 saham per preset per hari (skor tertinggi), beli open esok hari; sama dengan forward test",
  "pilihan": [
   {
@@ -1283,13 +1283,13 @@
    "nama": "Swing · Beli Saat Koreksi",
    "kode": "INTP",
    "label": "PANTAU",
-   "status": "terbuka",
+   "status": "selesai",
    "masuk": "2026-11-13",
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": 6.9
+   "keluar": "2026-12-03",
+   "alasan": "Batas waktu",
+   "r": 1.73,
+   "ret": 8.19,
+   "ret_berjalan": null
   },
   {
    "tanggal": "2026-11-12",
@@ -1345,7 +1345,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -7.51
+   "ret_berjalan": -8.33
   },
   {
    "tanggal": "2026-11-12",
@@ -1353,13 +1353,13 @@
    "nama": "Swing · Beli Saat Koreksi · IHSG bergejolak+",
    "kode": "INTP",
    "label": "PANTAU",
-   "status": "terbuka",
+   "status": "selesai",
    "masuk": "2026-11-13",
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": 6.9
+   "keluar": "2026-12-03",
+   "alasan": "Batas waktu",
+   "r": 1.73,
+   "ret": 8.19,
+   "ret_berjalan": null
   },
   {
    "tanggal": "2026-11-12",
@@ -1499,7 +1499,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -3.67
+   "ret_berjalan": -3.92
   },
   {
    "tanggal": "2026-11-13",
@@ -1513,7 +1513,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 2.48
+   "ret_berjalan": 3.72
   },
   {
    "tanggal": "2026-11-13",
@@ -1849,7 +1849,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 7.52
+   "ret_berjalan": 6.86
   },
   {
    "tanggal": "2026-11-25",
@@ -1877,7 +1877,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -4.62
+   "ret_berjalan": -6.31
   },
   {
    "tanggal": "2026-11-25",
@@ -1961,7 +1961,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -0.4
+   "ret_berjalan": -1.29
   },
   {
    "tanggal": "2026-11-27",
@@ -1989,7 +1989,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 9.27
+   "ret_berjalan": 15.07
   },
   {
    "tanggal": "2026-11-27",
@@ -2003,7 +2003,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.59
+   "ret_berjalan": -0.4
   },
   {
    "tanggal": "2026-11-27",
@@ -2073,7 +2073,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.59
+   "ret_berjalan": -0.4
   },
   {
    "tanggal": "2026-11-27",
@@ -2087,7 +2087,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.92
+   "ret_berjalan": 0.65
   },
   {
    "tanggal": "2026-11-27",
@@ -2129,7 +2129,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.03
+   "ret_berjalan": -3.43
   },
   {
    "tanggal": "2026-11-27",
@@ -2151,13 +2151,13 @@
    "nama": "Swing · Tembus Resistance",
    "kode": "AYAM",
    "label": "SIAP",
-   "status": "terbuka",
+   "status": "selesai",
    "masuk": "2026-12-01",
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": 6.18
+   "keluar": "2026-12-03",
+   "alasan": "TP",
+   "r": 2.09,
+   "ret": 11.82,
+   "ret_berjalan": null
   },
   {
    "tanggal": "2026-11-30",
@@ -2227,7 +2227,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 5.19
+   "ret_berjalan": 10.77
   },
   {
    "tanggal": "2026-11-30",
@@ -2241,7 +2241,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 4.84
+   "ret_berjalan": 4.19
   },
   {
    "tanggal": "2026-11-30",
@@ -2283,7 +2283,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.0
+   "ret_berjalan": 1.21
   },
   {
    "tanggal": "2026-11-30",
@@ -2297,7 +2297,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 5.19
+   "ret_berjalan": 10.77
   },
   {
    "tanggal": "2026-11-30",
@@ -2325,7 +2325,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -2.66
+   "ret_berjalan": -0.4
   },
   {
    "tanggal": "2026-11-30",
@@ -2339,7 +2339,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -0.92
+   "ret_berjalan": -1.97
   },
   {
    "tanggal": "2026-11-30",
@@ -2353,7 +2353,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 2.26
+   "ret_berjalan": -1.28
   },
   {
    "tanggal": "2026-11-30",
@@ -2381,7 +2381,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.71
+   "ret_berjalan": -0.95
   },
   {
    "tanggal": "2026-11-30",
@@ -2395,7 +2395,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.38
+   "ret_berjalan": -2.35
   },
   {
    "tanggal": "2026-11-30",
@@ -2423,7 +2423,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.15
+   "ret_berjalan": -0.67
   },
   {
    "tanggal": "2026-11-30",
@@ -2437,7 +2437,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -2.1
+   "ret_berjalan": -3.07
   },
   {
    "tanggal": "2026-11-30",
@@ -2451,7 +2451,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -4.18
+   "ret_berjalan": -5.59
   },
   {
    "tanggal": "2026-11-30",
@@ -2479,7 +2479,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.0
+   "ret_berjalan": 1.21
   },
   {
    "tanggal": "2026-11-30",
@@ -2521,7 +2521,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 5.19
+   "ret_berjalan": 10.77
   },
   {
    "tanggal": "2026-11-30",
@@ -2535,7 +2535,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -2.1
+   "ret_berjalan": -3.07
   },
   {
    "tanggal": "2026-11-30",
@@ -2549,7 +2549,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 5.19
+   "ret_berjalan": 10.77
   },
   {
    "tanggal": "2026-11-30",
@@ -2563,7 +2563,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 4.84
+   "ret_berjalan": 4.19
   },
   {
    "tanggal": "2026-12-01",
@@ -2619,7 +2619,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.71
+   "ret_berjalan": -0.95
   },
   {
    "tanggal": "2026-12-01",
@@ -2633,7 +2633,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.68
+   "ret_berjalan": -5.08
   },
   {
    "tanggal": "2026-12-01",
@@ -2675,7 +2675,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.71
+   "ret_berjalan": -0.95
   },
   {
    "tanggal": "2026-12-01",
@@ -2689,7 +2689,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.04
+   "ret_berjalan": -2.0
   },
   {
    "tanggal": "2026-12-01",
@@ -2703,7 +2703,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 4.21
+   "ret_berjalan": 9.75
   },
   {
    "tanggal": "2026-12-01",
@@ -2717,7 +2717,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.56
+   "ret_berjalan": 2.15
   },
   {
    "tanggal": "2026-12-01",
@@ -2745,7 +2745,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -2.95
+   "ret_berjalan": 2.15
   },
   {
    "tanggal": "2026-12-01",
@@ -2759,7 +2759,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.78
+   "ret_berjalan": -1.09
   },
   {
    "tanggal": "2026-12-01",
@@ -2787,7 +2787,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.12
+   "ret_berjalan": -1.19
   },
   {
    "tanggal": "2026-12-01",
@@ -2801,7 +2801,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 1.24
+   "ret_berjalan": -2.45
   },
   {
    "tanggal": "2026-12-01",
@@ -2815,7 +2815,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.04
+   "ret_berjalan": -2.0
   },
   {
    "tanggal": "2026-12-01",
@@ -2857,7 +2857,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.16
+   "ret_berjalan": -0.78
   },
   {
    "tanggal": "2026-12-01",
@@ -2871,7 +2871,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -0.4
+   "ret_berjalan": -1.4
   },
   {
    "tanggal": "2026-12-01",
@@ -2885,7 +2885,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": 0.71
+   "ret_berjalan": -0.95
   },
   {
    "tanggal": "2026-12-01",
@@ -2899,7 +2899,7 @@
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": -1.68
+   "ret_berjalan": -5.08
   },
   {
    "tanggal": "2026-12-02",
@@ -2907,13 +2907,13 @@
    "nama": "Swing · Tembus Resistance",
    "kode": "HMSP",
    "label": "PANTAU",
-   "status": "menunggu",
-   "masuk": null,
+   "status": "terbuka",
+   "masuk": "2026-12-03",
    "keluar": null,
    "alasan": null,
    "r": null,
    "ret": null,
-   "ret_berjalan": null
+   "ret_berjalan": -3.37
   },
   {
    "tanggal": "2026-12-02",
@@ -2921,12 +2921,12 @@
    "nama": "Day Trade",
    "kode": "SSMS",
    "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
+   "status": "selesai",
+   "masuk": "2026-12-03",
+   "keluar": "2026-12-03",
+   "alasan": "Batas waktu",
+   "r": -0.28,
+   "ret": -1.35,
    "ret_berjalan": null
   },
   {
@@ -2935,13 +2935,13 @@
    "nama": "BSJP · Beli Sore Jual Pagi",
    "kode": "BDMN",
    "label": "SIAP",
-   "status": "terbuka",
+   "status": "selesai",
    "masuk": "2026-12-02",
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": -0.4
+   "keluar": "2026-12-03",
+   "alasan": "Jual pembukaan",
+   "r": -0.1,
+   "ret": -0.2,
+   "ret_berjalan": null
   },
   {
    "tanggal": "2026-12-02",
@@ -2949,8 +2949,120 @@
    "nama": "BSJP · Beli Sore Jual Pagi",
    "kode": "HMSP",
    "label": "PANTAU",
-   "status": "terbuka",
+   "status": "selesai",
    "masuk": "2026-12-02",
+   "keluar": "2026-12-03",
+   "alasan": "Jual pembukaan",
+   "r": -0.18,
+   "ret": -0.4,
+   "ret_berjalan": null
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "o_golden_cross_dasar_samping_40588e98",
+   "nama": "Golden Cross MA20/50 dasar · Sideways+",
+   "kode": "SRTG",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -0.69
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "o_golden_cross_dasar_samping_40588e98",
+   "nama": "Golden Cross MA20/50 dasar · Sideways+",
+   "kode": "BMRI",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -1.39
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "o_golden_cross_dasar_vol_normal",
+   "nama": "Golden Cross MA20/50 dasar · Volatilitas IHSG normal+",
+   "kode": "SRTG",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -0.69
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "o_golden_cross_dasar_vol_normal",
+   "nama": "Golden Cross MA20/50 dasar · Volatilitas IHSG normal+",
+   "kode": "NSSS",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": 0.34
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_pullback_dangkal",
+   "nama": "Eksperimen · Pullback Dangkal di Tren Kuat",
+   "kode": "AALI",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -1.18
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_momentum_moderat",
+   "nama": "Eksperimen · Momentum 20 Hari Moderat",
+   "kode": "PGAS",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -1.02
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_momentum_moderat",
+   "nama": "Eksperimen · Momentum 20 Hari Moderat",
+   "kode": "SCMA",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": 0.28
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_higher_low",
+   "nama": "Eksperimen · Higher Low Setelah Koreksi",
+   "kode": "INDF",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
    "keluar": null,
    "alasan": null,
    "r": null,
@@ -2959,106 +3071,176 @@
   },
   {
    "tanggal": "2026-12-02",
-   "preset": "o_golden_cross_dasar_samping_40588e98",
-   "nama": "Golden Cross MA20/50 dasar · Sideways+",
-   "kode": "SRTG",
-   "label": "PANTAU",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "o_golden_cross_dasar_samping_40588e98",
-   "nama": "Golden Cross MA20/50 dasar · Sideways+",
-   "kode": "BMRI",
-   "label": "PANTAU",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "o_golden_cross_dasar_vol_normal",
-   "nama": "Golden Cross MA20/50 dasar · Volatilitas IHSG normal+",
-   "kode": "SRTG",
-   "label": "PANTAU",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "o_golden_cross_dasar_vol_normal",
-   "nama": "Golden Cross MA20/50 dasar · Volatilitas IHSG normal+",
-   "kode": "NSSS",
-   "label": "PANTAU",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "n_pullback_dangkal",
-   "nama": "Eksperimen · Pullback Dangkal di Tren Kuat",
-   "kode": "AALI",
-   "label": "PANTAU",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "n_momentum_moderat",
-   "nama": "Eksperimen · Momentum 20 Hari Moderat",
-   "kode": "PGAS",
-   "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "n_momentum_moderat",
-   "nama": "Eksperimen · Momentum 20 Hari Moderat",
-   "kode": "SCMA",
-   "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
    "preset": "n_higher_low",
    "nama": "Eksperimen · Higher Low Setelah Koreksi",
+   "kode": "BDMN",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -0.8
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_pantul_range",
+   "nama": "Eksperimen · Pantulan Bawah Range",
+   "kode": "AALI",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -1.18
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_pantul_range",
+   "nama": "Eksperimen · Pantulan Bawah Range",
+   "kode": "ISAT",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -2.09
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_rsi_kuat",
+   "nama": "Eksperimen · Momentum RSI Kuat",
+   "kode": "PGAS",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -1.02
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_tenang_sebelum_lanjut",
+   "nama": "Eksperimen · Tenang Sebelum Lanjut",
+   "kode": "AALI",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -1.18
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_ai_kenaikan_stabil_dengan_likuidi",
+   "nama": "Eksperimen · Kenaikan Stabil Dengan Likuiditas",
+   "kode": "TPIA",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": 2.85
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_ai_ma5_cross_ma20_fresh_momentum",
+   "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
+   "kode": "ENRG",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -3.81
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "n_ai_ma5_cross_ma20_fresh_momentum",
+   "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
+   "kode": "BDMN",
+   "label": "SIAP",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -0.8
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "o_golden_cross_dasar_samping",
+   "nama": "Golden Cross MA20/50 dasar · Sideways+",
+   "kode": "SRTG",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": -0.69
+  },
+  {
+   "tanggal": "2026-12-02",
+   "preset": "o_golden_cross_dasar_samping",
+   "nama": "Golden Cross MA20/50 dasar · Sideways+",
+   "kode": "NSSS",
+   "label": "PANTAU",
+   "status": "terbuka",
+   "masuk": "2026-12-03",
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": 0.34
+  },
+  {
+   "tanggal": "2026-12-03",
+   "preset": "b_dt",
+   "nama": "Day Trade",
+   "kode": "TOBA",
+   "label": "PANTAU",
+   "status": "menunggu",
+   "masuk": null,
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": null
+  },
+  {
+   "tanggal": "2026-12-03",
+   "preset": "b_dt",
+   "nama": "Day Trade",
+   "kode": "OASA",
+   "label": "PANTAU",
+   "status": "menunggu",
+   "masuk": null,
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": null
+  },
+  {
+   "tanggal": "2026-12-03",
+   "preset": "n_akumulasi_senyap",
+   "nama": "Eksperimen · Akumulasi Senyap Dekat Puncak",
    "kode": "INDF",
    "label": "SIAP",
    "status": "menunggu",
@@ -3070,11 +3252,11 @@
    "ret_berjalan": null
   },
   {
-   "tanggal": "2026-12-02",
-   "preset": "n_higher_low",
-   "nama": "Eksperimen · Higher Low Setelah Koreksi",
-   "kode": "BDMN",
-   "label": "SIAP",
+   "tanggal": "2026-12-03",
+   "preset": "n_momentum_moderat",
+   "nama": "Eksperimen · Momentum 20 Hari Moderat",
+   "kode": "BBCA",
+   "label": "PANTAU",
    "status": "menunggu",
    "masuk": null,
    "keluar": null,
@@ -3084,10 +3266,10 @@
    "ret_berjalan": null
   },
   {
-   "tanggal": "2026-12-02",
+   "tanggal": "2026-12-03",
    "preset": "n_pantul_range",
    "nama": "Eksperimen · Pantulan Bawah Range",
-   "kode": "AALI",
+   "kode": "ANTM",
    "label": "PANTAU",
    "status": "menunggu",
    "masuk": null,
@@ -3098,10 +3280,10 @@
    "ret_berjalan": null
   },
   {
-   "tanggal": "2026-12-02",
-   "preset": "n_pantul_range",
-   "nama": "Eksperimen · Pantulan Bawah Range",
-   "kode": "ISAT",
+   "tanggal": "2026-12-03",
+   "preset": "n_lonjakan_nilai_awal",
+   "nama": "Eksperimen · Lonjakan Nilai Transaksi Awal",
+   "kode": "SSIA",
    "label": "PANTAU",
    "status": "menunggu",
    "masuk": null,
@@ -3112,24 +3294,10 @@
    "ret_berjalan": null
   },
   {
-   "tanggal": "2026-12-02",
-   "preset": "n_rsi_kuat",
-   "nama": "Eksperimen · Momentum RSI Kuat",
-   "kode": "PGAS",
-   "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "n_tenang_sebelum_lanjut",
-   "nama": "Eksperimen · Tenang Sebelum Lanjut",
-   "kode": "AALI",
+   "tanggal": "2026-12-03",
+   "preset": "n_koreksi_volume_kering",
+   "nama": "Eksperimen · Koreksi dengan Volume Kering",
+   "kode": "BUKA",
    "label": "PANTAU",
    "status": "menunggu",
    "masuk": null,
@@ -3140,52 +3308,10 @@
    "ret_berjalan": null
   },
   {
-   "tanggal": "2026-12-02",
+   "tanggal": "2026-12-03",
    "preset": "n_ai_kenaikan_stabil_dengan_likuidi",
    "nama": "Eksperimen · Kenaikan Stabil Dengan Likuiditas",
-   "kode": "TPIA",
-   "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "n_ai_ma5_cross_ma20_fresh_momentum",
-   "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
-   "kode": "ENRG",
-   "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "n_ai_ma5_cross_ma20_fresh_momentum",
-   "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
-   "kode": "BDMN",
-   "label": "SIAP",
-   "status": "menunggu",
-   "masuk": null,
-   "keluar": null,
-   "alasan": null,
-   "r": null,
-   "ret": null,
-   "ret_berjalan": null
-  },
-  {
-   "tanggal": "2026-12-02",
-   "preset": "o_golden_cross_dasar_samping",
-   "nama": "Golden Cross MA20/50 dasar · Sideways+",
-   "kode": "SRTG",
+   "kode": "UNTR",
    "label": "PANTAU",
    "status": "menunggu",
    "masuk": null,
@@ -3196,11 +3322,39 @@
    "ret_berjalan": null
   },
   {
-   "tanggal": "2026-12-02",
-   "preset": "o_golden_cross_dasar_samping",
-   "nama": "Golden Cross MA20/50 dasar · Sideways+",
-   "kode": "NSSS",
+   "tanggal": "2026-12-03",
+   "preset": "n_ai_kenaikan_stabil_dengan_likuidi",
+   "nama": "Eksperimen · Kenaikan Stabil Dengan Likuiditas",
+   "kode": "PTBA",
    "label": "PANTAU",
+   "status": "menunggu",
+   "masuk": null,
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": null
+  },
+  {
+   "tanggal": "2026-12-03",
+   "preset": "n_ai_ma5_cross_ma20_fresh_momentum",
+   "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
+   "kode": "FUTR",
+   "label": "SIAP",
+   "status": "menunggu",
+   "masuk": null,
+   "keluar": null,
+   "alasan": null,
+   "r": null,
+   "ret": null,
+   "ret_berjalan": null
+  },
+  {
+   "tanggal": "2026-12-03",
+   "preset": "n_ai_ma5_cross_ma20_fresh_momentum",
+   "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
+   "kode": "GGRM",
+   "label": "SIAP",
    "status": "menunggu",
    "masuk": null,
    "keluar": null,
@@ -3270,7 +3424,7 @@
    "belum_mulai": false,
    "selesai": 1,
    "terbuka": 2,
-   "menunggu": 0,
+   "menunggu": 1,
    "rata_r": -1.05,
    "induk_stat": {
     "selesai": 1,
@@ -3456,8 +3610,8 @@
    "sejak": "2026-11-23",
    "belum_mulai": false,
    "selesai": 0,
-   "terbuka": 11,
-   "menunggu": 2,
+   "terbuka": 13,
+   "menunggu": 0,
    "rata_r": null,
    "induk_stat": {
     "selesai": 0,
@@ -3478,8 +3632,8 @@
    "rata_r": null,
    "induk_stat": {
     "selesai": 0,
-    "terbuka": 11,
-    "menunggu": 2,
+    "terbuka": 13,
+    "menunggu": 0,
     "rata_r": null
    }
   },
@@ -3524,8 +3678,8 @@
    "sejak": "2026-11-23",
    "belum_mulai": false,
    "selesai": 0,
-   "terbuka": 10,
-   "menunggu": 2,
+   "terbuka": 12,
+   "menunggu": 0,
    "rata_r": null,
    "induk_stat": {
     "selesai": 0,
@@ -3563,8 +3717,8 @@
    "rata_r": null,
    "induk_stat": {
     "selesai": 0,
-    "terbuka": 7,
-    "menunggu": 1,
+    "terbuka": 8,
+    "menunggu": 0,
     "rata_r": null
    }
   },
@@ -3575,8 +3729,8 @@
    "sejak": "2026-11-24",
    "belum_mulai": false,
    "selesai": 0,
-   "terbuka": 7,
-   "menunggu": 1,
+   "terbuka": 8,
+   "menunggu": 0,
    "rata_r": null,
    "induk_stat": {
     "selesai": 0,

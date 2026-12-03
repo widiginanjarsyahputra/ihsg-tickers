@@ -1,6 +1,6 @@
 {
  "diperbarui": "2026-12-03",
- "data_sampai": "2026-12-02",
+ "data_sampai": "2026-12-03",
  "dd25": 1,
  "zona": "normal",
  "masa": 25,
@@ -10,11 +10,6 @@
   "waspada": 5
  },
  "hari": [
-  {
-   "tgl": "2026-10-29",
-   "c": 5098.06,
-   "status": null
-  },
   {
    "tgl": "2026-10-30",
    "c": 5057.05,
@@ -134,11 +129,16 @@
    "tgl": "2026-12-02",
    "c": 5434.58,
    "status": null
+  },
+  {
+   "tgl": "2026-12-03",
+   "c": 5413.14,
+   "status": null
   }
  ],
  "akan_gugur": {
   "tgl": "2026-11-18",
-  "dalam": 15,
+  "dalam": 14,
   "menjadi": 0
  }
 }
