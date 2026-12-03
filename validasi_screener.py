@@ -28,7 +28,7 @@ def validasi(d):
             acuan = k.get('harga_acuan', tp)
             tanpa_tp = k.get('jenis_exit') == 'tanpa_tp'
             if (not all(isinstance(x, (int, float)) and math.isfinite(x) for x in (k['sl'], k['close'], entry, acuan))
-                    or not 0 < k['sl'] < entry or k['close'] <= 0 or acuan <= 0
+                    or not 0 < k['sl'] < entry < acuan or k['close'] <= 0
                     or (tanpa_tp and tp is not None and tp != acuan)
                     or (not tanpa_tp and (not isinstance(tp, (int, float)) or not math.isfinite(tp) or entry >= tp))):
                 raise ValueError('Rencana harga tidak valid')
