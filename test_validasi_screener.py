@@ -16,7 +16,11 @@ class Kontrak(unittest.TestCase):
 
     def test_tanpa_target(self):
         self.assertTrue(validasi(self.feed(self.kandidat(
-            jenis_exit='tanpa_tp', tp=None, harga_acuan=95))))
+            jenis_exit='tanpa_tp', tp=None, harga_acuan=120))))
+
+    def test_acuan_bukan_target_tetap_batas_entry(self):
+        with self.assertRaises(ValueError):
+            validasi(self.feed(self.kandidat(jenis_exit='tanpa_tp', tp=None, harga_acuan=95)))
 
     def test_entry_invalid(self):
         with self.assertRaises(ValueError):
