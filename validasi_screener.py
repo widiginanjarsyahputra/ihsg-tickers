@@ -23,7 +23,14 @@ def validasi(d):
         for k in p['kandidat']:
             if k['label'] not in ('SIAP','PANTAU') or k['prioritas']:
                 raise ValueError('Kandidat harian tidak valid')
-            if not all(math.isfinite(k[n]) for n in ('sl','close','tp')) or not 0<k['sl']<k['close']<k['tp']:
+            entry = k.get('entry', k['close'])
+            tp = k.get('tp')
+            acuan = k.get('harga_acuan', tp)
+            tanpa_tp = k.get('jenis_exit') == 'tanpa_tp'
+            if (not all(isinstance(x, (int, float)) and math.isfinite(x) for x in (k['sl'], k['close'], entry, acuan))
+                    or not 0 < k['sl'] < entry or k['close'] <= 0 or acuan <= 0
+                    or (tanpa_tp and tp is not None and tp != acuan)
+                    or (not tanpa_tp and (not isinstance(tp, (int, float)) or not math.isfinite(tp) or entry >= tp))):
                 raise ValueError('Rencana harga tidak valid')
             if k['siap_ai'] and (k['label']!='SIAP' or k['skor']<70 or d.get('alasan')):
                 raise ValueError('Kandidat AI tidak memenuhi pagar')
