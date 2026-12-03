@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-01",
+ "data_sampai": "2026-12-02",
  "ihsg": "Sideways",
- "cakupan": 315,
+ "cakupan": 322,
  "total": 322,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 29.8,
+ "breadth_pct": 28.3,
  "vol": "NORMAL",
  "dd25": 1,
  "zona_distribusi": "normal",
@@ -2094,14 +2094,44 @@
    },
    "kandidat": [
     {
-     "kode": "MAPA",
-     "skor": 72,
-     "close": 640.0,
-     "sl": 545.0,
-     "tp": 925.0,
-     "label": "SIAP",
+     "kode": "SRTG",
+     "skor": 67,
+     "close": 1740.0,
+     "sl": 1520.0,
+     "tp": 2400.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "BMRI",
+     "skor": 65,
+     "close": 4040.0,
+     "sl": 3550.0,
+     "tp": 5525.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "BBTN",
+     "skor": 62,
+     "close": 1015.0,
+     "sl": 835.0,
+     "tp": 1555.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "NSSS",
+     "skor": 60,
+     "close": 680.0,
+     "sl": 432.0,
+     "tp": 1425.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
@@ -2206,14 +2236,24 @@
    },
    "kandidat": [
     {
-     "kode": "MAPA",
-     "skor": 72,
-     "close": 640.0,
-     "sl": 545.0,
-     "tp": 925.0,
-     "label": "SIAP",
+     "kode": "SRTG",
+     "skor": 67,
+     "close": 1740.0,
+     "sl": 1520.0,
+     "tp": 2400.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "NSSS",
+     "skor": 60,
+     "close": 680.0,
+     "sl": 432.0,
+     "tp": 1425.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
@@ -6344,7 +6384,28 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-11-30"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "SRTG",
+     "skor": 67,
+     "close": 1740.0,
+     "sl": 1520.0,
+     "tp": 2400.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "NSSS",
+     "skor": 60,
+     "close": 680.0,
+     "sl": 432.0,
+     "tp": 1425.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -8748,24 +8809,54 @@
    },
    "kandidat": [
     {
-     "kode": "BBRI",
-     "skor": 82,
-     "close": 3120.0,
-     "sl": 2650.0,
-     "tp": 4530.0,
+     "kode": "BBCA",
+     "skor": 75,
+     "close": 6175.0,
+     "sl": 4830.0,
+     "tp": 10225.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
     },
     {
-     "kode": "MAPA",
-     "skor": 72,
-     "close": 640.0,
-     "sl": 545.0,
-     "tp": 925.0,
-     "label": "SIAP",
+     "kode": "SRTG",
+     "skor": 67,
+     "close": 1740.0,
+     "sl": 1520.0,
+     "tp": 2400.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "BMRI",
+     "skor": 65,
+     "close": 4040.0,
+     "sl": 3550.0,
+     "tp": 5525.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "BBTN",
+     "skor": 62,
+     "close": 1015.0,
+     "sl": 835.0,
+     "tp": 1555.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "NSSS",
+     "skor": 60,
+     "close": 680.0,
+     "sl": 432.0,
+     "tp": 1425.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
@@ -8994,28 +9085,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-11-30"
    },
-   "kandidat": [
-    {
-     "kode": "ACES",
-     "skor": 87,
-     "close": 360.0,
-     "sl": 326.0,
-     "tp": 496.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    },
-    {
-     "kode": "ASII",
-     "skor": 80,
-     "close": 5900.0,
-     "sl": 4590.0,
-     "tp": 11150.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "p_ftt_momentum70_ihsg",
@@ -9249,24 +9319,34 @@
    },
    "kandidat": [
     {
-     "kode": "BBRI",
-     "skor": 82,
-     "close": 3120.0,
-     "sl": 2650.0,
-     "tp": 4530.0,
+     "kode": "BBCA",
+     "skor": 75,
+     "close": 6175.0,
+     "sl": 4830.0,
+     "tp": 10225.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
     },
     {
-     "kode": "MAPA",
-     "skor": 72,
-     "close": 640.0,
-     "sl": 545.0,
-     "tp": 925.0,
-     "label": "SIAP",
+     "kode": "SRTG",
+     "skor": 67,
+     "close": 1740.0,
+     "sl": 1520.0,
+     "tp": 2400.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "BMRI",
+     "skor": 65,
+     "close": 4040.0,
+     "sl": 3550.0,
+     "tp": 5525.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
