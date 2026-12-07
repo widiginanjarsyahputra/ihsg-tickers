@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-04",
+ "data_sampai": "2026-12-07",
  "ihsg": "Sideways",
- "cakupan": 314,
- "total": 322,
+ "cakupan": 296,
+ "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 32.2,
+ "breadth_pct": 30.7,
  "vol": "NORMAL",
  "dd25": 1,
  "zona_distribusi": "normal",
@@ -120,26 +120,26 @@
       "r": null
      }
     },
-    "n6": 195,
-    "r6": -0.005279276645336388,
-    "stress6": -0.3173503206252505,
-    "stress_pf6": 0.66,
-    "n6_12": 146,
-    "r6_12": -0.36730145465507824,
-    "stress6_12": -0.65704967770084,
+    "n6": 188,
+    "r6": 0.0037277628145625436,
+    "stress6": -0.30667652591794253,
+    "stress_pf6": 0.67,
+    "n6_12": 145,
+    "r6_12": -0.36240520554402655,
+    "stress6_12": -0.6511540432941794,
     "stress_pf6_12": 0.4,
-    "n12_24": 386,
-    "r12_24": 0.08315007341904315,
-    "stress12_24": -0.20958788420623992,
-    "stress_pf12_24": 0.78,
-    "n12": 341,
-    "r12": -0.16027997456153076,
-    "stress12": -0.4627934471150922,
+    "n12_24": 388,
+    "r12_24": 0.03342780551001507,
+    "stress12_24": -0.25831018560254443,
+    "stress_pf12_24": 0.73,
+    "n12": 333,
+    "r12": -0.15569950568992807,
+    "stress12": -0.45667424369438175,
     "stress_pf12": 0.54,
-    "n24": 727,
-    "r24": -0.031031008233468178,
-    "stress24": -0.328354179876004,
-    "stress_pf24": 0.67,
+    "n24": 721,
+    "r24": -0.053922256389542615,
+    "stress24": -0.34992631784190886,
+    "stress_pf24": 0.64,
     "suara": [
      false,
      false,
@@ -149,7 +149,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -224,8 +224,8 @@
      "kananNilai": 1.0
     }
    ],
-   "selesai": 0,
-   "rata_r": null,
+   "selesai": 1,
+   "rata_r": 2.09,
    "backtest_lolos": false,
    "bukti_backtest": {
     "jenis": "induk",
@@ -235,26 +235,26 @@
     "independen": false,
     "aturan_keluar": "Antre di level breakout (high 20 hari) +1% selama 5 hari · SL level −4% · TP harga masuk +12%",
     "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
+    "n_forward": 1,
+    "r_forward": 2.09,
     "forward_siklus": {
      "kunci": "2026-11-27",
      "akhir_backtest": "2026-11-27",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": 2.09
      },
      "penilaian": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": 2.09
      }
     },
-    "n6": 31,
-    "r6": 0.08201685860502785,
-    "stress6": -0.20834550498528406,
-    "stress_pf6": 0.67,
+    "n6": 30,
+    "r6": 0.09848593907704731,
+    "stress6": -0.19020702181812693,
+    "stress_pf6": 0.7,
     "n6_12": 29,
     "r6_12": -0.7788353218451602,
     "stress6_12": -1.0933615232299794,
@@ -263,13 +263,13 @@
     "r12_24": -0.14188095945524265,
     "stress12_24": -0.4365461453482788,
     "stress_pf12_24": 0.47,
-    "n12": 60,
-    "r12": -0.3340616952792298,
-    "stress12": -0.6361032471368869,
+    "n12": 59,
+    "r12": -0.33273976544403777,
+    "stress12": -0.6341304208171731,
     "stress_pf12": 0.29,
-    "n24": 100,
-    "r24": -0.25718940094963494,
-    "stress24": -0.5562804064214435,
+    "n24": 99,
+    "r24": -0.2556250963576559,
+    "stress24": -0.5542983903246904,
     "stress_pf24": 0.36,
     "suara": [
      false,
@@ -280,7 +280,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -386,22 +386,22 @@
     "r6": 0.22208021725266489,
     "stress6": 0.11964775917541137,
     "stress_pf6": 1.0,
-    "n6_12": 1375,
-    "r6_12": 0.04285240968469144,
-    "stress6_12": -0.05349309967128333,
-    "stress_pf6_12": 0.98,
-    "n12_24": 1563,
-    "r12_24": 0.35067369669111503,
-    "stress12_24": 0.24060248393960534,
-    "stress_pf12_24": 2.34,
-    "n12": 1797,
-    "r12": 0.084941521979452,
-    "stress12": -0.012833421077346098,
-    "stress_pf12": 0.98,
-    "n24": 3360,
-    "r24": 0.20855443539443067,
-    "stress24": 0.10505953116714668,
-    "stress_pf24": 1.39,
+    "n6_12": 1344,
+    "r6_12": 0.04855057067947914,
+    "stress6_12": -0.04964654583186883,
+    "stress_pf6_12": 1.01,
+    "n12_24": 1535,
+    "r12_24": 0.3388967599816656,
+    "stress12_24": 0.2311377263964326,
+    "stress_pf12_24": 2.33,
+    "n12": 1766,
+    "r12": 0.09001688486627663,
+    "stress12": -0.009192300807479079,
+    "stress_pf12": 1.01,
+    "n24": 3301,
+    "r24": 0.2057486656303242,
+    "stress24": 0.10256371002499763,
+    "stress_pf24": 1.42,
     "suara": [
      true,
      false,
@@ -411,7 +411,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -502,7 +502,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -613,7 +613,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -715,26 +715,26 @@
       "r": null
      }
     },
-    "n6": 51,
-    "r6": -0.15524550543473148,
-    "stress6": -0.4037609966179073,
-    "stress_pf6": 0.43,
+    "n6": 50,
+    "r6": -0.1371604155434261,
+    "stress6": -0.3838487165502654,
+    "stress_pf6": 0.45,
     "n6_12": 49,
-    "r6_12": -0.4793233043950124,
-    "stress6_12": -0.7924349142796882,
+    "r6_12": -0.47951067077013404,
+    "stress6_12": -0.7927090639395521,
     "stress_pf6_12": 0.31,
     "n12_24": 110,
-    "r12_24": -0.04090120322470449,
-    "stress12_24": -0.2999048313884141,
-    "stress_pf12_24": 0.76,
-    "n12": 100,
-    "r12": -0.31404362692526905,
-    "stress12": -0.5942112162721797,
-    "stress_pf12": 0.36,
-    "n24": 210,
-    "r24": -0.1709690240344972,
-    "stress24": -0.4400507289521121,
-    "stress_pf24": 0.55,
+    "r12_24": -0.07223286214838709,
+    "stress12_24": -0.33129826119343436,
+    "stress_pf12_24": 0.72,
+    "n12": 99,
+    "r12": -0.3066065014637158,
+    "stress12": -0.5862139389954677,
+    "stress_pf12": 0.37,
+    "n24": 209,
+    "r24": -0.18325195445564807,
+    "stress24": -0.4520477927838713,
+    "stress_pf24": 0.54,
     "suara": [
      false,
      false,
@@ -744,7 +744,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -846,26 +846,26 @@
       "r": null
      }
     },
-    "n6": 24,
-    "r6": 0.41948845392686923,
-    "stress6": 0.07550628230657598,
-    "stress_pf6": 1.29,
+    "n6": 23,
+    "r6": 0.484053169314994,
+    "stress6": 0.1356276734627624,
+    "stress_pf6": 1.4,
     "n6_12": 41,
-    "r6_12": -0.6916131450319905,
-    "stress6_12": -0.9542400300952117,
+    "r6_12": -0.691699176074119,
+    "stress6_12": -0.9548983449510875,
     "stress_pf6_12": 0.27,
-    "n12_24": 115,
-    "r12_24": 0.6184190301119415,
-    "stress12_24": 0.3062713853453869,
-    "stress_pf12_24": 1.31,
-    "n12": 65,
-    "r12": -0.28136024695487294,
-    "stress12": -0.5740260070545515,
-    "stress_pf12": 0.52,
-    "n24": 180,
-    "r24": 0.29349873561559164,
-    "stress24": -0.011613784132368578,
-    "stress_pf24": 1.02,
+    "n12_24": 118,
+    "r12_24": 0.5748937744572051,
+    "stress12_24": 0.25682150440548907,
+    "stress_pf12_24": 1.27,
+    "n12": 64,
+    "r12": -0.26916317694990644,
+    "stress12": -0.56299055708361,
+    "stress_pf12": 0.53,
+    "n24": 182,
+    "r24": 0.2780825387975613,
+    "stress24": -0.03146405567858977,
+    "stress_pf24": 1.0,
     "suara": [
      true,
      false,
@@ -875,7 +875,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": "p_bandar_antre",
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -962,26 +962,26 @@
       "r": null
      }
     },
-    "n6": 207,
-    "r6": -0.2054315618151808,
-    "stress6": -0.325961128028016,
-    "stress_pf6": 0.44,
-    "n6_12": 165,
-    "r6_12": -0.2719277162872691,
-    "stress6_12": -0.38647895418018907,
-    "stress_pf6_12": 0.35,
-    "n12_24": 335,
-    "r12_24": 0.22466980193932373,
-    "stress12_24": 0.11969498504402665,
-    "stress_pf12_24": 1.59,
-    "n12": 372,
-    "r12": -0.23492582387941344,
-    "stress12": -0.3528037122084154,
-    "stress_pf12": 0.39,
-    "n24": 707,
-    "r24": -0.017154204856390853,
-    "stress24": -0.12891819087946485,
-    "stress_pf24": 0.86,
+    "n6": 196,
+    "r6": -0.17113228595794577,
+    "stress6": -0.289069690844526,
+    "stress_pf6": 0.48,
+    "n6_12": 148,
+    "r6_12": -0.3018495924265227,
+    "stress6_12": -0.4160098035609108,
+    "stress_pf6_12": 0.28,
+    "n12_24": 306,
+    "r12_24": 0.2559754907495091,
+    "stress12_24": 0.1521824814159783,
+    "stress_pf12_24": 1.76,
+    "n12": 344,
+    "r12": -0.22737112711303117,
+    "stress12": -0.3436834602690173,
+    "stress_pf12": 0.38,
+    "n24": 650,
+    "r24": 0.00017358837302631892,
+    "stress24": -0.11024503233731163,
+    "stress_pf24": 0.92,
     "suara": [
      false,
      false,
@@ -991,7 +991,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -1108,26 +1108,26 @@
       "r": null
      }
     },
-    "n6": 116,
-    "r6": 0.13766022149954146,
-    "stress6": -0.18068981522668912,
-    "stress_pf6": 0.84,
-    "n6_12": 98,
-    "r6_12": -0.37006213168661195,
-    "stress6_12": -0.6443597984858006,
-    "stress_pf6_12": 0.4,
+    "n6": 112,
+    "r6": 0.1697467118365432,
+    "stress6": -0.14661348067979654,
+    "stress_pf6": 0.88,
+    "n6_12": 97,
+    "r6_12": -0.362771457005468,
+    "stress6_12": -0.6354159132468226,
+    "stress_pf6_12": 0.41,
     "n12_24": 261,
-    "r12_24": 0.16412385653169667,
-    "stress12_24": -0.12474381577506216,
-    "stress_pf12_24": 0.84,
-    "n12": 214,
-    "r12": -0.09484814584738846,
-    "stress12": -0.39302466737338504,
-    "stress_pf12": 0.62,
-    "n24": 475,
-    "r24": 0.047450154407224596,
-    "stress24": -0.2456113994425172,
-    "stress_pf24": 0.74,
+    "r12_24": 0.07893414464715719,
+    "stress12_24": -0.20816346600563188,
+    "stress_pf12_24": 0.76,
+    "n12": 209,
+    "r12": -0.07740286891788288,
+    "stress12": -0.37347393981377514,
+    "stress_pf12": 0.63,
+    "n24": 470,
+    "r24": 0.009414068402277586,
+    "stress24": -0.28167386818840207,
+    "stress_pf24": 0.7,
     "suara": [
      false,
      false,
@@ -1137,7 +1137,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -1254,25 +1254,25 @@
       "r": null
      }
     },
-    "n6": 116,
-    "r6": 0.13766022149954146,
-    "stress6": -0.18068981522668912,
-    "stress_pf6": 0.84,
-    "n6_12": 46,
-    "r6_12": -0.7325427191896199,
-    "stress6_12": -1.0130350506798669,
-    "stress_pf6_12": 0.14,
-    "n12_24": 181,
-    "r12_24": -0.147801865424271,
-    "stress12_24": -0.4432270398054218,
-    "stress_pf12_24": 0.53,
-    "n12": 162,
-    "r12": -0.10943444067145475,
-    "stress12": -0.4170347586269739,
-    "stress_pf12": 0.57,
-    "n24": 343,
-    "r24": -0.1296808076692966,
-    "stress24": -0.43085634140627166,
+    "n6": 112,
+    "r6": 0.1697467118365432,
+    "stress6": -0.14661348067979654,
+    "stress_pf6": 0.88,
+    "n6_12": 57,
+    "r6_12": -0.4527231313182347,
+    "stress6_12": -0.7239128832301902,
+    "stress_pf6_12": 0.29,
+    "n12_24": 185,
+    "r12_24": -0.20862830364225182,
+    "stress12_24": -0.5028899994545245,
+    "stress_pf12_24": 0.48,
+    "n12": 169,
+    "r12": -0.04019873822157696,
+    "stress12": -0.34132393006069844,
+    "stress_pf12": 0.64,
+    "n24": 354,
+    "r24": -0.12821983879452856,
+    "stress24": -0.4257581753653816,
     "stress_pf24": 0.55,
     "suara": [
      false,
@@ -1283,133 +1283,12 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_ftt_naik",
-   "nama": "Follow The Trend · Uptrend+",
-   "jenis": "varian",
-   "aktif": false,
-   "riset": true,
-   "akar": "b_ftt",
-   "gaya": "swing",
-   "aturan_keluar": "SL support 20 hari · TP R:R 3",
-   "kondisi": [
-    {
-     "kiri": "ma20",
-     "op": ">",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "ma50Naik",
-     "op": ">",
-     "kananNilai": 0.0
-    },
-    {
-     "kiri": "high",
-     "op": ">",
-     "kananMetrik": "ma20"
-    },
-    {
-     "kiri": "high",
-     "op": ">",
-     "kananMetrik": "high20"
-    },
-    {
-     "kiri": "prevHigh",
-     "op": "<=",
-     "kananMetrik": "prevHigh20"
-    },
-    {
-     "kiri": "low150Pct",
-     "op": ">",
-     "kananNilai": 50.0
-    },
-    {
-     "kiri": "nilai",
-     "op": ">",
-     "kananNilai": 4.0
-    },
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 70.0
-    },
-    {
-     "kiri": "mcap",
-     "op": ">",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "nilaiAvg20",
-     "op": "<=",
-     "kananNilai": 18.0
-    }
-   ],
-   "selesai": 0,
-   "rata_r": null,
-   "backtest_lolos": false,
-   "bukti_backtest": {
-    "jenis": "varian",
-    "akar": "b_ftt",
-    "profil_keluar": "b_ftt",
-    "basis": "b_ftt",
-    "independen": false,
-    "aturan_keluar": "SL support 20 hari · TP R:R 3",
-    "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
-    "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
-     "terakhir_selesai": null,
-     "evaluasi_penutupan": null,
-     "progres": {
-      "n": 0,
-      "r": null
-     },
-     "penilaian": {
-      "n": 0,
-      "r": null
-     }
-    },
-    "n6": 71,
-    "r6": -0.14400830463255332,
-    "stress6": -0.2935885144502713,
-    "stress_pf6": 0.69,
-    "n6_12": 62,
-    "r6_12": -0.3917087756121005,
-    "stress6_12": -0.5305324953872372,
-    "stress_pf6_12": 0.41,
-    "n12_24": 118,
-    "r12_24": 0.1773928868001171,
-    "stress12_24": 0.054869003180061146,
-    "stress_pf12_24": 1.61,
-    "n12": 133,
-    "r12": -0.25947769711925955,
-    "stress12": -0.40404360330810524,
-    "stress_pf12": 0.54,
-    "n24": 251,
-    "r24": -0.054096307069512725,
-    "stress24": -0.18829982814633767,
-    "stress_pf24": 0.94,
-    "suara": [
-     false,
-     false,
-     true,
-     false
-    ],
-    "jumlah_suara": 1,
-    "aktif": false,
-    "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
-   },
-   "kandidat": []
-  },
-  {
-   "id": "o_ftt_breadth_lebar",
+   "id": "o_ftt_breadth_lebar_79fe621c",
    "nama": "Follow The Trend · Breadth lebar+",
    "jenis": "varian",
    "aktif": false,
@@ -1464,9 +1343,9 @@
      "kananNilai": 1.0
     },
     {
-     "kiri": "nilaiAvg20",
+     "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 19.0
+     "kananNilai": 12.0
     }
    ],
    "selesai": 0,
@@ -1483,8 +1362,8 @@
     "n_forward": 0,
     "r_forward": null,
     "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
@@ -1496,26 +1375,26 @@
       "r": null
      }
     },
-    "n6": 90,
-    "r6": -0.14085709674031738,
-    "stress6": -0.28372213687336045,
-    "stress_pf6": 0.66,
-    "n6_12": 35,
-    "r6_12": -0.5071618043860359,
-    "stress6_12": -0.6545373641563935,
-    "stress_pf6_12": 0.25,
-    "n12_24": 104,
-    "r12_24": 0.2974770697640906,
-    "stress12_24": 0.1744738140342631,
-    "stress_pf12_24": 1.95,
-    "n12": 125,
-    "r12": -0.24342241488111843,
-    "stress12": -0.38755040051260975,
-    "stress_pf12": 0.52,
-    "n24": 229,
-    "r24": 0.002226259368233952,
-    "stress24": -0.13230796246512164,
-    "stress_pf24": 1.05,
+    "n6": 62,
+    "r6": -0.06326698972009041,
+    "stress6": -0.19933726544930652,
+    "stress_pf6": 0.82,
+    "n6_12": 22,
+    "r6_12": -0.4373804625707672,
+    "stress6_12": -0.5770500927712633,
+    "stress_pf6_12": 0.36,
+    "n12_24": 93,
+    "r12_24": 0.47829905308275733,
+    "stress12_24": 0.35960047262696876,
+    "stress_pf12_24": 2.57,
+    "n12": 84,
+    "r12": -0.1612490897524105,
+    "stress12": -0.29826205355743796,
+    "stress_pf12": 0.65,
+    "n24": 177,
+    "r24": 0.17478468021183036,
+    "stress24": 0.047394527997080806,
+    "stress_pf24": 1.47,
     "suara": [
      false,
      false,
@@ -1525,12 +1404,133 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_ma50_ftt_naik",
+   "id": "o_ftt_vol_normal",
+   "nama": "Follow The Trend · Volatilitas IHSG normal+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "b_ftt",
+    "independen": false,
+    "aturan_keluar": "SL support 20 hari · TP R:R 3",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 60,
+    "r6": -0.07106031874868736,
+    "stress6": -0.20273234395469805,
+    "stress_pf6": 0.79,
+    "n6_12": 0,
+    "r6_12": null,
+    "stress6_12": null,
+    "stress_pf6_12": null,
+    "n12_24": 57,
+    "r12_24": 0.4881854862761765,
+    "stress12_24": 0.3558159317547471,
+    "stress_pf12_24": 2.2,
+    "n12": 60,
+    "r12": -0.07106031874868736,
+    "stress12": -0.20273234395469805,
+    "stress_pf12": 0.79,
+    "n24": 117,
+    "r24": 0.20139276575060525,
+    "stress24": 0.06938091857041628,
+    "stress_pf24": 1.45,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_ma50_ftt_naik_7ccfe42a",
    "nama": "Follow The Trend · IHSG > MA50 · Uptrend+",
    "jenis": "varian",
    "aktif": false,
@@ -1590,9 +1590,9 @@
      "kananNilai": 1.0
     },
     {
-     "kiri": "nilaiAvg20",
+     "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 18.0
+     "kananNilai": 12.0
     }
    ],
    "selesai": 0,
@@ -1609,8 +1609,8 @@
     "n_forward": 0,
     "r_forward": null,
     "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
@@ -1622,26 +1622,26 @@
       "r": null
      }
     },
-    "n6": 71,
-    "r6": -0.14400830463255332,
-    "stress6": -0.2935885144502713,
-    "stress_pf6": 0.69,
-    "n6_12": 62,
-    "r6_12": -0.3917087756121005,
-    "stress6_12": -0.5305324953872372,
-    "stress_pf6_12": 0.41,
-    "n12_24": 118,
-    "r12_24": 0.1773928868001171,
-    "stress12_24": 0.054869003180061146,
-    "stress_pf12_24": 1.61,
-    "n12": 133,
-    "r12": -0.25947769711925955,
-    "stress12": -0.40404360330810524,
-    "stress_pf12": 0.54,
-    "n24": 251,
-    "r24": -0.054096307069512725,
-    "stress24": -0.18829982814633767,
-    "stress_pf24": 0.94,
+    "n6": 52,
+    "r6": -0.025197520006973582,
+    "stress6": -0.16619287492274287,
+    "stress_pf6": 0.93,
+    "n6_12": 32,
+    "r6_12": -0.48606993998427744,
+    "stress6_12": -0.614861823282479,
+    "stress_pf6_12": 0.25,
+    "n12_24": 102,
+    "r12_24": 0.3075834884833513,
+    "stress12_24": 0.18513629071687077,
+    "stress_pf12_24": 1.85,
+    "n12": 84,
+    "r12": -0.20076796571261316,
+    "stress12": -0.33711437905978514,
+    "stress_pf12": 0.59,
+    "n24": 186,
+    "r24": 0.07800541239485116,
+    "stress24": -0.05071885047258676,
+    "stress_pf24": 1.16,
     "suara": [
      false,
      false,
@@ -1651,13 +1651,13 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_ma50_ftt_vol_normal",
-   "nama": "Follow The Trend · IHSG > MA50 · Volatilitas IHSG normal+",
+   "id": "o_ma50_ftt_breadth_lebar",
+   "nama": "Follow The Trend · IHSG > MA50 · Breadth lebar+",
    "jenis": "varian",
    "aktif": false,
    "riset": true,
@@ -1716,9 +1716,9 @@
      "kananNilai": 1.0
     },
     {
-     "kiri": "nilaiAvg20",
+     "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 15.0
+     "kananNilai": 12.0
     }
    ],
    "selesai": 0,
@@ -1735,8 +1735,8 @@
     "n_forward": 0,
     "r_forward": null,
     "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
@@ -1748,26 +1748,26 @@
       "r": null
      }
     },
-    "n6": 77,
-    "r6": -0.10539023225831845,
-    "stress6": -0.24313442449335357,
-    "stress_pf6": 0.73,
-    "n6_12": 0,
-    "r6_12": null,
-    "stress6_12": null,
-    "stress_pf6_12": null,
-    "n12_24": 61,
-    "r12_24": 0.3288830364039819,
-    "stress12_24": 0.19802697010771234,
-    "stress_pf12_24": 1.56,
-    "n12": 77,
-    "r12": -0.10539023225831845,
-    "stress12": -0.24313442449335357,
-    "stress_pf12": 0.73,
-    "n24": 138,
-    "r24": 0.086571140121394,
-    "stress24": -0.04812830079288238,
-    "stress_pf24": 1.04,
+    "n6": 62,
+    "r6": -0.06326698972009041,
+    "stress6": -0.19933726544930652,
+    "stress_pf6": 0.82,
+    "n6_12": 22,
+    "r6_12": -0.4373804625707672,
+    "stress6_12": -0.5770500927712633,
+    "stress_pf6_12": 0.36,
+    "n12_24": 93,
+    "r12_24": 0.47829905308275733,
+    "stress12_24": 0.35960047262696876,
+    "stress_pf12_24": 2.57,
+    "n12": 84,
+    "r12": -0.1612490897524105,
+    "stress12": -0.29826205355743796,
+    "stress_pf12": 0.65,
+    "n24": 177,
+    "r24": 0.17478468021183036,
+    "stress24": 0.047394527997080806,
+    "stress_pf24": 1.47,
     "suara": [
      false,
      false,
@@ -1777,122 +1777,16 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_pocket_pivot_hari_rabu",
-   "nama": "Pocket Pivot · keluar ala Aseng ACC · Hari Rabu+",
+   "id": "o_pocket_pivot_vol_normal",
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Volatilitas IHSG normal+",
    "jenis": "varian",
-   "aktif": false,
-   "riset": true,
-   "akar": "b_aseng",
-   "gaya": "swing",
-   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
-   "kondisi": [
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 100.0
-    },
-    {
-     "kiri": "nilaiAvg20",
-     "op": ">=",
-     "kananNilai": 5.0
-    },
-    {
-     "kiri": "mcap",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "ihsgAtasMa50",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "pp10",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "ma20",
-     "op": ">=",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "nilaiAvg20",
-     "op": "<=",
-     "kananNilai": 20.0
-    }
-   ],
-   "selesai": 0,
-   "rata_r": null,
-   "backtest_lolos": false,
-   "bukti_backtest": {
-    "jenis": "varian",
-    "akar": "b_aseng",
-    "profil_keluar": "b_aseng",
-    "basis": "p_pocket_pivot",
-    "independen": false,
-    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
-    "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
-    "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
-     "terakhir_selesai": null,
-     "evaluasi_penutupan": null,
-     "progres": {
-      "n": 0,
-      "r": null
-     },
-     "penilaian": {
-      "n": 0,
-      "r": null
-     }
-    },
-    "n6": 60,
-    "r6": -0.006510520484019648,
-    "stress6": -0.18700724393546533,
-    "stress_pf6": 0.96,
-    "n6_12": 48,
-    "r6_12": 0.07465797107117593,
-    "stress6_12": -0.10593175407737292,
-    "stress_pf6_12": 0.95,
-    "n12_24": 98,
-    "r12_24": 0.16015975492161785,
-    "stress12_24": -0.031027530270972103,
-    "stress_pf12_24": 1.91,
-    "n12": 108,
-    "r12": 0.029564364651622828,
-    "stress12": -0.1509736928874242,
-    "stress_pf12": 0.95,
-    "n24": 206,
-    "r24": 0.09169226876064956,
-    "stress24": -0.09391192620581111,
-    "stress_pf24": 1.31,
-    "suara": [
-     false,
-     false,
-     false,
-     false
-    ],
-    "jumlah_suara": 0,
-    "aktif": false,
-    "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
-   },
-   "kandidat": []
-  },
-  {
-   "id": "o_pocket_pivot_breadth_lebar",
-   "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
-   "jenis": "varian",
-   "aktif": false,
-   "riset": true,
+   "aktif": true,
+   "riset": false,
    "akar": "b_aseng",
    "gaya": "swing",
    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
@@ -1930,12 +1824,12 @@
     {
      "kiri": "pctHigh52",
      "op": ">=",
-     "kananNilai": 92.0
+     "kananNilai": 91.0
     }
    ],
    "selesai": 0,
    "rata_r": null,
-   "backtest_lolos": false,
+   "backtest_lolos": true,
    "bukti_backtest": {
     "jenis": "varian",
     "akar": "b_aseng",
@@ -1943,12 +1837,12 @@
     "basis": "p_pocket_pivot",
     "independen": false,
     "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
-    "pernah_aktif": false,
+    "pernah_aktif": true,
     "n_forward": 0,
     "r_forward": null,
     "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
@@ -1961,227 +1855,25 @@
      }
     },
     "n6": 134,
-    "r6": 0.22579579215128712,
-    "stress6": 0.09299682985910407,
-    "stress_pf6": 1.2,
-    "n6_12": 266,
-    "r6_12": -0.25145973001597083,
-    "stress6_12": -0.35268236213807935,
-    "stress_pf6_12": 0.49,
-    "n12_24": 422,
-    "r12_24": 0.11105729842236738,
-    "stress12_24": -0.018834048456062423,
-    "stress_pf12_24": 1.38,
-    "n12": 400,
-    "r12": -0.09157913008993943,
-    "stress12": -0.20337983281902272,
-    "stress_pf12": 0.61,
-    "n24": 822,
-    "r24": 0.012450763866500198,
-    "stress24": -0.10863734984923044,
-    "stress_pf24": 0.94,
-    "suara": [
-     true,
-     false,
-     false,
-     false
-    ],
-    "jumlah_suara": 1,
-    "aktif": false,
-    "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
-   },
-   "kandidat": []
-  },
-  {
-   "id": "o_golden_cross_dasar_samping_40588e98",
-   "nama": "Golden Cross MA20/50 dasar · Sideways+",
-   "jenis": "varian",
-   "aktif": true,
-   "riset": false,
-   "akar": "b_ftt",
-   "gaya": "swing",
-   "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
-   "kondisi": [
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 100.0
-    },
-    {
-     "kiri": "nilai",
-     "op": ">",
-     "kananNilai": 2.0
-    },
-    {
-     "kiri": "mcap",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "ma20",
-     "op": ">",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "prevMA20",
-     "op": "<",
-     "kananMetrik": "prevMA50"
-    },
-    {
-     "kiri": "posTutup",
-     "op": "<=",
-     "kananNilai": 54.0
-    }
-   ],
-   "selesai": 0,
-   "rata_r": null,
-   "backtest_lolos": true,
-   "bukti_backtest": {
-    "jenis": "varian",
-    "akar": "b_ftt",
-    "profil_keluar": "b_ftt",
-    "basis": "p_golden_cross_dasar",
-    "independen": false,
-    "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
-    "pernah_aktif": true,
-    "n_forward": 0,
-    "r_forward": null,
-    "forward_siklus": {
-     "kunci": "2026-11-30",
-     "akhir_backtest": "2026-11-30",
-     "terakhir_selesai": null,
-     "evaluasi_penutupan": null,
-     "progres": {
-      "n": 0,
-      "r": null
-     },
-     "penilaian": {
-      "n": 0,
-      "r": null
-     }
-    },
-    "n6": 34,
-    "r6": 0.31527469255534935,
-    "stress6": 0.20069707131066972,
-    "stress_pf6": 2.4,
-    "n6_12": 17,
-    "r6_12": -0.07247161185446661,
-    "stress6_12": -0.1613952759519398,
-    "stress_pf6_12": 0.29,
-    "n12_24": 34,
-    "r12_24": 0.29700456678449383,
-    "stress12_24": 0.2062714730861979,
-    "stress_pf12_24": 2.42,
-    "n12": 51,
-    "r12": 0.18602592441874408,
-    "stress12": 0.07999962222313325,
-    "stress_pf12": 1.07,
-    "n24": 85,
-    "r24": 0.2304173813650439,
-    "stress24": 0.13050836256835904,
-    "stress_pf24": 1.52,
-    "suara": [
-     true,
-     false,
-     true,
-     false
-    ],
-    "jumlah_suara": 2,
-    "aktif": true,
-    "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
-   },
-   "kandidat": []
-  },
-  {
-   "id": "o_golden_cross_dasar_vol_normal",
-   "nama": "Golden Cross MA20/50 dasar · Volatilitas IHSG normal+",
-   "jenis": "varian",
-   "aktif": true,
-   "riset": false,
-   "akar": "b_ftt",
-   "gaya": "swing",
-   "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
-   "kondisi": [
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 100.0
-    },
-    {
-     "kiri": "nilai",
-     "op": ">",
-     "kananNilai": 2.0
-    },
-    {
-     "kiri": "mcap",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "ma20",
-     "op": ">",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "prevMA20",
-     "op": "<",
-     "kananMetrik": "prevMA50"
-    },
-    {
-     "kiri": "nilai",
-     "op": "<=",
-     "kananNilai": 15.0
-    }
-   ],
-   "selesai": 0,
-   "rata_r": null,
-   "backtest_lolos": true,
-   "bukti_backtest": {
-    "jenis": "varian",
-    "akar": "b_ftt",
-    "profil_keluar": "b_ftt",
-    "basis": "p_golden_cross_dasar",
-    "independen": false,
-    "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
-    "pernah_aktif": true,
-    "n_forward": 0,
-    "r_forward": null,
-    "forward_siklus": {
-     "kunci": "2026-11-30",
-     "akhir_backtest": "2026-11-30",
-     "terakhir_selesai": null,
-     "evaluasi_penutupan": null,
-     "progres": {
-      "n": 0,
-      "r": null
-     },
-     "penilaian": {
-      "n": 0,
-      "r": null
-     }
-    },
-    "n6": 17,
-    "r6": 0.34876444133239803,
-    "stress6": 0.20201766047014963,
-    "stress_pf6": 2.35,
+    "r6": 0.2055550916532784,
+    "stress6": 0.071170245504319,
+    "stress_pf6": 1.01,
     "n6_12": 0,
     "r6_12": null,
     "stress6_12": null,
     "stress_pf6_12": null,
-    "n12_24": 14,
-    "r12_24": 0.4255352982378806,
-    "stress12_24": 0.2538242665657352,
-    "stress_pf12_24": 3.05,
-    "n12": 17,
-    "r12": 0.34876444133239803,
-    "stress12": 0.20201766047014963,
-    "stress_pf12": 2.35,
-    "n24": 31,
-    "r24": 0.383435150902616,
-    "stress24": 0.22541419225525275,
-    "stress_pf24": 2.66,
+    "n12_24": 334,
+    "r12_24": 0.23798130775858872,
+    "stress12_24": 0.10273385426688876,
+    "stress_pf12_24": 2.14,
+    "n12": 134,
+    "r12": 0.2055550916532784,
+    "stress12": 0.071170245504319,
+    "stress_pf12": 1.01,
+    "n24": 468,
+    "r24": 0.2286968783609143,
+    "stress24": 0.09369641073230688,
+    "stress_pf24": 1.82,
     "suara": [
      true,
      false,
@@ -2191,19 +1883,19 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_koreksi_reli20_breadth_lebar",
-   "nama": "Koreksi setelah reli 20% · Breadth lebar+",
+   "id": "o_pocket_pivot_breadth_lebar_14bb73c8",
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
    "jenis": "varian",
-   "aktif": false,
-   "riset": true,
-   "akar": "b_sw_kor",
+   "aktif": true,
+   "riset": false,
+   "akar": "b_aseng",
    "gaya": "swing",
-   "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
    "kondisi": [
     {
      "kiri": "harga",
@@ -2226,163 +1918,37 @@
      "kananNilai": 1.0
     },
     {
-     "kiri": "chg20",
+     "kiri": "pp10",
      "op": ">=",
-     "kananNilai": 20.0
+     "kananNilai": 1.0
     },
     {
-     "kiri": "chg5",
+     "kiri": "ma20",
      "op": ">=",
-     "kananNilai": -10.0
-    },
-    {
-     "kiri": "chg5",
-     "op": "<=",
-     "kananNilai": -3.0
-    },
-    {
-     "kiri": "harga",
-     "op": ">",
-     "kananMetrik": "ma20"
+     "kananMetrik": "ma50"
     },
     {
      "kiri": "dariMa20",
      "op": ">=",
-     "kananNilai": 4.5
+     "kananNilai": 11.5
     }
    ],
    "selesai": 0,
    "rata_r": null,
-   "backtest_lolos": false,
+   "backtest_lolos": true,
    "bukti_backtest": {
     "jenis": "varian",
-    "akar": "b_sw_kor",
-    "profil_keluar": "b_sw_kor",
-    "basis": "p_koreksi_reli20",
+    "akar": "b_aseng",
+    "profil_keluar": "b_aseng",
+    "basis": "p_pocket_pivot",
     "independen": false,
-    "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
-    "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
-    "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
-     "terakhir_selesai": null,
-     "evaluasi_penutupan": null,
-     "progres": {
-      "n": 0,
-      "r": null
-     },
-     "penilaian": {
-      "n": 0,
-      "r": null
-     }
-    },
-    "n6": 64,
-    "r6": 0.0850023609774855,
-    "stress6": -0.11554344345753687,
-    "stress_pf6": 0.91,
-    "n6_12": 44,
-    "r6_12": -1.3560345272489553,
-    "stress6_12": -1.6770909683056117,
-    "stress_pf6_12": 0.3,
-    "n12_24": 92,
-    "r12_24": 1.1100284004013334,
-    "stress12_24": 0.8751479013198514,
-    "stress_pf12_24": 2.75,
-    "n12": 108,
-    "r12": -0.5020867416332869,
-    "stress12": -0.7517294720993447,
-    "stress_pf12": 0.59,
-    "n24": 200,
-    "r24": 0.23948622370263842,
-    "stress24": -0.0033658803265149573,
-    "stress_pf24": 1.39,
-    "suara": [
-     false,
-     false,
-     true,
-     false
-    ],
-    "jumlah_suara": 1,
-    "aktif": false,
-    "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
-   },
-   "kandidat": []
-  },
-  {
-   "id": "o_koreksi_reli20_vol_normal",
-   "nama": "Koreksi setelah reli 20% · Volatilitas IHSG normal+",
-   "jenis": "varian",
-   "aktif": false,
-   "riset": true,
-   "akar": "b_sw_kor",
-   "gaya": "swing",
-   "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
-   "kondisi": [
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 100.0
-    },
-    {
-     "kiri": "nilaiAvg20",
-     "op": ">=",
-     "kananNilai": 5.0
-    },
-    {
-     "kiri": "mcap",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "ihsgAtasMa50",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "chg20",
-     "op": ">=",
-     "kananNilai": 20.0
-    },
-    {
-     "kiri": "chg5",
-     "op": ">=",
-     "kananNilai": -10.0
-    },
-    {
-     "kiri": "chg5",
-     "op": "<=",
-     "kananNilai": -3.0
-    },
-    {
-     "kiri": "harga",
-     "op": ">",
-     "kananMetrik": "ma20"
-    },
-    {
-     "kiri": "pctHigh52",
-     "op": "<=",
-     "kananNilai": 83.0
-    }
-   ],
-   "selesai": 0,
-   "rata_r": null,
-   "backtest_lolos": false,
-   "bukti_backtest": {
-    "jenis": "varian",
-    "akar": "b_sw_kor",
-    "profil_keluar": "b_sw_kor",
-    "basis": "p_koreksi_reli20",
-    "independen": false,
-    "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
     "pernah_aktif": true,
     "n_forward": 0,
     "r_forward": null,
     "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
@@ -2394,36 +1960,36 @@
       "r": null
      }
     },
-    "n6": 49,
-    "r6": 0.11731194715259936,
-    "stress6": -0.05112641343118879,
-    "stress_pf6": 0.93,
-    "n6_12": 0,
-    "r6_12": null,
-    "stress6_12": null,
-    "stress_pf6_12": null,
-    "n12_24": 16,
-    "r12_24": 3.196033035862809,
-    "stress12_24": 3.0142534015924376,
-    "stress_pf12_24": 6.67,
-    "n12": 49,
-    "r12": 0.11731194715259936,
-    "stress12": -0.05112641343118879,
-    "stress_pf12": 0.93,
-    "n24": 65,
-    "r24": 0.8751509843735735,
-    "stress24": 0.7034286179592423,
-    "stress_pf24": 2.08,
+    "n6": 269,
+    "r6": 0.12989021551833396,
+    "stress6": 0.03928063223540026,
+    "stress_pf6": 1.27,
+    "n6_12": 252,
+    "r6_12": -0.15433664715290124,
+    "stress6_12": -0.22013593024711509,
+    "stress_pf6_12": 0.54,
+    "n12_24": 492,
+    "r12_24": 0.22826064599267992,
+    "stress12_24": 0.1449876617598429,
+    "stress_pf12_24": 1.69,
+    "n12": 521,
+    "r12": -0.007586117290017736,
+    "stress12": -0.08619532504980872,
+    "stress_pf12": 0.75,
+    "n24": 1013,
+    "r24": 0.10696137287295099,
+    "stress24": 0.026087033795550243,
+    "stress_pf24": 1.13,
     "suara": [
-     false,
+     true,
      false,
      true,
      false
     ],
-    "jumlah_suara": 1,
-    "aktif": false,
+    "jumlah_suara": 2,
+    "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -2505,26 +2071,26 @@
       "r": null
      }
     },
-    "n6": 40,
-    "r6": 0.31052829480887173,
-    "stress6": 0.1277643874773921,
-    "stress_pf6": 1.25,
-    "n6_12": 29,
-    "r6_12": -0.7617662293355261,
-    "stress6_12": -0.891529550635202,
-    "stress_pf6_12": 0.19,
-    "n12_24": 93,
-    "r12_24": 0.38649630588335926,
-    "stress12_24": 0.20824087339377886,
-    "stress_pf12_24": 1.39,
+    "n6": 39,
+    "r6": 0.3450097895475607,
+    "stress6": 0.16209969228450474,
+    "stress_pf6": 1.31,
+    "n6_12": 30,
+    "r6_12": -0.41904080653869585,
+    "stress6_12": -0.5513022909606077,
+    "stress_pf6_12": 0.48,
+    "n12_24": 96,
+    "r12_24": 0.4485355237619219,
+    "stress12_24": 0.26705857115992365,
+    "stress_pf12_24": 1.49,
     "n12": 69,
-    "r12": -0.14014621533877375,
-    "stress12": -0.30063451404819086,
-    "stress_pf12": 0.64,
-    "n24": 162,
-    "r24": 0.16218560239985808,
-    "stress24": -0.008502347183356414,
-    "stress_pf24": 1.02,
+    "r12": 0.0128138782057101,
+    "stress12": -0.14807508303945716,
+    "stress_pf12": 0.83,
+    "n24": 165,
+    "r24": 0.26632465380205145,
+    "stress24": 0.09345722485836444,
+    "stress_pf24": 1.18,
     "suara": [
      true,
      false,
@@ -2534,16 +2100,16 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_lanjutan_lonjakan_vol_normal_ddf8b7a7",
+   "id": "o_lanjutan_lonjakan_vol_normal_503c76cb",
    "nama": "Lanjutan sehari setelah lonjakan · Volatilitas IHSG normal+",
    "jenis": "varian",
-   "aktif": true,
-   "riset": false,
+   "aktif": false,
+   "riset": true,
    "akar": "b_sw_kor",
    "gaya": "swing",
    "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
@@ -2586,12 +2152,12 @@
     {
      "kiri": "posTutup",
      "op": "<=",
-     "kananNilai": 78.0
+     "kananNilai": 79.0
     }
    ],
    "selesai": 0,
    "rata_r": null,
-   "backtest_lolos": true,
+   "backtest_lolos": false,
    "bukti_backtest": {
     "jenis": "varian",
     "akar": "b_sw_kor",
@@ -2599,12 +2165,12 @@
     "basis": "p_lanjutan_lonjakan",
     "independen": false,
     "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
-    "pernah_aktif": true,
+    "pernah_aktif": false,
     "n_forward": 0,
     "r_forward": null,
     "forward_siklus": {
-     "kunci": "2026-11-30",
-     "akhir_backtest": "2026-11-30",
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
@@ -2616,26 +2182,177 @@
       "r": null
      }
     },
-    "n6": 32,
-    "r6": 0.29258521497812023,
-    "stress6": 0.10649011275696624,
-    "stress_pf6": 1.24,
+    "n6": 38,
+    "r6": 0.15838293020202618,
+    "stress6": -0.022457049098691038,
+    "stress_pf6": 1.04,
     "n6_12": 0,
     "r6_12": null,
     "stress6_12": null,
     "stress_pf6_12": null,
-    "n12_24": 56,
-    "r12_24": 0.35811571333007436,
-    "stress12_24": 0.17396211387771351,
-    "stress_pf12_24": 1.25,
-    "n12": 32,
-    "r12": 0.29258521497812023,
-    "stress12": 0.10649011275696624,
-    "stress_pf12": 1.24,
-    "n24": 88,
-    "r24": 0.334286441202091,
-    "stress24": 0.14942684074289642,
-    "stress_pf24": 1.24,
+    "n12_24": 60,
+    "r12_24": 0.45144281302822514,
+    "stress12_24": 0.2701014862629893,
+    "stress_pf12_24": 1.45,
+    "n12": 38,
+    "r12": 0.15838293020202618,
+    "stress12": -0.022457049098691038,
+    "stress_pf12": 1.04,
+    "n24": 98,
+    "r24": 0.3378073482588825,
+    "stress24": 0.15666042153090926,
+    "stress_pf24": 1.28,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_sw_kor_naik_naik",
+   "nama": "Swing · Beli Saat Koreksi · Uptrend+ · Uptrend+",
+   "jenis": "varian",
+   "aktif": true,
+   "riset": false,
+   "akar": "b_sw_kor",
+   "gaya": "swing",
+   "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "lowMa20",
+     "op": "<=",
+     "kananNilai": 1.5
+    },
+    {
+     "kiri": "dariMa20",
+     "op": ">=",
+     "kananNilai": -2.0
+    },
+    {
+     "kiri": "dariMa20",
+     "op": "<=",
+     "kananNilai": 4.0
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 40.0
+    },
+    {
+     "kiri": "rsi",
+     "op": "<=",
+     "kananNilai": 60.0
+    },
+    {
+     "kiri": "chg",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "posTutup",
+     "op": ">=",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 55.0
+    },
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 15.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": true,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_sw_kor",
+    "profil_keluar": "b_sw_kor",
+    "basis": "o_sw_kor_naik",
+    "independen": false,
+    "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
+    "pernah_aktif": true,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 54,
+    "r6": 0.5990466367226597,
+    "stress6": 0.27082459297068057,
+    "stress_pf6": 1.33,
+    "n6_12": 33,
+    "r6_12": -0.7780930673620707,
+    "stress6_12": -1.1038048592074299,
+    "stress_pf6_12": 0.06,
+    "n12_24": 97,
+    "r12_24": 0.6205093073311416,
+    "stress12_24": 0.29026173925747956,
+    "stress_pf12_24": 1.21,
+    "n12": 87,
+    "r12": 0.07668330069052055,
+    "stress12": -0.2505865785451545,
+    "stress_pf12": 0.74,
+    "n24": 184,
+    "r24": 0.3633741846260653,
+    "stress24": 0.0345345455138428,
+    "stress_pf24": 0.99,
     "suara": [
      true,
      false,
@@ -2645,13 +2362,13 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
   {
-   "id": "o_sw_kor_naik_naik",
-   "nama": "Swing · Beli Saat Koreksi · Uptrend+ · Uptrend+",
+   "id": "o_sw_kor_breadth_lebar_breadth_lebar",
+   "nama": "Swing · Beli Saat Koreksi · Breadth lebar+ · Breadth lebar+",
    "jenis": "varian",
    "aktif": false,
    "riset": true,
@@ -2747,157 +2464,6 @@
     "jenis": "varian",
     "akar": "b_sw_kor",
     "profil_keluar": "b_sw_kor",
-    "basis": "o_sw_kor_naik",
-    "independen": false,
-    "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
-    "pernah_aktif": true,
-    "n_forward": 0,
-    "r_forward": null,
-    "forward_siklus": {
-     "kunci": "2026-11-27",
-     "akhir_backtest": "2026-11-27",
-     "terakhir_selesai": null,
-     "evaluasi_penutupan": null,
-     "progres": {
-      "n": 0,
-      "r": null
-     },
-     "penilaian": {
-      "n": 0,
-      "r": null
-     }
-    },
-    "n6": 58,
-    "r6": 0.5052667646772001,
-    "stress6": 0.1738830912113452,
-    "stress_pf6": 1.21,
-    "n6_12": 34,
-    "r6_12": -0.7868920234913503,
-    "stress6_12": -1.1158081476621131,
-    "stress_pf6_12": 0.06,
-    "n12_24": 97,
-    "r12_24": 0.849731109412222,
-    "stress12_24": 0.5147207981253012,
-    "stress_pf12_24": 1.47,
-    "n12": 92,
-    "r12": 0.02772982122360527,
-    "stress12": -0.30274193185058496,
-    "stress_pf12": 0.7,
-    "n24": 189,
-    "r24": 0.44960349823046125,
-    "stress24": 0.1168024322111132,
-    "stress_pf24": 1.09,
-    "suara": [
-     true,
-     false,
-     true,
-     false
-    ],
-    "jumlah_suara": 2,
-    "aktif": false,
-    "duplikat_dengan": "o_sw_kor_breadth_lebar_breadth_lebar",
-    "data_sampai": "2026-11-30"
-   },
-   "kandidat": []
-  },
-  {
-   "id": "o_sw_kor_breadth_lebar_breadth_lebar",
-   "nama": "Swing · Beli Saat Koreksi · Breadth lebar+ · Breadth lebar+",
-   "jenis": "varian",
-   "aktif": true,
-   "riset": false,
-   "akar": "b_sw_kor",
-   "gaya": "swing",
-   "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
-   "kondisi": [
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 100.0
-    },
-    {
-     "kiri": "ma20",
-     "op": ">",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "harga",
-     "op": ">",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "ma50Naik",
-     "op": ">",
-     "kananNilai": 0.0
-    },
-    {
-     "kiri": "lowMa20",
-     "op": "<=",
-     "kananNilai": 1.5
-    },
-    {
-     "kiri": "dariMa20",
-     "op": ">=",
-     "kananNilai": -2.0
-    },
-    {
-     "kiri": "dariMa20",
-     "op": "<=",
-     "kananNilai": 4.0
-    },
-    {
-     "kiri": "rsi",
-     "op": ">=",
-     "kananNilai": 40.0
-    },
-    {
-     "kiri": "rsi",
-     "op": "<=",
-     "kananNilai": 60.0
-    },
-    {
-     "kiri": "chg",
-     "op": ">",
-     "kananNilai": 0.0
-    },
-    {
-     "kiri": "posTutup",
-     "op": ">=",
-     "kananNilai": 50.0
-    },
-    {
-     "kiri": "nilaiAvg20",
-     "op": ">=",
-     "kananNilai": 5.0
-    },
-    {
-     "kiri": "mcap",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "ihsgAtasMa50",
-     "op": ">=",
-     "kananNilai": 1.0
-    },
-    {
-     "kiri": "rsi",
-     "op": ">=",
-     "kananNilai": 55.0
-    },
-    {
-     "kiri": "mcap",
-     "op": "<=",
-     "kananNilai": 15.0
-    }
-   ],
-   "selesai": 0,
-   "rata_r": null,
-   "backtest_lolos": true,
-   "bukti_backtest": {
-    "jenis": "varian",
-    "akar": "b_sw_kor",
-    "profil_keluar": "b_sw_kor",
     "basis": "o_sw_kor_breadth_lebar",
     "independen": false,
     "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
@@ -2918,36 +2484,36 @@
       "r": null
      }
     },
-    "n6": 58,
-    "r6": 0.5052667646772001,
-    "stress6": 0.1738830912113452,
-    "stress_pf6": 1.21,
-    "n6_12": 22,
-    "r6_12": -0.9679567568949591,
-    "stress6_12": -1.293584814414099,
-    "stress_pf6_12": 0.04,
-    "n12_24": 75,
-    "r12_24": 0.4541825059390783,
-    "stress12_24": 0.11177120513952862,
-    "stress_pf12_24": 1.01,
-    "n12": 80,
-    "r12": 0.10013029624485617,
-    "stress12": -0.22967058283565178,
-    "stress_pf12": 0.77,
-    "n24": 155,
-    "r24": 0.27144588158076993,
-    "stress24": -0.06445681446056446,
-    "stress_pf24": 0.89,
+    "n6": 54,
+    "r6": 0.5990466367226597,
+    "stress6": 0.27082459297068057,
+    "stress_pf6": 1.33,
+    "n6_12": 24,
+    "r6_12": -0.8139741626570979,
+    "stress6_12": -1.1276362401360007,
+    "stress_pf6_12": 0.06,
+    "n12_24": 78,
+    "r12_24": 0.2985487653733542,
+    "stress12_24": -0.03995056256755905,
+    "stress_pf12_24": 0.88,
+    "n12": 78,
+    "r12": 0.16427100614427262,
+    "stress12": -0.15947104798522124,
+    "stress_pf12": 0.83,
+    "n24": 156,
+    "r24": 0.23140988575881344,
+    "stress24": -0.09971080527639019,
+    "stress_pf24": 0.86,
     "suara": [
      true,
      false,
-     true,
+     false,
      false
     ],
-    "jumlah_suara": 2,
-    "aktif": true,
+    "jumlah_suara": 1,
+    "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3039,29 +2605,29 @@
       "r": null
      }
     },
-    "n6": 22,
-    "r6": 0.24687104631479623,
-    "stress6": -0.1750043706293685,
-    "stress_pf6": 1.06,
-    "n6_12": 43,
-    "r6_12": 0.386829800734771,
-    "stress6_12": 0.017147808821976876,
-    "stress_pf6_12": 0.97,
-    "n12_24": 62,
-    "r12_24": 1.9429230527984556,
-    "stress12_24": 1.6094306117941213,
-    "stress_pf12_24": 2.43,
-    "n12": 65,
-    "r12": 0.33945914539262567,
-    "stress12": -0.04788831345386308,
-    "stress_pf12": 1.0,
+    "n6": 21,
+    "r6": 0.30965061994883397,
+    "stress6": -0.11923870573870354,
+    "stress_pf6": 1.12,
+    "n6_12": 40,
+    "r6_12": 0.5233770829128945,
+    "stress6_12": 0.15071532057489484,
+    "stress_pf6_12": 1.07,
+    "n12_24": 66,
+    "r12_24": 1.6619518805268798,
+    "stress12_24": 1.3191520700259352,
+    "stress_pf12_24": 2.15,
+    "n12": 61,
+    "r12": 0.44979912025313595,
+    "stress12": 0.0577803279095577,
+    "stress_pf12": 1.09,
     "n24": 127,
-    "r24": 1.1222525490080695,
-    "stress24": 0.7611965161947591,
-    "stress_pf24": 1.67,
+    "r24": 1.0797367751985456,
+    "stress24": 0.7132963513716122,
+    "stress_pf24": 1.63,
     "pembanding_valid": true,
-    "delta_stress6": -0.2505106529359445,
-    "delta_stress12": 0.5261376936006884,
+    "delta_stress6": -0.25486637920146593,
+    "delta_stress12": 0.6207708849931677,
     "tahan_parameter": false,
     "suara": [
      false,
@@ -3072,7 +2638,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3169,25 +2735,25 @@
       "r": null
      }
     },
-    "n6": 192,
-    "r6": -0.027828219758802064,
-    "stress6": -0.5676328835788604,
-    "stress_pf6": 0.43,
-    "n6_12": 175,
-    "r6_12": -0.34042562144009214,
-    "stress6_12": -0.8704910827172582,
-    "stress_pf6_12": 0.24,
+    "n6": 186,
+    "r6": -0.034566271650663,
+    "stress6": -0.581346514743975,
+    "stress_pf6": 0.44,
+    "n6_12": 174,
+    "r6_12": -0.330837358728062,
+    "stress6_12": -0.8658206154860218,
+    "stress_pf6_12": 0.25,
     "n12_24": 395,
-    "r12_24": -0.36625062984105267,
-    "stress12_24": -0.9393977254208468,
+    "r12_24": -0.36875926154689953,
+    "stress12_24": -0.9424280087240416,
     "stress_pf12_24": 0.27,
-    "n12": 367,
-    "r12": -0.17688692628257796,
-    "stress12": -0.7120475561925372,
-    "stress_pf12": 0.33,
-    "n24": 762,
-    "r24": -0.2750479012243073,
-    "stress24": -0.8298996780366098,
+    "n12": 360,
+    "r12": -0.17776396373807252,
+    "stress12": -0.7188423301026303,
+    "stress_pf12": 0.34,
+    "n24": 755,
+    "r24": -0.27768865596918096,
+    "stress24": -0.835817618917807,
     "stress_pf24": 0.3,
     "suara": [
      false,
@@ -3198,7 +2764,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3309,7 +2875,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3400,22 +2966,22 @@
     "r6": -0.20030745682118947,
     "stress6": -0.3343692857235252,
     "stress_pf6": 0.38,
-    "n6_12": 370,
-    "r6_12": -0.2381476760864047,
-    "stress6_12": -0.3701143427655243,
+    "n6_12": 371,
+    "r6_12": -0.23891840979694787,
+    "stress6_12": -0.3707813134303964,
     "stress_pf6_12": 0.41,
-    "n12_24": 561,
-    "r12_24": 0.4345053726938493,
-    "stress12_24": 0.29269637253850944,
-    "stress_pf12_24": 2.07,
-    "n12": 545,
-    "r12": -0.22599714696454676,
-    "stress12": -0.35863657215570804,
+    "n12_24": 536,
+    "r12_24": 0.3307678498765614,
+    "stress12_24": 0.19174497711943594,
+    "stress_pf12_24": 1.85,
+    "n12": 546,
+    "r12": -0.22654310435599984,
+    "stress12": -0.35911079172947613,
     "stress_pf12": 0.4,
-    "n24": 1106,
-    "r24": 0.10903170794355511,
-    "stress24": -0.02825883076921966,
-    "stress_pf24": 1.02,
+    "n24": 1082,
+    "r24": 0.049536998664936174,
+    "stress24": -0.08622845152336063,
+    "stress_pf24": 0.92,
     "suara": [
      false,
      false,
@@ -3425,7 +2991,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3536,7 +3102,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3647,7 +3213,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3712,8 +3278,8 @@
      "kananNilai": 1.0
     }
    ],
-   "selesai": 0,
-   "rata_r": null,
+   "selesai": 1,
+   "rata_r": -0.55,
    "backtest_lolos": false,
    "bukti_backtest": {
     "jenis": "eksperimen",
@@ -3723,42 +3289,42 @@
     "independen": false,
     "aturan_keluar": "SL support 20 hari · TP R:R 3",
     "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
+    "n_forward": 1,
+    "r_forward": -0.55,
     "forward_siklus": {
      "kunci": "2026-11-27",
      "akhir_backtest": "2026-11-27",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": -0.55
      },
      "penilaian": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": -0.55
      }
     },
-    "n6": 235,
-    "r6": -0.15369147687912665,
-    "stress6": -0.25860617546022685,
-    "stress_pf6": 0.36,
-    "n6_12": 154,
-    "r6_12": -0.37009338293939553,
-    "stress6_12": -0.4640650950931327,
-    "stress_pf6_12": 0.32,
-    "n12_24": 463,
-    "r12_24": 0.24578350900984727,
-    "stress12_24": 0.13825708183349936,
-    "stress_pf12_24": 1.48,
-    "n12": 389,
-    "r12": -0.23936215434257502,
-    "stress12": -0.3399446680655415,
-    "stress_pf12": 0.34,
-    "n24": 852,
-    "r24": 0.0242792096623211,
-    "stress24": -0.08007681571430225,
-    "stress_pf24": 0.84,
+    "n6": 229,
+    "r6": -0.1458861931926229,
+    "stress6": -0.24922007497609144,
+    "stress_pf6": 0.37,
+    "n6_12": 149,
+    "r6_12": -0.39773104624174466,
+    "stress6_12": -0.4917114834172803,
+    "stress_pf6_12": 0.29,
+    "n12_24": 445,
+    "r12_24": 0.18390377754549053,
+    "stress12_24": 0.07694121398245254,
+    "stress_pf12_24": 1.28,
+    "n12": 378,
+    "r12": -0.24515837071727667,
+    "stress12": -0.34480531269497267,
+    "stress_pf12": 0.33,
+    "n24": 823,
+    "r24": -0.013162433928781657,
+    "stress24": -0.11676496716465168,
+    "stress_pf24": 0.74,
     "suara": [
      false,
      false,
@@ -3768,7 +3334,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3854,22 +3420,22 @@
     "r6": 0.102763143560741,
     "stress6": -0.02556934821695191,
     "stress_pf6": 1.12,
-    "n6_12": 581,
-    "r6_12": -0.11151882806939971,
-    "stress6_12": -0.24754511361924247,
-    "stress_pf6_12": 0.83,
-    "n12_24": 908,
-    "r12_24": 0.200171480488443,
-    "stress12_24": 0.04621485060874136,
-    "stress_pf12_24": 1.72,
-    "n12": 919,
-    "r12": -0.03270783088660586,
-    "stress12": -0.1659044077367897,
-    "stress_pf12": 0.89,
-    "n24": 1827,
-    "r24": 0.08303076502392717,
-    "stress24": -0.06048334228646546,
-    "stress_pf24": 1.18,
+    "n6_12": 569,
+    "r6_12": -0.11833322416590238,
+    "stress6_12": -0.2556881762931851,
+    "stress_pf6_12": 0.81,
+    "n12_24": 872,
+    "r12_24": 0.20762987099102753,
+    "stress12_24": 0.056730260904208546,
+    "stress_pf12_24": 1.83,
+    "n12": 907,
+    "r12": -0.035940090437561176,
+    "stress12": -0.16993275855364076,
+    "stress_pf12": 0.88,
+    "n24": 1779,
+    "r24": 0.08344889571518134,
+    "stress24": -0.05883093001668474,
+    "stress_pf24": 1.21,
     "suara": [
      false,
      false,
@@ -3879,7 +3445,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -3934,8 +3500,8 @@
      "kananNilai": 0.0
     }
    ],
-   "selesai": 0,
-   "rata_r": null,
+   "selesai": 1,
+   "rata_r": 1.86,
    "backtest_lolos": false,
    "bukti_backtest": {
     "jenis": "eksperimen",
@@ -3945,42 +3511,42 @@
     "independen": false,
     "aturan_keluar": "SL bawah MA20 · TP R:R 2",
     "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
+    "n_forward": 1,
+    "r_forward": 1.86,
     "forward_siklus": {
      "kunci": "2026-11-27",
      "akhir_backtest": "2026-11-27",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": 1.86
      },
      "penilaian": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": 1.86
      }
     },
-    "n6": 273,
-    "r6": 0.0945883325708172,
-    "stress6": -0.12928528084696198,
-    "stress_pf6": 0.94,
-    "n6_12": 356,
-    "r6_12": -0.2506185471342311,
-    "stress6_12": -0.44053747625970685,
-    "stress_pf6_12": 0.56,
-    "n12_24": 685,
-    "r12_24": 0.06043205117991055,
-    "stress12_24": -0.14810462387347517,
-    "stress_pf12_24": 1.02,
-    "n12": 629,
-    "r12": -0.10079107788227853,
-    "stress12": -0.3054470957387537,
+    "n6": 267,
+    "r6": 0.044378515117684696,
+    "stress6": -0.17331021309104974,
+    "stress_pf6": 0.86,
+    "n6_12": 338,
+    "r6_12": -0.254009333516615,
+    "stress6_12": -0.44528559680182817,
+    "stress_pf6_12": 0.6,
+    "n12_24": 688,
+    "r12_24": 0.033319532765422814,
+    "stress12_24": -0.1737585615231912,
+    "stress_pf12_24": 0.97,
+    "n12": 605,
+    "r12": -0.12232411767304799,
+    "stress12": -0.32525679109806294,
     "stress_pf12": 0.69,
-    "n24": 1314,
-    "r24": -0.016744012884105396,
-    "stress24": -0.22342305218645875,
-    "stress_pf24": 0.85,
+    "n24": 1293,
+    "r24": -0.03950676925721821,
+    "stress24": -0.24464520413169666,
+    "stress_pf24": 0.83,
     "suara": [
      false,
      false,
@@ -3990,7 +3556,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4106,7 +3672,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4182,22 +3748,22 @@
     "r6": -0.3435423913884095,
     "stress6": -0.4058705322079181,
     "stress_pf6": 0.08,
-    "n6_12": 108,
-    "r6_12": -0.276016575084333,
-    "stress6_12": -0.32986475951221095,
-    "stress_pf6_12": 0.36,
-    "n12_24": 127,
-    "r12_24": 0.8234823651707154,
-    "stress12_24": 0.7640937182394616,
-    "stress_pf12_24": 5.57,
-    "n12": 137,
-    "r12": -0.29031036101731267,
-    "stress12": -0.3459535727105723,
-    "stress_pf12": 0.32,
-    "n24": 264,
-    "r24": 0.24549144286859476,
-    "stress24": 0.18804644982978475,
-    "stress_pf24": 1.83,
+    "n6_12": 105,
+    "r6_12": -0.2903153236709886,
+    "stress6_12": -0.3440384675898903,
+    "stress_pf6_12": 0.32,
+    "n12_24": 128,
+    "r12_24": 0.8339048011102939,
+    "stress12_24": 0.7749794742947377,
+    "stress_pf12_24": 5.6,
+    "n12": 134,
+    "r12": -0.3018346144456543,
+    "stress12": -0.3574200338131948,
+    "stress_pf12": 0.28,
+    "n24": 262,
+    "r24": 0.2530304435358776,
+    "stress24": 0.19581331365938268,
+    "stress_pf24": 1.89,
     "suara": [
      false,
      false,
@@ -4207,7 +3773,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4323,7 +3889,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4414,22 +3980,22 @@
     "r6": -0.20472456308181117,
     "stress6": -0.5052199151464501,
     "stress_pf6": 0.38,
-    "n6_12": 22,
-    "r6_12": -0.46343343364728523,
-    "stress6_12": -0.8328474891693415,
-    "stress_pf6_12": 0.23,
-    "n12_24": 53,
-    "r12_24": -0.2578412833272886,
-    "stress12_24": -0.5947725432182874,
-    "stress_pf12_24": 0.37,
-    "n12": 47,
-    "r12": -0.32582233228267143,
-    "stress12": -0.6585775029869525,
-    "stress_pf12": 0.3,
-    "n24": 100,
-    "r24": -0.2897923763363186,
-    "stress24": -0.6247608743095601,
-    "stress_pf24": 0.34,
+    "n6_12": 19,
+    "r6_12": -0.5713807525265394,
+    "stress6_12": -0.9554579659198823,
+    "stress_pf6_12": 0.16,
+    "n12_24": 55,
+    "r12_24": -0.23638067677628197,
+    "stress12_24": -0.5755285777217494,
+    "stress_pf12_24": 0.39,
+    "n12": 44,
+    "r12": -0.36305337216021666,
+    "stress12": -0.6996408916167959,
+    "stress_pf12": 0.27,
+    "n24": 99,
+    "r24": -0.29267965250247513,
+    "stress24": -0.6306896061195477,
+    "stress_pf24": 0.33,
     "suara": [
      false,
      false,
@@ -4439,7 +4005,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4521,26 +4087,26 @@
       "r": null
      }
     },
-    "n6": 187,
-    "r6": -0.07705002160898386,
-    "stress6": -0.19523941705130216,
-    "stress_pf6": 0.62,
-    "n6_12": 186,
-    "r6_12": -0.5332707097390845,
-    "stress6_12": -0.684721440694093,
-    "stress_pf6_12": 0.18,
-    "n12_24": 341,
-    "r12_24": 0.21719910361397207,
-    "stress12_24": 0.08214321626789357,
-    "stress_pf12_24": 1.47,
-    "n12": 373,
-    "r12": -0.3045488097918222,
-    "stress12": -0.43932428674985197,
-    "stress_pf12": 0.36,
-    "n24": 714,
-    "r24": -0.05536668308121172,
-    "stress24": -0.1902760815270911,
-    "stress_pf24": 0.7,
+    "n6": 177,
+    "r6": -0.0602355532147647,
+    "stress6": -0.1773413240469597,
+    "stress_pf6": 0.66,
+    "n6_12": 183,
+    "r6_12": -0.5313114649701071,
+    "stress6_12": -0.68196044939704,
+    "stress_pf6_12": 0.19,
+    "n12_24": 326,
+    "r12_24": 0.22629961595616482,
+    "stress12_24": 0.09217403290083867,
+    "stress_pf12_24": 1.5,
+    "n12": 360,
+    "r12": -0.299699141690397,
+    "stress12": -0.4338560460999171,
+    "stress_pf12": 0.37,
+    "n24": 686,
+    "r24": -0.04973471750267225,
+    "stress24": -0.18387673742025762,
+    "stress_pf24": 0.72,
     "suara": [
      false,
      false,
@@ -4550,7 +4116,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4627,26 +4193,26 @@
       "r": null
      }
     },
-    "n6": 309,
-    "r6": -0.03148251359734304,
-    "stress6": -0.30537814414297515,
-    "stress_pf6": 0.51,
-    "n6_12": 252,
-    "r6_12": -0.36863605827195883,
-    "stress6_12": -0.6330690167595856,
-    "stress_pf6_12": 0.24,
-    "n12_24": 335,
-    "r12_24": -0.2308487823450294,
-    "stress12_24": -0.5055733070878469,
+    "n6": 307,
+    "r6": -0.037911774864485936,
+    "stress6": -0.3117303509846924,
+    "stress_pf6": 0.5,
+    "n6_12": 246,
+    "r6_12": -0.3513758847029048,
+    "stress6_12": -0.6114386249887199,
+    "stress_pf6_12": 0.25,
+    "n12_24": 332,
+    "r12_24": -0.2250699908354811,
+    "stress12_24": -0.4991794993128453,
     "stress_pf12_24": 0.31,
-    "n12": 561,
-    "r12": -0.18293116468112772,
-    "stress12": -0.4525761831793135,
-    "stress_pf12": 0.36,
-    "n24": 896,
-    "r24": -0.20084679182109072,
-    "stress24": -0.4723909560692235,
-    "stress_pf24": 0.34,
+    "n12": 553,
+    "r12": -0.17735512209821305,
+    "stress12": -0.445054465641095,
+    "stress_pf12": 0.37,
+    "n24": 885,
+    "r24": -0.19525493726292792,
+    "stress24": -0.4653589980467693,
+    "stress_pf24": 0.35,
     "suara": [
      false,
      false,
@@ -4656,7 +4222,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4767,7 +4333,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4868,16 +4434,16 @@
     "stress6_12": -0.20756014600260494,
     "stress_pf6_12": 0.82,
     "n12_24": 107,
-    "r12_24": -0.35149527805290126,
-    "stress12_24": -0.6379910639842316,
-    "stress_pf12_24": 0.38,
+    "r12_24": -0.36798998918289266,
+    "stress12_24": -0.6537591325200571,
+    "stress_pf12_24": 0.37,
     "n12": 79,
     "r12": -0.2154758405595377,
     "stress12": -0.5170858386646471,
     "stress_pf12": 0.46,
     "n24": 186,
-    "r24": -0.29372358148313926,
-    "stress24": -0.5866388446280643,
+    "r24": -0.30321247444501614,
+    "stress24": -0.5957097227642649,
     "stress_pf24": 0.41,
     "suara": [
      false,
@@ -4888,7 +4454,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -4983,17 +4549,17 @@
     "r6_12": null,
     "stress6_12": null,
     "stress_pf6_12": null,
-    "n12_24": 2,
-    "r12_24": -1.2706401515151513,
-    "stress12_24": -1.5322209595959588,
+    "n12_24": 3,
+    "r12_24": -1.2047216394716391,
+    "stress12_24": -1.4670575628075622,
     "stress_pf12_24": 0.0,
     "n12": 1,
     "r12": -1.0700714285714301,
     "stress12": -1.461499999999999,
     "stress_pf12": 0.0,
-    "n24": 3,
-    "r24": -1.203783910533911,
-    "stress24": -1.5086473063973056,
+    "n24": 4,
+    "r24": -1.1710590867465869,
+    "stress24": -1.4656681721056715,
     "stress_pf24": 0.0,
     "suara": [
      false,
@@ -5004,7 +4570,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5120,7 +4686,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5225,18 +4791,18 @@
     "r6_12": -0.08366654829129903,
     "stress6_12": -0.3754431255321259,
     "stress_pf6_12": 0.62,
-    "n12_24": 65,
-    "r12_24": -0.14457559820245297,
-    "stress12_24": -0.4616007964572259,
-    "stress_pf12_24": 0.28,
+    "n12_24": 61,
+    "r12_24": -0.1361778022039589,
+    "stress12_24": -0.45715248802819153,
+    "stress_pf12_24": 0.31,
     "n12": 103,
     "r12": -0.07936244023714205,
     "stress12": -0.35837357562696387,
     "stress_pf12": 0.6,
-    "n24": 168,
-    "r24": -0.10459372159276831,
-    "stress24": -0.39831267892438676,
-    "stress_pf24": 0.49,
+    "n24": 164,
+    "r24": -0.10049498340772635,
+    "stress24": -0.39511451255668883,
+    "stress_pf24": 0.51,
     "suara": [
      false,
      false,
@@ -5246,7 +4812,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5351,17 +4917,17 @@
     "r6_12": 0.8699772727272752,
     "stress6_12": 0.5419217171717203,
     "stress_pf6_12": 1.39,
-    "n12_24": 17,
-    "r12_24": -0.5528273689169451,
-    "stress12_24": -0.8394838686511272,
+    "n12_24": 16,
+    "r12_24": -0.5201464405853653,
+    "stress12_24": -0.8036911937751562,
     "stress_pf12_24": 0.04,
     "n12": 8,
     "r12": -0.4157980899217728,
     "stress12": -0.7340889786018052,
     "stress_pf12": 0.25,
-    "n24": 25,
-    "r24": -0.50897799963849,
-    "stress24": -0.805757503835344,
+    "n24": 24,
+    "r24": -0.48536365703083445,
+    "stress24": -0.7804904553840389,
     "stress_pf24": 0.11,
     "suara": [
      false,
@@ -5372,7 +4938,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5464,36 +5030,36 @@
       "r": null
      }
     },
-    "n6": 8,
-    "r6": 0.2678406764729171,
-    "stress6": -0.05259965288776078,
-    "stress_pf6": 0.98,
-    "n6_12": 9,
-    "r6_12": 0.29800524917916194,
-    "stress6_12": -0.03826333382130248,
-    "stress_pf6_12": 0.8,
+    "n6": 7,
+    "r6": 0.45853220168333386,
+    "stress6": 0.14247539669970194,
+    "stress_pf6": 1.42,
+    "n6_12": 10,
+    "r6_12": 0.1585118671183884,
+    "stress6_12": -0.18730128615345762,
+    "stress_pf6_12": 0.64,
     "n12_24": 4,
     "r12_24": -1.1320921568627456,
     "stress12_24": -1.6695365196078407,
     "stress_pf12_24": 0.0,
     "n12": 17,
-    "r12": 0.283810156140929,
-    "stress12": -0.045009836911400494,
-    "stress_pf12": 0.89,
+    "r12": 0.2820496519392483,
+    "stress12": -0.05151088733156839,
+    "stress_pf12": 0.92,
     "n24": 21,
-    "r24": 0.014114477473562446,
-    "stress24": -0.3544434907583415,
-    "stress_pf24": 0.63,
+    "r24": 0.012689307405535125,
+    "stress24": -0.35970624586038213,
+    "stress_pf24": 0.65,
     "suara": [
-     false,
+     true,
      false,
      false,
      false
     ],
-    "jumlah_suara": 0,
+    "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5590,21 +5156,21 @@
     "stress6": -0.3441673416653296,
     "stress_pf6": 0.47,
     "n6_12": 193,
-    "r6_12": -0.29991152156464373,
-    "stress6_12": -0.5356846121661877,
+    "r6_12": -0.2874333695784606,
+    "stress6_12": -0.5249453202836316,
     "stress_pf6_12": 0.48,
-    "n12_24": 363,
-    "r12_24": -0.028827170871880477,
-    "stress12_24": -0.30073799404812784,
-    "stress_pf12_24": 0.79,
+    "n12_24": 362,
+    "r12_24": -0.03285336973666971,
+    "stress12_24": -0.30265808626817897,
+    "stress_pf12_24": 0.77,
     "n12": 376,
-    "r12": -0.19768234423181685,
-    "stress12": -0.44247274912986595,
-    "stress_pf12": 0.47,
-    "n24": 739,
-    "r24": -0.11473995190481152,
-    "stress24": -0.3728520236972937,
-    "stress_pf24": 0.61,
+    "r12": -0.1912773353665686,
+    "stress12": -0.43696029345610715,
+    "stress_pf12": 0.48,
+    "n24": 738,
+    "r24": -0.11356801889228207,
+    "stress24": -0.3710830590360124,
+    "stress_pf24": 0.6,
     "suara": [
      false,
      false,
@@ -5614,7 +5180,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5710,22 +5276,22 @@
     "r6": 0.6285015386166563,
     "stress6": 0.5603908993748744,
     "stress_pf6": 1.94,
-    "n6_12": 27,
-    "r6_12": -0.005330180416212528,
-    "stress6_12": -0.14730825717724524,
-    "stress_pf6_12": 0.59,
-    "n12_24": 21,
-    "r12_24": -0.1893331090964717,
-    "stress12_24": -0.3503963306320389,
-    "stress_pf12_24": 0.18,
-    "n12": 30,
-    "r12": 0.058052991487074344,
-    "stress12": -0.0765383415220333,
-    "stress_pf12": 0.83,
-    "n24": 51,
-    "r24": -0.043811873459091655,
-    "stress24": -0.18930339586144737,
-    "stress_pf24": 0.64,
+    "n6_12": 29,
+    "r6_12": -0.010763737196008209,
+    "stress6_12": -0.1604542797646703,
+    "stress_pf6_12": 0.58,
+    "n12_24": 20,
+    "r12_24": -0.1504703527865894,
+    "stress12_24": -0.31176614716364087,
+    "stress_pf12_24": 0.21,
+    "n12": 32,
+    "r12": 0.04916738241142908,
+    "stress12": -0.09287504422033799,
+    "stress_pf12": 0.81,
+    "n24": 52,
+    "r24": -0.027616361895501096,
+    "stress24": -0.17706392996776218,
+    "stress_pf24": 0.66,
     "suara": [
      true,
      false,
@@ -5735,7 +5301,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5805,8 +5371,8 @@
      "kananNilai": 55.0
     }
    ],
-   "selesai": 0,
-   "rata_r": null,
+   "selesai": 1,
+   "rata_r": -2.99,
    "backtest_lolos": false,
    "bukti_backtest": {
     "jenis": "eksperimen",
@@ -5816,41 +5382,41 @@
     "independen": false,
     "aturan_keluar": "SL bawah MA50 · TP R:R 2",
     "pernah_aktif": false,
-    "n_forward": 0,
-    "r_forward": null,
+    "n_forward": 1,
+    "r_forward": -2.99,
     "forward_siklus": {
      "kunci": "2026-11-27",
      "akhir_backtest": "2026-11-27",
      "terakhir_selesai": null,
      "evaluasi_penutupan": null,
      "progres": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": -2.99
      },
      "penilaian": {
-      "n": 0,
-      "r": null
+      "n": 1,
+      "r": -2.99
      }
     },
-    "n6": 87,
-    "r6": 0.11702422652173661,
-    "stress6": -0.008367725119267592,
-    "stress_pf6": 1.26,
-    "n6_12": 49,
-    "r6_12": 0.11177063879279653,
-    "stress6_12": 0.00480200424580899,
-    "stress_pf6_12": 1.53,
-    "n12_24": 101,
-    "r12_24": 0.12009696675885115,
-    "stress12_24": -0.016039927692389745,
-    "stress_pf12_24": 1.35,
-    "n12": 136,
-    "r12": 0.11513138976645668,
-    "stress12": -0.003622749098026757,
-    "stress_pf12": 1.37,
-    "n24": 237,
-    "r24": 0.11724752173367971,
-    "stress24": -0.008914458119253187,
+    "n6": 85,
+    "r6": 0.09553700769199593,
+    "stress6": -0.02919168734896468,
+    "stress_pf6": 1.21,
+    "n6_12": 46,
+    "r6_12": 0.15463188818266488,
+    "stress6_12": 0.049216572814321326,
+    "stress_pf6_12": 1.73,
+    "n12_24": 97,
+    "r12_24": 0.10556107252371985,
+    "stress12_24": -0.03168532091034962,
+    "stress_pf12_24": 1.31,
+    "n12": 131,
+    "r12": 0.11628788175742162,
+    "stress12": -0.0016590158412459189,
+    "stress_pf12": 1.42,
+    "n24": 228,
+    "r24": 0.1117242830922065,
+    "stress24": -0.014433364927662834,
     "stress_pf24": 1.37,
     "suara": [
      false,
@@ -5861,7 +5427,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -5948,21 +5514,21 @@
     "stress6": -0.49413443885210473,
     "stress_pf6": 0.52,
     "n6_12": 8,
-    "r6_12": -0.10295527935606189,
-    "stress6_12": -0.495077059659088,
-    "stress_pf6_12": 0.62,
+    "r6_12": -0.08203861268939544,
+    "stress6_12": -0.401139559659088,
+    "stress_pf6_12": 0.56,
     "n12_24": 19,
     "r12_24": -0.013444075987878492,
     "stress12_24": -0.39450295102634886,
     "stress_pf12_24": 0.6,
     "n12": 30,
-    "r12": -0.14486679516082207,
-    "stress12": -0.4943858044006336,
-    "stress_pf12": 0.54,
+    "r12": -0.13928901738304436,
+    "stress12": -0.4693358044006336,
+    "stress_pf12": 0.53,
     "n24": 49,
-    "r24": -0.09390696527743576,
-    "stress24": -0.4556557183983599,
-    "stress_pf24": 0.56,
+    "r24": -0.09049199929104126,
+    "stress24": -0.4403189837044823,
+    "stress_pf24": 0.55,
     "suara": [
      false,
      false,
@@ -5972,7 +5538,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6037,6 +5603,253 @@
      "kananNilai": 2.0
     }
    ],
+   "selesai": 4,
+   "rata_r": 0.11500000000000002,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "eksperimen",
+    "akar": "b_aseng",
+    "profil_keluar": "b_aseng",
+    "basis": "b_aseng",
+    "independen": false,
+    "aturan_keluar": "SL bawah MA20 · TP R:R 2",
+    "pernah_aktif": false,
+    "n_forward": 4,
+    "r_forward": 0.11500000000000002,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 4,
+      "r": 0.11500000000000002
+     },
+     "penilaian": {
+      "n": 4,
+      "r": 0.11500000000000002
+     }
+    },
+    "n6": 294,
+    "r6": -0.04768814358987722,
+    "stress6": -0.20614057479058603,
+    "stress_pf6": 0.66,
+    "n6_12": 316,
+    "r6_12": -0.19525244640076103,
+    "stress6_12": -0.3505112478053414,
+    "stress_pf6_12": 0.5,
+    "n12_24": 558,
+    "r12_24": 0.10832241161632118,
+    "stress12_24": -0.05988223943769585,
+    "stress_pf12_24": 0.99,
+    "n12": 610,
+    "r12": -0.12413129061977764,
+    "stress12": -0.28092931687691836,
+    "stress_pf12": 0.56,
+    "n24": 1168,
+    "r24": -0.013078922599449625,
+    "stress24": -0.17532634666194735,
+    "stress_pf24": 0.74,
+    "suara": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "jumlah_suara": 0,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "n_ai_kepemimpinan_relatif_pasar_sid",
+   "nama": "Eksperimen · Kepemimpinan Relatif Pasar Sideways",
+   "jenis": "eksperimen",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "chg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "chg20",
+     "op": "<=",
+     "kananNilai": 15.0
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "volRasio",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 50.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "eksperimen",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "b_ftt",
+    "independen": false,
+    "aturan_keluar": "SL support 20 hari · TP R:R 3",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 134,
+    "r6": 0.004510279116199606,
+    "stress6": -0.12054338231971101,
+    "stress_pf6": 1.04,
+    "n6_12": 78,
+    "r6_12": -0.18188142526903098,
+    "stress6_12": -0.28943503339826454,
+    "stress_pf6_12": 0.4,
+    "n12_24": 158,
+    "r12_24": 0.27306523405097977,
+    "stress12_24": 0.16501194970167504,
+    "stress_pf12_24": 1.47,
+    "n12": 212,
+    "r12": -0.06406780079912111,
+    "stress12": -0.18268276337691475,
+    "stress_pf12": 0.76,
+    "n24": 370,
+    "r24": 0.07989711678551653,
+    "stress24": -0.034207723737949336,
+    "stress_pf24": 1.05,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "n_ai_recovery_play_mid_cap",
+   "nama": "Eksperimen · Recovery Play Mid-Cap",
+   "jenis": "eksperimen",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_aseng",
+   "gaya": "swing",
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 10.0
+    },
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 35.0
+    },
+    {
+     "kiri": "rsi",
+     "op": "<=",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "volRasio",
+     "op": ">=",
+     "kananNilai": 2.0
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 2.0
+    },
+    {
+     "kiri": "posTutup",
+     "op": ">=",
+     "kananNilai": 70.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma50"
+    }
+   ],
    "selesai": 0,
    "rata_r": null,
    "backtest_lolos": false,
@@ -6047,6 +5860,127 @@
     "basis": "b_aseng",
     "independen": false,
     "aturan_keluar": "SL bawah MA20 · TP R:R 2",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-12-04",
+     "akhir_backtest": "2026-12-04",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 0,
+    "r6": null,
+    "stress6": null,
+    "stress_pf6": null,
+    "n6_12": 0,
+    "r6_12": null,
+    "stress6_12": null,
+    "stress_pf6_12": null,
+    "n12_24": 0,
+    "r12_24": null,
+    "stress12_24": null,
+    "stress_pf12_24": null,
+    "n12": 0,
+    "r12": null,
+    "stress12": null,
+    "stress_pf12": null,
+    "n24": 0,
+    "r24": null,
+    "stress24": null,
+    "stress_pf24": null,
+    "suara": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "jumlah_suara": 0,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_ftt_naik",
+   "nama": "Follow The Trend · Uptrend+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 18.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "b_ftt",
+    "independen": false,
+    "aturan_keluar": "SL support 20 hari · TP R:R 3",
     "pernah_aktif": false,
     "n_forward": 0,
     "r_forward": null,
@@ -6064,26 +5998,505 @@
       "r": null
      }
     },
-    "n6": 301,
-    "r6": -0.038684041569082075,
-    "stress6": -0.1988833039862634,
-    "stress_pf6": 0.66,
-    "n6_12": 315,
-    "r6_12": -0.17128157817197537,
-    "stress6_12": -0.3279826948578778,
-    "stress_pf6_12": 0.53,
-    "n12_24": 555,
-    "r12_24": 0.12554296161664358,
-    "stress12_24": -0.043158981557748645,
-    "stress_pf12_24": 1.04,
-    "n12": 616,
-    "r12": -0.10648960005919796,
-    "stress12": -0.2649000379547027,
-    "stress_pf12": 0.58,
-    "n24": 1171,
-    "r24": 0.0034831341253383783,
-    "stress24": -0.15980500268543757,
-    "stress_pf24": 0.77,
+    "n6": 63,
+    "r6": -0.08706068776350848,
+    "stress6": -0.23637885259203123,
+    "stress_pf6": 0.8,
+    "n6_12": 46,
+    "r6_12": -0.5358612628007327,
+    "stress6_12": -0.6795040833693897,
+    "stress_pf6_12": 0.23,
+    "n12_24": 102,
+    "r12_24": 0.2549974225688587,
+    "stress12_24": 0.13158794152858377,
+    "stress_pf12_24": 1.94,
+    "n12": 109,
+    "r12": -0.27646276530215363,
+    "stress12": -0.42338583071825586,
+    "stress_pf12": 0.52,
+    "n24": 211,
+    "r24": -0.01954836168678262,
+    "stress24": -0.15510467067475991,
+    "stress_pf24": 1.06,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_ftt_breadth_lebar",
+   "nama": "Follow The Trend · Breadth lebar+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 19.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "b_ftt",
+    "independen": false,
+    "aturan_keluar": "SL support 20 hari · TP R:R 3",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 80,
+    "r6": -0.08119639189779904,
+    "stress6": -0.22290190482301703,
+    "stress_pf6": 0.78,
+    "n6_12": 32,
+    "r6_12": -0.552023281093873,
+    "stress6_12": -0.6989559463562344,
+    "stress_pf6_12": 0.31,
+    "n12_24": 97,
+    "r12_24": 0.44419359769064054,
+    "stress12_24": 0.32234845643485394,
+    "stress_pf12_24": 2.82,
+    "n12": 112,
+    "r12": -0.21571836023953447,
+    "stress12": -0.35891734526107905,
+    "stress_pf12": 0.61,
+    "n24": 209,
+    "r24": 0.0905565676036568,
+    "stress24": -0.042731781794545634,
+    "stress_pf24": 1.41,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_ma50_ftt_naik",
+   "nama": "Follow The Trend · IHSG > MA50 · Uptrend+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 18.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "p_ma50_ftt",
+    "independen": false,
+    "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 63,
+    "r6": -0.08706068776350848,
+    "stress6": -0.23637885259203123,
+    "stress_pf6": 0.8,
+    "n6_12": 46,
+    "r6_12": -0.5358612628007327,
+    "stress6_12": -0.6795040833693897,
+    "stress_pf6_12": 0.23,
+    "n12_24": 102,
+    "r12_24": 0.2549974225688587,
+    "stress12_24": 0.13158794152858377,
+    "stress_pf12_24": 1.94,
+    "n12": 109,
+    "r12": -0.27646276530215363,
+    "stress12": -0.42338583071825586,
+    "stress_pf12": 0.52,
+    "n24": 211,
+    "r24": -0.01954836168678262,
+    "stress24": -0.15510467067475991,
+    "stress_pf24": 1.06,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_ma50_ftt_vol_normal",
+   "nama": "Follow The Trend · IHSG > MA50 · Volatilitas IHSG normal+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 15.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "p_ma50_ftt",
+    "independen": false,
+    "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 71,
+    "r6": -0.04575779571073799,
+    "stress6": -0.18188466357441616,
+    "stress_pf6": 0.83,
+    "n6_12": 0,
+    "r6_12": null,
+    "stress6_12": null,
+    "stress_pf6_12": null,
+    "n12_24": 45,
+    "r12_24": 0.4678697239209169,
+    "stress12_24": 0.3295229575057293,
+    "stress_pf12_24": 1.99,
+    "n12": 71,
+    "r12": -0.04575779571073799,
+    "stress12": -0.18188466357441616,
+    "stress_pf12": 0.83,
+    "n24": 116,
+    "r24": 0.15349425931878322,
+    "stress24": 0.016506223913571347,
+    "stress_pf24": 1.2,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_pocket_pivot_hari_rabu",
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Hari Rabu+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_aseng",
+   "gaya": "swing",
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "pp10",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ma20",
+     "op": ">=",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 20.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_aseng",
+    "profil_keluar": "b_aseng",
+    "basis": "p_pocket_pivot",
+    "independen": false,
+    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 55,
+    "r6": -0.06495906739987878,
+    "stress6": -0.2341021069753428,
+    "stress_pf6": 0.93,
+    "n6_12": 45,
+    "r6_12": 0.080694823936741,
+    "stress6_12": -0.09200414753121022,
+    "stress_pf6_12": 0.99,
+    "n12_24": 92,
+    "r12_24": 0.18021861694396432,
+    "stress12_24": -0.012192544101433122,
+    "stress_pf12_24": 1.93,
+    "n12": 100,
+    "r12": 0.0005851837016001138,
+    "stress12": -0.17015802522548318,
+    "stress_pf12": 0.96,
+    "n24": 192,
+    "r24": 0.08665953713023293,
+    "stress24": -0.0944662321868759,
+    "stress_pf24": 1.33,
     "suara": [
      false,
      false,
@@ -6093,7 +6506,690 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_pocket_pivot_breadth_lebar",
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
+   "jenis": "varian",
+   "aktif": true,
+   "riset": false,
+   "akar": "b_aseng",
+   "gaya": "swing",
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "pp10",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ma20",
+     "op": ">=",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "pctHigh52",
+     "op": ">=",
+     "kananNilai": 92.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": true,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_aseng",
+    "profil_keluar": "b_aseng",
+    "basis": "p_pocket_pivot",
+    "independen": false,
+    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+    "pernah_aktif": true,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 134,
+    "r6": 0.22579579215128712,
+    "stress6": 0.09299682985910407,
+    "stress_pf6": 1.2,
+    "n6_12": 299,
+    "r6_12": -0.18644996995511576,
+    "stress6_12": -0.29124858033214157,
+    "stress_pf6_12": 0.61,
+    "n12_24": 425,
+    "r12_24": 0.1381684126716643,
+    "stress12_24": 0.013124804213197637,
+    "stress_pf12_24": 1.49,
+    "n12": 433,
+    "r12": -0.05887275951110198,
+    "stress12": -0.172336605815682,
+    "stress_pf12": 0.7,
+    "n24": 858,
+    "r24": 0.038729219716958266,
+    "stress24": -0.08047052275941882,
+    "stress_pf24": 1.03,
+    "suara": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 2,
+    "aktif": true,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_golden_cross_dasar_samping_40588e98",
+   "nama": "Golden Cross MA20/50 dasar · Sideways+",
+   "jenis": "varian",
+   "aktif": true,
+   "riset": false,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 2.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "prevMA20",
+     "op": "<",
+     "kananMetrik": "prevMA50"
+    },
+    {
+     "kiri": "posTutup",
+     "op": "<=",
+     "kananNilai": 54.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": true,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "p_golden_cross_dasar",
+    "independen": false,
+    "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
+    "pernah_aktif": true,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-30",
+     "akhir_backtest": "2026-11-30",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 35,
+    "r6": 0.31696492522007924,
+    "stress6": 0.20423280530733715,
+    "stress_pf6": 2.51,
+    "n6_12": 17,
+    "r6_12": -0.07247161185446661,
+    "stress6_12": -0.1613952759519398,
+    "stress_pf6_12": 0.29,
+    "n12_24": 33,
+    "r12_24": 0.2542611588438774,
+    "stress12_24": 0.16316936336561347,
+    "stress_pf12_24": 2.01,
+    "n12": 52,
+    "r12": 0.18964913425340085,
+    "stress12": 0.08470054797257356,
+    "stress_pf12": 1.11,
+    "n24": 85,
+    "r24": 0.21473380262382102,
+    "stress24": 0.11516491159575376,
+    "stress_pf24": 1.44,
+    "suara": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 2,
+    "aktif": true,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": [
+    {
+     "kode": "ADRO",
+     "skor": 82,
+     "close": 2570.0,
+     "sl": 2290.0,
+     "tp": 3410.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "SIDO",
+     "skor": 57,
+     "close": 336.0,
+     "sl": 314.0,
+     "tp": 402.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
+  },
+  {
+   "id": "o_golden_cross_dasar_vol_normal",
+   "nama": "Golden Cross MA20/50 dasar · Volatilitas IHSG normal+",
+   "jenis": "varian",
+   "aktif": true,
+   "riset": false,
+   "akar": "b_ftt",
+   "gaya": "swing",
+   "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 2.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "prevMA20",
+     "op": "<",
+     "kananMetrik": "prevMA50"
+    },
+    {
+     "kiri": "nilai",
+     "op": "<=",
+     "kananNilai": 15.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": true,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_ftt",
+    "profil_keluar": "b_ftt",
+    "basis": "p_golden_cross_dasar",
+    "independen": false,
+    "aturan_keluar": "Keluar ala FTT; pembanding forward saja",
+    "pernah_aktif": true,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-30",
+     "akhir_backtest": "2026-11-30",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 14,
+    "r6": 0.14698380574489606,
+    "stress6": 0.009005288394025233,
+    "stress_pf6": 1.38,
+    "n6_12": 0,
+    "r6_12": null,
+    "stress6_12": null,
+    "stress_pf6_12": null,
+    "n12_24": 13,
+    "r12_24": 0.2548308706298055,
+    "stress12_24": 0.09517521747372217,
+    "stress_pf12_24": 2.37,
+    "n12": 14,
+    "r12": 0.14698380574489606,
+    "stress12": 0.009005288394025233,
+    "stress_pf12": 1.38,
+    "n24": 27,
+    "r24": 0.19891017031911176,
+    "stress24": 0.05049451350647192,
+    "stress_pf24": 1.82,
+    "suara": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 2,
+    "aktif": true,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": [
+    {
+     "kode": "SIDO",
+     "skor": 57,
+     "close": 336.0,
+     "sl": 314.0,
+     "tp": 402.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
+  },
+  {
+   "id": "o_koreksi_reli20_breadth_lebar",
+   "nama": "Koreksi setelah reli 20% · Breadth lebar+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_sw_kor",
+   "gaya": "swing",
+   "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "chg20",
+     "op": ">=",
+     "kananNilai": 20.0
+    },
+    {
+     "kiri": "chg5",
+     "op": ">=",
+     "kananNilai": -10.0
+    },
+    {
+     "kiri": "chg5",
+     "op": "<=",
+     "kananNilai": -3.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "dariMa20",
+     "op": ">=",
+     "kananNilai": 4.5
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_sw_kor",
+    "profil_keluar": "b_sw_kor",
+    "basis": "p_koreksi_reli20",
+    "independen": false,
+    "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+    "pernah_aktif": false,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 66,
+    "r6": 0.05105551398593777,
+    "stress6": -0.14989168021367982,
+    "stress_pf6": 0.86,
+    "n6_12": 45,
+    "r6_12": -0.7636268424162849,
+    "stress6_12": -1.0857005378518738,
+    "stress_pf6_12": 0.76,
+    "n12_24": 100,
+    "r12_24": 0.9911329392708887,
+    "stress12_24": 0.7645609491609408,
+    "stress_pf12_24": 2.53,
+    "n12": 111,
+    "r12": -0.27922111698793645,
+    "stress12": -0.5292736495264613,
+    "stress_pf12": 0.81,
+    "n24": 211,
+    "r24": 0.32284241678401854,
+    "stress24": 0.08391810340595669,
+    "stress_pf24": 1.49,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_koreksi_reli20_vol_normal",
+   "nama": "Koreksi setelah reli 20% · Volatilitas IHSG normal+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_sw_kor",
+   "gaya": "swing",
+   "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "chg20",
+     "op": ">=",
+     "kananNilai": 20.0
+    },
+    {
+     "kiri": "chg5",
+     "op": ">=",
+     "kananNilai": -10.0
+    },
+    {
+     "kiri": "chg5",
+     "op": "<=",
+     "kananNilai": -3.0
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "pctHigh52",
+     "op": "<=",
+     "kananNilai": 83.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_sw_kor",
+    "profil_keluar": "b_sw_kor",
+    "basis": "p_koreksi_reli20",
+    "independen": false,
+    "aturan_keluar": "Naik ≥20% dalam 20 sesi lalu koreksi 3–10% dalam 5 sesi, masih di atas MA20 · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+    "pernah_aktif": true,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-27",
+     "akhir_backtest": "2026-11-27",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 52,
+    "r6": 0.051041317276343486,
+    "stress6": -0.1197543873063985,
+    "stress_pf6": 0.84,
+    "n6_12": 0,
+    "r6_12": null,
+    "stress6_12": null,
+    "stress_pf6_12": null,
+    "n12_24": 16,
+    "r12_24": 3.196033035862809,
+    "stress12_24": 3.0142534015924376,
+    "stress_pf12_24": 6.67,
+    "n12": 52,
+    "r12": 0.051041317276343486,
+    "stress12": -0.1197543873063985,
+    "stress_pf12": 0.84,
+    "n24": 68,
+    "r24": 0.7910393687084528,
+    "stress24": 0.6176592100815629,
+    "stress_pf24": 1.91,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
+   },
+   "kandidat": []
+  },
+  {
+   "id": "o_lanjutan_lonjakan_vol_normal_ddf8b7a7",
+   "nama": "Lanjutan sehari setelah lonjakan · Volatilitas IHSG normal+",
+   "jenis": "varian",
+   "aktif": false,
+   "riset": true,
+   "akar": "b_sw_kor",
+   "gaya": "swing",
+   "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100.0
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1.0
+    },
+    {
+     "kiri": "prevChg",
+     "op": ">=",
+     "kananNilai": 5.0
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 0.0
+    },
+    {
+     "kiri": "posTutup",
+     "op": ">=",
+     "kananNilai": 60.0
+    },
+    {
+     "kiri": "posTutup",
+     "op": "<=",
+     "kananNilai": 78.0
+    }
+   ],
+   "selesai": 0,
+   "rata_r": null,
+   "backtest_lolos": false,
+   "bukti_backtest": {
+    "jenis": "varian",
+    "akar": "b_sw_kor",
+    "profil_keluar": "b_sw_kor",
+    "basis": "p_lanjutan_lonjakan",
+    "independen": false,
+    "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+    "pernah_aktif": true,
+    "n_forward": 0,
+    "r_forward": null,
+    "forward_siklus": {
+     "kunci": "2026-11-30",
+     "akhir_backtest": "2026-11-30",
+     "terakhir_selesai": null,
+     "evaluasi_penutupan": null,
+     "progres": {
+      "n": 0,
+      "r": null
+     },
+     "penilaian": {
+      "n": 0,
+      "r": null
+     }
+    },
+    "n6": 38,
+    "r6": 0.15838293020202618,
+    "stress6": -0.022457049098691038,
+    "stress_pf6": 1.04,
+    "n6_12": 0,
+    "r6_12": null,
+    "stress6_12": null,
+    "stress_pf6_12": null,
+    "n12_24": 54,
+    "r12_24": 0.44149579150954105,
+    "stress12_24": 0.2559105040320679,
+    "stress_pf12_24": 1.39,
+    "n12": 38,
+    "r12": 0.15838293020202618,
+    "stress12": -0.022457049098691038,
+    "stress_pf12": 1.04,
+    "n24": 92,
+    "r24": 0.3245578705346979,
+    "stress24": 0.14093260165197205,
+    "stress_pf24": 1.24,
+    "suara": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "jumlah_suara": 1,
+    "aktif": false,
+    "duplikat_dengan": null,
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6190,26 +7286,26 @@
       "r": null
      }
     },
-    "n6": 63,
-    "r6": -0.13471486098600463,
-    "stress6": -0.27109095109087444,
-    "stress_pf6": 0.69,
+    "n6": 59,
+    "r6": -0.07454651059188547,
+    "stress6": -0.20749659272229182,
+    "stress_pf6": 0.79,
     "n6_12": 0,
     "r6_12": null,
     "stress6_12": null,
     "stress_pf6_12": null,
-    "n12_24": 71,
-    "r12_24": 0.38154026113858436,
-    "stress12_24": 0.25312534999778846,
-    "stress_pf12_24": 1.82,
-    "n12": 63,
-    "r12": -0.13471486098600463,
-    "stress12": -0.27109095109087444,
-    "stress_pf12": 0.69,
-    "n24": 134,
-    "r24": 0.13882330073672536,
-    "stress24": 0.00666544724714844,
-    "stress_pf24": 1.26,
+    "n12_24": 55,
+    "r12_24": 0.5171504578326591,
+    "stress12_24": 0.38344802027175806,
+    "stress_pf12_24": 2.31,
+    "n12": 59,
+    "r12": -0.07454651059188547,
+    "stress12": -0.20749659272229182,
+    "stress_pf12": 0.79,
+    "n24": 114,
+    "r24": 0.21092132505153513,
+    "stress24": 0.07760826442396035,
+    "stress_pf24": 1.48,
     "suara": [
      false,
      false,
@@ -6219,7 +7315,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6292,25 +7388,25 @@
      }
     },
     "n6": 31,
-    "r6": 0.5287207782578635,
-    "stress6": 0.40678139115186646,
-    "stress_pf6": 3.92,
-    "n6_12": 18,
-    "r6_12": -0.20181361154774694,
-    "stress6_12": -0.3314400038516869,
-    "stress_pf6_12": 0.13,
-    "n12_24": 24,
-    "r12_24": 0.35412889699589817,
-    "stress12_24": 0.24387175547776316,
-    "stress_pf12_24": 3.43,
-    "n12": 49,
-    "r12": 0.2603612064925372,
-    "stress12": 0.13559802155872444,
-    "stress_pf12": 1.63,
-    "n24": 73,
-    "r24": 0.2911889403566558,
-    "stress24": 0.17119486558690147,
-    "stress_pf24": 2.11,
+    "r6": 0.5206809772628386,
+    "stress6": 0.4022643450459903,
+    "stress_pf6": 4.01,
+    "n6_12": 17,
+    "r6_12": -0.19118500046232037,
+    "stress6_12": -0.3174588441776769,
+    "stress_pf6_12": 0.14,
+    "n12_24": 22,
+    "r12_24": 0.2861473124580329,
+    "stress12_24": 0.17354899602731055,
+    "stress_pf12_24": 2.31,
+    "n12": 48,
+    "r12": 0.2685617768185115,
+    "stress12": 0.14736238219594158,
+    "stress_pf12": 1.74,
+    "n24": 70,
+    "r24": 0.2740886594480753,
+    "stress24": 0.1555924608286575,
+    "stress_pf24": 1.93,
     "suara": [
      true,
      false,
@@ -6320,9 +7416,20 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "SIDO",
+     "skor": 57,
+     "close": 336.0,
+     "sl": 314.0,
+     "tp": 402.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -6392,26 +7499,26 @@
       "r": null
      }
     },
-    "n6": 26,
-    "r6": 0.42616618323431454,
-    "stress6": 0.2590341933709526,
-    "stress_pf6": 2.21,
-    "n6_12": 19,
-    "r6_12": 0.00477358908321325,
-    "stress6_12": -0.17481201692176565,
-    "stress_pf6_12": 0.68,
-    "n12_24": 47,
-    "r12_24": 0.3313905167535898,
-    "stress12_24": 0.20816005584437233,
-    "stress_pf12_24": 3.0,
-    "n12": 45,
-    "r12": 0.24824486570384954,
-    "stress12": 0.0758546823584716,
-    "stress_pf12": 1.38,
-    "n24": 92,
-    "r24": 0.29072144830534724,
-    "stress24": 0.14344547098713828,
-    "stress_pf24": 2.14,
+    "n6": 24,
+    "r6": 0.3537397333297115,
+    "stress6": 0.20045500509050548,
+    "stress_pf6": 1.74,
+    "n6_12": 25,
+    "r6_12": 0.04156788883769595,
+    "stress6_12": -0.12640534049359506,
+    "stress_pf6_12": 0.9,
+    "n12_24": 50,
+    "r12_24": 0.21674574617781595,
+    "stress12_24": 0.0984380579454351,
+    "stress_pf12_24": 2.44,
+    "n12": 49,
+    "r12": 0.1944683840990914,
+    "stress12": 0.03368952264963788,
+    "stress_pf12": 1.22,
+    "n24": 99,
+    "r24": 0.20571957706814414,
+    "stress24": 0.06639080310206072,
+    "stress_pf24": 1.78,
     "suara": [
      true,
      false,
@@ -6421,7 +7528,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6503,26 +7610,26 @@
       "r": null
      }
     },
-    "n6": 49,
-    "r6": 0.7627944676779697,
-    "stress6": 0.5654498074617014,
-    "stress_pf6": 1.78,
+    "n6": 53,
+    "r6": 0.7124465886202612,
+    "stress6": 0.5154302712617455,
+    "stress_pf6": 1.73,
     "n6_12": 0,
     "r6_12": null,
     "stress6_12": null,
     "stress_pf6_12": null,
-    "n12_24": 86,
-    "r12_24": 0.5106785185424272,
-    "stress12_24": 0.34915810999889424,
+    "n12_24": 84,
+    "r12_24": 0.5192129410218791,
+    "stress12_24": 0.35563164073967096,
     "stress_pf12_24": 1.36,
-    "n12": 49,
-    "r12": 0.7627944676779697,
-    "stress12": 0.5654498074617014,
-    "stress_pf12": 1.78,
-    "n24": 135,
-    "r24": 0.6021872704508835,
-    "stress24": 0.4276639853742832,
-    "stress_pf24": 1.49,
+    "n12": 53,
+    "r12": 0.7124465886202612,
+    "stress12": 0.5154302712617455,
+    "stress_pf12": 1.73,
+    "n24": 137,
+    "r24": 0.5939675638154139,
+    "stress24": 0.41745154889784536,
+    "stress_pf24": 1.48,
     "suara": [
      true,
      false,
@@ -6532,7 +7639,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6634,26 +7741,26 @@
       "r": null
      }
     },
-    "n6": 58,
-    "r6": -0.16834723781768585,
-    "stress6": -0.28947742419388023,
-    "stress_pf6": 0.59,
+    "n6": 52,
+    "r6": -0.10681723181439043,
+    "stress6": -0.22497674310442278,
+    "stress_pf6": 0.69,
     "n6_12": 0,
     "r6_12": null,
     "stress6_12": null,
     "stress_pf6_12": null,
-    "n12_24": 50,
-    "r12_24": 0.4920246822950732,
-    "stress12_24": 0.36796681877013504,
-    "stress_pf12_24": 1.9,
-    "n12": 58,
-    "r12": -0.16834723781768585,
-    "stress12": -0.28947742419388023,
-    "stress_pf12": 0.59,
-    "n24": 108,
-    "r24": 0.13738050297525814,
-    "stress24": 0.0148949105116824,
-    "stress_pf24": 1.09,
+    "n12_24": 38,
+    "r12_24": 0.6424924872770799,
+    "stress12_24": 0.512083253657004,
+    "stress_pf12_24": 2.38,
+    "n12": 52,
+    "r12": -0.10681723181439043,
+    "stress12": -0.22497674310442278,
+    "stress_pf12": 0.69,
+    "n24": 90,
+    "r24": 0.20955798291311917,
+    "stress24": 0.08622636663929072,
+    "stress_pf24": 1.24,
     "suara": [
      false,
      false,
@@ -6663,7 +7770,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6755,26 +7862,26 @@
       "r": null
      }
     },
-    "n6": 47,
-    "r6": 0.3044025173149737,
-    "stress6": 0.13793413717067168,
-    "stress_pf6": 1.2,
-    "n6_12": 11,
-    "r6_12": -0.8881348585164095,
-    "stress6_12": -1.2201471829640935,
-    "stress_pf6_12": 0.81,
-    "n12_24": 34,
-    "r12_24": 1.7116566779467917,
-    "stress12_24": 1.457653738621478,
-    "stress_pf12_24": 4.23,
-    "n12": 58,
-    "r12": 0.07823163569178038,
-    "stress12": -0.11963300975143894,
-    "stress_pf12": 1.09,
-    "n24": 92,
-    "r24": 0.6818887165251537,
-    "stress24": 0.4632773102994216,
-    "stress_pf24": 2.06,
+    "n6": 49,
+    "r6": 0.2497230843738079,
+    "stress6": 0.08132314151430727,
+    "stress_pf6": 1.12,
+    "n6_12": 10,
+    "r6_12": -0.2865108443680505,
+    "stress6_12": -0.6446661490960005,
+    "stress_pf6_12": 1.46,
+    "n12_24": 37,
+    "r12_24": 1.5452592568847667,
+    "stress12_24": 1.29839255915913,
+    "stress_pf12_24": 3.83,
+    "n12": 59,
+    "r12": 0.15883597780739123,
+    "stress12": -0.041725890792524575,
+    "stress_pf12": 1.19,
+    "n24": 96,
+    "r24": 0.6931866166184628,
+    "stress24": 0.4747780951263423,
+    "stress_pf24": 2.07,
     "suara": [
      true,
      false,
@@ -6784,7 +7891,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -6891,26 +7998,26 @@
       "r": null
      }
     },
-    "n6": 19,
-    "r6": 0.4705136404874796,
-    "stress6": 0.09233331874953599,
-    "stress_pf6": 1.31,
-    "n6_12": 16,
-    "r6_12": -0.6111329419107018,
-    "stress6_12": -0.8671464681189778,
-    "stress_pf6_12": 0.43,
-    "n12_24": 73,
-    "r12_24": 1.0437265057958696,
-    "stress12_24": 0.711426564575098,
-    "stress_pf12_24": 1.66,
-    "n12": 35,
-    "r12": -0.02395336860883195,
-    "stress12": -0.34628601239035595,
-    "stress_pf12": 0.8,
-    "n24": 108,
-    "r24": 0.6977191390906422,
-    "stress24": 0.36864934055851584,
-    "stress_pf24": 1.38,
+    "n6": 18,
+    "r6": 0.5558477316256729,
+    "stress6": 0.1700899316959386,
+    "stress_pf6": 1.44,
+    "n6_12": 18,
+    "r6_12": -0.6619275722966922,
+    "stress6_12": -0.9206075443108861,
+    "stress_pf6_12": 0.38,
+    "n12_24": 74,
+    "r12_24": 0.7681823153156072,
+    "stress12_24": 0.42854966366781166,
+    "stress_pf12_24": 1.42,
+    "n12": 36,
+    "r12": -0.05303992033550967,
+    "stress12": -0.3752588063074739,
+    "stress_pf12": 0.77,
+    "n24": 110,
+    "r24": 0.4994186745570598,
+    "stress24": 0.16548507349408192,
+    "stress_pf24": 1.21,
     "suara": [
      true,
      false,
@@ -6920,7 +8027,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7031,22 +8138,22 @@
     "r6": 0.20818568218384578,
     "stress6": -0.0136298918017288,
     "stress_pf6": 0.91,
-    "n6_12": 35,
-    "r6_12": -0.4039257121566496,
-    "stress6_12": -0.678593976146576,
-    "stress_pf6_12": 0.33,
+    "n6_12": 36,
+    "r6_12": -0.42195462755970564,
+    "stress6_12": -0.6949228471795414,
+    "stress_pf6_12": 0.31,
     "n12_24": 38,
-    "r12_24": 0.15909950724129032,
-    "stress12_24": -0.09370912844277146,
-    "stress_pf12_24": 1.03,
-    "n12": 47,
-    "r12": -0.24764195189950178,
-    "stress12": -0.5088159120585299,
-    "stress_pf12": 0.43,
-    "n24": 85,
-    "r24": -0.065804593695383,
-    "stress24": -0.3232387617361909,
-    "stress_pf24": 0.66,
+    "r12_24": 0.0684025998306302,
+    "stress12_24": -0.18458484629940833,
+    "stress_pf12_24": 0.89,
+    "n12": 48,
+    "r12": -0.26441955012381774,
+    "stress12": -0.5245996083350883,
+    "stress_pf12": 0.41,
+    "n24": 86,
+    "r24": -0.11735860014394536,
+    "stress24": -0.3743605274356018,
+    "stress_pf24": 0.6,
     "suara": [
      false,
      false,
@@ -7056,7 +8163,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7167,22 +8274,22 @@
     "r6": 0.22208021725266489,
     "stress6": 0.11964775917541137,
     "stress_pf6": 1.0,
-    "n6_12": 1375,
-    "r6_12": 0.04285240968469144,
-    "stress6_12": -0.05349309967128333,
-    "stress_pf6_12": 0.98,
-    "n12_24": 1225,
-    "r12_24": 0.3601261807158398,
-    "stress12_24": 0.25053256736150253,
-    "stress_pf12_24": 2.53,
-    "n12": 1797,
-    "r12": 0.084941521979452,
-    "stress12": -0.012833421077346098,
-    "stress_pf12": 0.98,
-    "n24": 3022,
-    "r24": 0.19649056465055534,
-    "stress24": 0.093924797267323,
-    "stress_pf24": 1.36,
+    "n6_12": 1344,
+    "r6_12": 0.04855057067947914,
+    "stress6_12": -0.04964654583186883,
+    "stress_pf6_12": 1.01,
+    "n12_24": 1210,
+    "r12_24": 0.3426569544160656,
+    "stress12_24": 0.2351269801990076,
+    "stress_pf12_24": 2.49,
+    "n12": 1766,
+    "r12": 0.09001688486627663,
+    "stress12": -0.009192300807479079,
+    "stress_pf12": 1.01,
+    "n24": 2976,
+    "r24": 0.19273680561736664,
+    "stress24": 0.09014450363400259,
+    "stress_pf24": 1.38,
     "suara": [
      true,
      false,
@@ -7192,7 +8299,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": "b_sw_kuat",
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7259,29 +8366,29 @@
       "r": null
      }
     },
-    "n6": 9,
-    "r6": 0.8566444398194405,
-    "stress6": 0.5215997648647656,
-    "stress_pf6": 1.57,
-    "n6_12": 9,
-    "r6_12": 0.9648913659385882,
-    "stress6_12": 0.5518184710351414,
-    "stress_pf6_12": 3.41,
-    "n12_24": 32,
-    "r12_24": -0.23623888203021798,
-    "stress12_24": -0.48014334765236516,
-    "stress_pf12_24": 0.53,
-    "n12": 18,
-    "r12": 0.9107679028790143,
-    "stress12": 0.5367091179499536,
-    "stress_pf12": 2.33,
-    "n24": 50,
-    "r24": 0.17668356053710566,
-    "stress24": -0.1140764600355304,
-    "stress_pf24": 1.0,
+    "n6": 10,
+    "r6": 0.6663099958374963,
+    "stress6": 0.33769978837828907,
+    "stress_pf6": 1.25,
+    "n6_12": 10,
+    "r6_12": 0.8509334793447294,
+    "stress6_12": 0.44671787393162726,
+    "stress_pf6_12": 3.0,
+    "n12_24": 35,
+    "r12_24": -0.2286687233965207,
+    "stress12_24": -0.4691185637821377,
+    "stress_pf12_24": 0.56,
+    "n12": 20,
+    "r12": 0.758621737591113,
+    "stress12": 0.3922088311549582,
+    "stress_pf12": 1.93,
+    "n24": 55,
+    "r24": 0.13034598968989153,
+    "stress24": -0.15590860198683013,
+    "stress_pf24": 0.94,
     "pembanding_valid": true,
-    "delta_stress6": 0.9253607614826729,
-    "delta_stress12": 1.1309203342221332,
+    "delta_stress6": 0.7215485049285545,
+    "delta_stress12": 0.9784227701504259,
     "tahan_parameter": false,
     "suara": [
      true,
@@ -7292,7 +8399,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7404,26 +8511,26 @@
       "r": null
      }
     },
-    "n6": 41,
-    "r6": 0.13300140236555533,
-    "stress6": -0.13202345504167,
-    "stress_pf6": 0.77,
+    "n6": 40,
+    "r6": 0.16281393742469424,
+    "stress6": -0.10033966641771178,
+    "stress_pf6": 0.82,
     "n6_12": 21,
     "r6_12": -0.19624340236796622,
     "stress6_12": -0.4482779030115706,
     "stress_pf6_12": 0.51,
-    "n12_24": 55,
-    "r12_24": -0.03441514857971454,
-    "stress12_24": -0.36193432283498644,
-    "stress_pf12_24": 0.67,
-    "n12": 62,
-    "r12": 0.02148300076226579,
-    "stress12": -0.23914189709599118,
-    "stress_pf12": 0.65,
-    "n24": 117,
-    "r24": -0.004793907048066849,
-    "stress24": -0.29686483227244187,
-    "stress_pf24": 0.66,
+    "n12_24": 57,
+    "r12_24": 0.01405645097032781,
+    "stress12_24": -0.30825989599497755,
+    "stress_pf12_24": 0.76,
+    "n12": 61,
+    "r12": 0.039204033561647186,
+    "stress12": -0.22012168229428614,
+    "stress_pf12": 0.68,
+    "n24": 118,
+    "r24": 0.027056472479399695,
+    "stress24": -0.2626969211158066,
+    "stress_pf24": 0.72,
     "suara": [
      false,
      false,
@@ -7433,7 +8540,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7535,26 +8642,26 @@
       "r": null
      }
     },
-    "n6": 19,
-    "r6": 1.0351142918961278,
-    "stress6": 0.5031926608431645,
-    "stress_pf6": 1.72,
+    "n6": 18,
+    "r6": 1.1544817525570237,
+    "stress6": 0.61639086422334,
+    "stress_pf6": 1.89,
     "n6_12": 34,
-    "r6_12": -0.6602143023557117,
-    "stress6_12": -1.1339779023092458,
+    "r6_12": -0.660564442411734,
+    "stress6_12": -1.1362531123932793,
     "stress_pf6_12": 0.33,
-    "n12_24": 94,
-    "r12_24": 0.9877619937737822,
-    "stress12_24": 0.49328805126741526,
-    "stress_pf12_24": 1.4,
-    "n12": 53,
-    "r12": -0.05245499498241073,
-    "stress12": -0.5470677004244195,
-    "stress_pf12": 0.66,
-    "n24": 147,
-    "r24": 0.612717773337876,
-    "stress24": 0.11819380065743398,
-    "stress_pf24": 1.14,
+    "n12_24": 97,
+    "r12_24": 0.9224481471327668,
+    "stress12_24": 0.42119868100239444,
+    "stress_pf12_24": 1.35,
+    "n12": 52,
+    "r12": -0.03227922107639479,
+    "stress12": -0.529568658949065,
+    "stress_pf12": 0.67,
+    "n24": 149,
+    "r24": 0.5892547031939992,
+    "stress24": 0.08938726034819383,
+    "stress_pf24": 1.12,
     "suara": [
      true,
      false,
@@ -7564,7 +8671,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7660,22 +8767,22 @@
     "r6": 0.20308851114098853,
     "stress6": 0.08333531651967711,
     "stress_pf6": 1.13,
-    "n6_12": 212,
-    "r6_12": 0.004197961821305878,
-    "stress6_12": -0.09521622674220626,
-    "stress_pf6_12": 0.9,
-    "n12_24": 276,
-    "r12_24": 0.26498405442614953,
-    "stress12_24": 0.16623114060460586,
-    "stress_pf12_24": 1.88,
-    "n12": 279,
-    "r12": 0.05196020843212575,
-    "stress12": -0.052338257571789816,
-    "stress_pf12": 0.93,
-    "n24": 555,
-    "r24": 0.15789639130482974,
-    "stress24": 0.0563557134132285,
-    "stress_pf24": 1.32,
+    "n6_12": 207,
+    "r6_12": 0.0003808973610389725,
+    "stress6_12": -0.10062987294557445,
+    "stress_pf6_12": 0.89,
+    "n12_24": 270,
+    "r12_24": 0.23390394477933737,
+    "stress12_24": 0.13792906885758646,
+    "stress_pf12_24": 1.79,
+    "n12": 274,
+    "r12": 0.04994808759190256,
+    "stress12": -0.055645684280713675,
+    "stress_pf12": 0.92,
+    "n24": 544,
+    "r24": 0.14124970788713698,
+    "stress24": 0.040430020401898525,
+    "stress_pf24": 1.28,
     "suara": [
      true,
      false,
@@ -7685,7 +8792,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7792,10 +8899,10 @@
       "r": null
      }
     },
-    "n6": 28,
-    "r6": 0.20628034070831394,
-    "stress6": -0.08716669233260874,
-    "stress_pf6": 0.85,
+    "n6": 27,
+    "r6": 0.22918167019956837,
+    "stress6": -0.06252471797455725,
+    "stress_pf6": 0.9,
     "n6_12": 24,
     "r6_12": -0.9957861131923639,
     "stress6_12": -1.3156054258241736,
@@ -7804,13 +8911,13 @@
     "r12_24": -0.11790650673910481,
     "stress12_24": -0.41320807806924076,
     "stress_pf12_24": 0.49,
-    "n12": 52,
-    "r12": -0.34851956109199905,
-    "stress12": -0.6541384154825618,
+    "n12": 51,
+    "r12": -0.34727375727898807,
+    "stress12": -0.6522097569626121,
     "stress_pf12": 0.29,
-    "n24": 91,
-    "r24": -0.24968539494075861,
-    "stress24": -0.5508825565911385,
+    "n24": 90,
+    "r24": -0.24788128204503862,
+    "stress24": -0.5486423627754845,
     "stress_pf24": 0.37,
     "suara": [
      false,
@@ -7821,7 +8928,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -7913,26 +9020,26 @@
       "r": null
      }
     },
-    "n6": 196,
-    "r6": -0.2608183792295847,
-    "stress6": -0.3803882473014553,
-    "stress_pf6": 0.37,
-    "n6_12": 126,
-    "r6_12": -0.29407191870735566,
-    "stress6_12": -0.41617479294820825,
-    "stress_pf6_12": 0.37,
-    "n12_24": 315,
-    "r12_24": 0.21100110683728535,
-    "stress12_24": 0.10498714728938631,
-    "stress_pf12_24": 1.52,
-    "n12": 322,
-    "r12": -0.2738306338078428,
-    "stress12": -0.3943916782067065,
-    "stress_pf12": 0.37,
-    "n24": 637,
-    "r24": -0.03407867414816401,
-    "stress24": -0.14744610515918813,
-    "stress_pf24": 0.84,
+    "n6": 187,
+    "r6": -0.24261325496201958,
+    "stress6": -0.3603796645939297,
+    "stress_pf6": 0.4,
+    "n6_12": 110,
+    "r6_12": -0.339840105292601,
+    "stress6_12": -0.4624060369584045,
+    "stress_pf6_12": 0.3,
+    "n12_24": 288,
+    "r12_24": 0.241698868946821,
+    "stress12_24": 0.1369574782313565,
+    "stress_pf12_24": 1.69,
+    "n12": 297,
+    "r12": -0.27862319952890147,
+    "stress12": -0.3981672099141058,
+    "stress_pf12": 0.35,
+    "n24": 585,
+    "r24": -0.022464642740853497,
+    "stress24": -0.1347212095963397,
+    "stress_pf24": 0.89,
     "suara": [
      false,
      false,
@@ -7942,7 +9049,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8054,26 +9161,26 @@
       "r": null
      }
     },
-    "n6": 23,
-    "r6": 0.4318229321608437,
-    "stress6": 0.09859647639895672,
-    "stress_pf6": 1.31,
+    "n6": 22,
+    "r6": 0.49988306544088207,
+    "stress6": 0.1625002123391689,
+    "stress_pf6": 1.43,
     "n6_12": 32,
-    "r6_12": -0.5731342118042211,
-    "stress6_12": -0.8381724457723757,
+    "r6_12": -0.5732444390769483,
+    "stress6_12": -0.8390159116814666,
     "stress_pf6_12": 0.35,
-    "n12_24": 97,
-    "r12_24": 0.8149083079186903,
-    "stress12_24": 0.49884746210510816,
-    "stress_pf12_24": 1.51,
-    "n12": 55,
-    "r12": -0.15287940614610313,
-    "stress12": -0.44643271468254586,
-    "stress_pf12": 0.63,
-    "n24": 152,
-    "r24": 0.46472196401366633,
-    "stress24": 0.1568052928727334,
-    "stress_pf24": 1.19,
+    "n12_24": 100,
+    "r12_24": 0.7577280586811296,
+    "stress12_24": 0.43586595490862173,
+    "stress_pf12_24": 1.46,
+    "n12": 54,
+    "r12": -0.13604434464375822,
+    "stress12": -0.4309908241175041,
+    "stress_pf12": 0.64,
+    "n24": 154,
+    "r24": 0.44432734582694794,
+    "stress24": 0.13190318823712316,
+    "stress_pf24": 1.17,
     "suara": [
      true,
      false,
@@ -8083,7 +9190,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": "p_bandar_antre",
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8155,26 +9262,26 @@
       "r": null
      }
     },
-    "n6": 662,
-    "r6": 0.09937265056508639,
-    "stress6": -0.07314628951100739,
-    "stress_pf6": 1.05,
-    "n6_12": 646,
-    "r6_12": -0.0013976843619070986,
-    "stress6_12": -0.1448427139029308,
-    "stress_pf6_12": 0.82,
-    "n12_24": 1385,
-    "r12_24": 0.13228948268604124,
-    "stress12_24": -0.034892175838921936,
-    "stress_pf12_24": 1.4,
-    "n12": 1308,
-    "r12": 0.04960381542530215,
-    "stress12": -0.10855599146604,
-    "stress_pf12": 0.9,
-    "n24": 2693,
-    "r24": 0.09212875012865308,
-    "stress24": -0.07067096189175162,
-    "stress_pf24": 1.13,
+    "n6": 642,
+    "r6": 0.09018089884577518,
+    "stress6": -0.07900338044655977,
+    "stress_pf6": 1.04,
+    "n6_12": 637,
+    "r6_12": -0.018870921453161164,
+    "stress6_12": -0.16295498238225747,
+    "stress_pf6_12": 0.8,
+    "n12_24": 1386,
+    "r12_24": 0.13505496939815137,
+    "stress12_24": -0.032062530370636846,
+    "stress_pf12_24": 1.46,
+    "n12": 1279,
+    "r12": 0.03586814706280225,
+    "stress12": -0.12081508524174313,
+    "stress_pf12": 0.88,
+    "n24": 2665,
+    "r24": 0.08745273834114903,
+    "stress24": -0.07465709610427468,
+    "stress_pf24": 1.15,
     "suara": [
      false,
      false,
@@ -8184,7 +9291,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8330,7 +9437,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8451,22 +9558,22 @@
     "r6": 0.6361379977632086,
     "stress6": 0.27986114285457925,
     "stress_pf6": 1.64,
-    "n6_12": 23,
-    "r6_12": -0.5639992478012542,
-    "stress6_12": -0.8342866656863469,
-    "stress_pf6_12": 0.3,
-    "n12_24": 64,
-    "r12_24": 1.0927911086655415,
-    "stress12_24": 0.7495120681532017,
-    "stress_pf12_24": 1.71,
-    "n12": 37,
-    "r12": -0.10989326299307929,
-    "stress12": -0.4127172246168074,
-    "stress_pf12": 0.63,
-    "n24": 101,
-    "r24": 0.6522037645925813,
-    "stress24": 0.3237449014948818,
-    "stress_pf24": 1.3,
+    "n6_12": 24,
+    "r6_12": -0.5850117791428686,
+    "stress6_12": -0.8566663879494157,
+    "stress_pf6_12": 0.28,
+    "n12_24": 65,
+    "r12_24": 1.0596666300706872,
+    "stress12_24": 0.7171903440277678,
+    "stress_pf12_24": 1.68,
+    "n12": 38,
+    "r12": -0.13511449291431396,
+    "stress12": -0.4379457187058387,
+    "stress_pf12": 0.61,
+    "n24": 103,
+    "r24": 0.6188735944063176,
+    "stress24": 0.2910236412716801,
+    "stress_pf24": 1.27,
     "suara": [
      true,
      false,
@@ -8476,7 +9583,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8597,25 +9704,25 @@
     "r6": 0.056501874082966586,
     "stress6": -0.29803171428827807,
     "stress_pf6": 0.91,
-    "n6_12": 23,
-    "r6_12": 0.37857944886439887,
-    "stress6_12": 0.09810938174448318,
-    "stress_pf6_12": 0.98,
-    "n12_24": 64,
-    "r12_24": 0.4821458881255116,
-    "stress12_24": 0.14726122589307739,
-    "stress_pf12_24": 1.19,
-    "n12": 37,
-    "r12": 0.25671225840655965,
-    "stress12": -0.05178184378142647,
-    "stress_pf12": 0.95,
-    "n24": 101,
-    "r24": 0.3995612910997567,
-    "stress24": 0.07434445779449685,
-    "stress_pf24": 1.11,
+    "n6_12": 24,
+    "r6_12": 0.3182928051617156,
+    "stress6_12": 0.0368798241717965,
+    "stress_pf6_12": 0.92,
+    "n12_24": 65,
+    "r12_24": 0.4584159513851192,
+    "stress12_24": 0.12420489934087617,
+    "stress_pf12_24": 1.16,
+    "n12": 38,
+    "r12": 0.22184351476428185,
+    "stress12": -0.0865086373661257,
+    "stress_pf12": 0.91,
+    "n24": 103,
+    "r24": 0.37113680001044114,
+    "stress24": 0.04646592463343862,
+    "stress_pf24": 1.08,
     "pembanding_valid": true,
-    "delta_stress6": -0.37353799659485404,
-    "delta_stress12": 0.5222441632731251,
+    "delta_stress6": -0.43365938775104046,
+    "delta_stress12": 0.4764819197174843,
     "tahan_parameter": false,
     "suara": [
      false,
@@ -8626,7 +9733,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8693,26 +9800,26 @@
       "r": null
      }
     },
-    "n6": 93,
-    "r6": 0.24449548411721306,
-    "stress6": 0.12458010604053245,
-    "stress_pf6": 1.85,
-    "n6_12": 126,
-    "r6_12": -0.18636450472342123,
-    "stress6_12": -0.30470765664447436,
-    "stress_pf6_12": 0.38,
-    "n12_24": 220,
-    "r12_24": 0.21923606006068158,
-    "stress12_24": 0.11123941668612948,
-    "stress_pf12_24": 2.01,
-    "n12": 219,
-    "r12": -0.0033965642568504904,
-    "stress12": -0.1224073738604304,
-    "stress_pf12": 0.71,
-    "n24": 439,
-    "r24": 0.10817331581116103,
-    "stress24": -0.005317866069443657,
-    "stress_pf24": 1.26,
+    "n6": 90,
+    "r6": 0.21693162435616717,
+    "stress6": 0.10219449739800765,
+    "stress_pf6": 1.7,
+    "n6_12": 125,
+    "r6_12": -0.2338393755833125,
+    "stress6_12": -0.3450772009043298,
+    "stress_pf6_12": 0.34,
+    "n12_24": 217,
+    "r12_24": 0.1766722560794735,
+    "stress12_24": 0.06968986380074153,
+    "stress_pf12_24": 1.85,
+    "n12": 215,
+    "r12": -0.045144538399344236,
+    "stress12": -0.1578471876614908,
+    "stress_pf12": 0.64,
+    "n24": 432,
+    "r24": 0.06627732364209893,
+    "stress24": -0.0435519557927306,
+    "stress_pf24": 1.15,
     "suara": [
      true,
      false,
@@ -8722,9 +9829,40 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "ADRO",
+     "skor": 82,
+     "close": 2570.0,
+     "sl": 2290.0,
+     "tp": 3410.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "BREN",
+     "skor": 75,
+     "close": 2870.0,
+     "sl": 1955.0,
+     "tp": 5625.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "SIDO",
+     "skor": 57,
+     "close": 336.0,
+     "sl": 314.0,
+     "tp": 402.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "p_golden_cross_momentum",
@@ -8799,26 +9937,26 @@
       "r": null
      }
     },
-    "n6": 16,
-    "r6": 0.4069538828758131,
-    "stress6": 0.28140216996682077,
-    "stress_pf6": 3.35,
+    "n6": 15,
+    "r6": 0.23568784543790428,
+    "stress6": 0.10772342574238657,
+    "stress_pf6": 2.05,
     "n6_12": 11,
     "r6_12": 0.08016824372220398,
     "stress6_12": 0.0232822981130101,
     "stress_pf6_12": 0.73,
-    "n12_24": 32,
-    "r12_24": 0.40996836341992066,
-    "stress12_24": 0.3471852852611359,
-    "stress_pf12_24": 3.22,
-    "n12": 27,
-    "r12": 0.27381899285026867,
-    "stress12": 0.17624222217452754,
-    "stress_pf12": 1.48,
-    "n24": 59,
-    "r24": 0.3476627192609273,
-    "stress24": 0.26895710384862015,
-    "stress_pf24": 2.37,
+    "n12_24": 31,
+    "r12_24": 0.3986985576985324,
+    "stress12_24": 0.3349099803943295,
+    "stress_pf12_24": 3.24,
+    "n12": 26,
+    "r12": 0.16989109086587728,
+    "stress12": 0.07199833328380421,
+    "stress_pf12": 1.11,
+    "n24": 57,
+    "r24": 0.29433023949416326,
+    "stress24": 0.2149853694316337,
+    "stress_pf24": 2.2,
     "suara": [
      true,
      true,
@@ -8828,7 +9966,7 @@
     "jumlah_suara": 3,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -8920,26 +10058,26 @@
       "r": null
      }
     },
-    "n6": 65,
-    "r6": 0.16859407203220828,
-    "stress6": 0.07591790663011773,
-    "stress_pf6": 0.94,
-    "n6_12": 20,
-    "r6_12": -0.38459333314089933,
-    "stress6_12": -0.4552157646171506,
-    "stress_pf6_12": 0.49,
-    "n12_24": 80,
-    "r12_24": 0.6950278101031946,
-    "stress12_24": 0.6146595883509911,
-    "stress_pf12_24": 5.03,
-    "n12": 85,
-    "r12": 0.03843232963853593,
-    "stress12": -0.049054721898651274,
-    "stress_pf12": 0.77,
-    "n24": 165,
-    "r24": 0.3567816535001886,
-    "stress24": 0.27274615579814515,
-    "stress_pf24": 2.19,
+    "n6": 57,
+    "r6": 0.1535745381912761,
+    "stress6": 0.06533450926139096,
+    "stress_pf6": 0.96,
+    "n6_12": 18,
+    "r6_12": -0.5463987965912313,
+    "stress6_12": -0.6181673068056522,
+    "stress_pf6_12": 0.0,
+    "n12_24": 73,
+    "r12_24": 0.7957606636019191,
+    "stress12_24": 0.7126398424152075,
+    "stress_pf12_24": 6.25,
+    "n12": 75,
+    "r12": -0.014419062156525563,
+    "stress12": -0.0987059265946994,
+    "stress_pf12": 0.61,
+    "n24": 148,
+    "r24": 0.38519661338649097,
+    "stress24": 0.3014848919034304,
+    "stress_pf24": 2.42,
     "suara": [
      true,
      false,
@@ -8949,7 +10087,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9046,26 +10184,26 @@
       "r": null
      }
     },
-    "n6": 88,
-    "r6": -0.13337057692879944,
-    "stress6": -0.22327124989227895,
-    "stress_pf6": 0.47,
-    "n6_12": 31,
-    "r6_12": -0.0887492203896864,
-    "stress6_12": -0.17199267656255185,
-    "stress_pf6_12": 0.64,
-    "n12_24": 130,
-    "r12_24": 0.3337153504746172,
-    "stress12_24": 0.24379618704410969,
-    "stress_pf12_24": 2.47,
-    "n12": 119,
-    "r12": -0.12174652606566917,
-    "stress12": -0.20991296608369459,
-    "stress_pf12": 0.53,
-    "n24": 249,
-    "r24": 0.11604481509994216,
-    "stress24": 0.026963298601504454,
-    "stress_pf24": 1.28,
+    "n6": 79,
+    "r6": -0.11878790254319167,
+    "stress6": -0.2060263576809495,
+    "stress_pf6": 0.49,
+    "n6_12": 28,
+    "r6_12": -0.08889705852976557,
+    "stress6_12": -0.17460001846386455,
+    "stress_pf6_12": 0.52,
+    "n12_24": 115,
+    "r12_24": 0.4758992423797978,
+    "stress12_24": 0.388241488534031,
+    "stress_pf12_24": 3.42,
+    "n12": 107,
+    "r12": -0.11096599943687453,
+    "stress12": -0.1978026427456376,
+    "stress_pf12": 0.5,
+    "n24": 222,
+    "r24": 0.19304076997266292,
+    "stress24": 0.10577877661094756,
+    "stress_pf24": 1.56,
     "suara": [
      false,
      false,
@@ -9075,7 +10213,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9156,22 +10294,22 @@
     "r6": 0.6836524523133929,
     "stress6": 0.5949823414440413,
     "stress_pf6": 20.51,
-    "n6_12": 25,
-    "r6_12": -0.38332593109869095,
-    "stress6_12": -0.46264606925744817,
+    "n6_12": 26,
+    "r6_12": -0.3840870053405159,
+    "stress6_12": -0.4621080825876072,
     "stress_pf6_12": 0.01,
-    "n12_24": 8,
-    "r12_24": 0.22663127173481723,
-    "stress12_24": 0.1011430790138007,
-    "stress_pf12_24": 1.99,
-    "n12": 29,
-    "r12": -0.23615649890392074,
-    "stress12": -0.3167662884710358,
+    "n12_24": 7,
+    "r12_24": 0.1881049355540769,
+    "stress12_24": 0.05756307244434372,
+    "stress_pf12_24": 1.56,
+    "n12": 30,
+    "r12": -0.24172174431999466,
+    "stress12": -0.3211626927167207,
     "stress_pf12": 0.12,
     "n24": 37,
-    "r24": -0.13609427822527467,
-    "stress24": -0.2264075063121523,
-    "stress_pf24": 0.23,
+    "r24": -0.1604031832627379,
+    "stress24": -0.24951187228084362,
+    "stress_pf24": 0.2,
     "suara": [
      true,
      false,
@@ -9181,9 +10319,40 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "ADRO",
+     "skor": 82,
+     "close": 2570.0,
+     "sl": 2290.0,
+     "tp": 3410.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "BREN",
+     "skor": 75,
+     "close": 2870.0,
+     "sl": 1955.0,
+     "tp": 5625.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "SIDO",
+     "skor": 57,
+     "close": 336.0,
+     "sl": 314.0,
+     "tp": 402.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "p_rebut_ma50",
@@ -9282,36 +10451,36 @@
     "r6": 1.1491887603597866,
     "stress6": 0.9674525160553223,
     "stress_pf6": 3.51,
-    "n6_12": 9,
-    "r6_12": 0.04747898530545353,
-    "stress6_12": -0.10567854625492751,
-    "stress_pf6_12": 1.13,
+    "n6_12": 8,
+    "r6_12": 0.18280135846863513,
+    "stress6_12": 0.025503302129873034,
+    "stress_pf6_12": 1.35,
     "n12_24": 25,
     "r12_24": 0.19502313412586933,
     "stress12_24": 0.04670524491351455,
     "stress_pf12_24": 1.06,
-    "n12": 25,
-    "r12": 0.7525732413402269,
-    "stress12": 0.5811253336236324,
-    "stress_pf12": 2.43,
-    "n24": 50,
-    "r24": 0.473798187733048,
-    "stress24": 0.3139152892685736,
-    "stress_pf24": 1.76,
+    "n12": 24,
+    "r12": 0.8270596263960696,
+    "stress12": 0.6534694447468393,
+    "stress_pf12": 2.62,
+    "n24": 49,
+    "r24": 0.5045920282990286,
+    "stress24": 0.3438958734033063,
+    "stress_pf24": 1.83,
     "pembanding_valid": true,
-    "delta_stress6": 1.2848028366805728,
-    "delta_stress12": 1.0439187807387245,
+    "delta_stress6": 1.274129041973265,
+    "delta_stress12": 1.110143688441221,
     "tahan_parameter": false,
     "suara": [
      true,
-     false,
+     true,
      true,
      false
     ],
-    "jumlah_suara": 2,
+    "jumlah_suara": 3,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9388,26 +10557,26 @@
       "r": null
      }
     },
-    "n6": 179,
-    "r6": -0.383890407635006,
-    "stress6": -0.5717653571047345,
-    "stress_pf6": 0.35,
-    "n6_12": 303,
-    "r6_12": -0.7188963970991966,
-    "stress6_12": -0.848398961839508,
-    "stress_pf6_12": 0.26,
-    "n12_24": 523,
-    "r12_24": 2.2675867452775527,
-    "stress12_24": 2.090056076545618,
-    "stress_pf12_24": 3.93,
-    "n12": 482,
-    "r12": -0.594485459103159,
-    "stress12": -0.7456657351848923,
-    "stress_pf12": 0.28,
-    "n24": 1005,
-    "r24": 0.8949312203904854,
-    "stress24": 0.73003825241218,
-    "stress_pf24": 1.82,
+    "n6": 172,
+    "r6": -0.3585239828086078,
+    "stress6": -0.5490572858091862,
+    "stress_pf6": 0.37,
+    "n6_12": 287,
+    "r6_12": -0.7768864441873244,
+    "stress6_12": -0.9077669900198578,
+    "stress_pf6_12": 0.22,
+    "n12_24": 511,
+    "r12_24": 2.2963817068179897,
+    "stress12_24": 2.1217511668356086,
+    "stress_pf12_24": 3.91,
+    "n12": 459,
+    "r12": -0.6201144543024892,
+    "stress12": -0.7733485387687992,
+    "stress_pf12": 0.26,
+    "n24": 970,
+    "r24": 0.9163077501640723,
+    "stress24": 0.7518019246990907,
+    "stress_pf24": 1.84,
     "suara": [
      false,
      false,
@@ -9417,7 +10586,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9489,26 +10658,26 @@
       "r": null
      }
     },
-    "n6": 56,
-    "r6": 0.4957159194178372,
-    "stress6": 0.3005565507031208,
-    "stress_pf6": 1.3,
-    "n6_12": 50,
-    "r6_12": 1.1471570654626635,
-    "stress6_12": 0.9798562390653401,
-    "stress_pf6_12": 1.82,
-    "n12_24": 98,
-    "r12_24": 1.6445013760289136,
-    "stress12_24": 1.4707481692331505,
-    "stress_pf12_24": 3.87,
-    "n12": 106,
-    "r12": 0.8029994788729438,
-    "stress12": 0.6209809320060544,
-    "stress_pf12": 1.6,
-    "n24": 204,
-    "r24": 1.2072503902517924,
-    "stress24": 1.0292024479288757,
-    "stress_pf24": 2.44,
+    "n6": 57,
+    "r6": 0.37633428529715685,
+    "stress6": 0.17758379595265214,
+    "stress_pf6": 1.13,
+    "n6_12": 46,
+    "r6_12": 0.41998343579867814,
+    "stress6_12": 0.2657231797939966,
+    "stress_pf6_12": 1.12,
+    "n12_24": 99,
+    "r12_24": 1.7393099488884076,
+    "stress12_24": 1.5704669913130311,
+    "stress_pf12_24": 3.83,
+    "n12": 103,
+    "r12": 0.39582808066676817,
+    "stress12": 0.2169470159206313,
+    "stress_pf12": 1.13,
+    "n24": 202,
+    "r24": 1.0542672141021263,
+    "stress24": 0.8803058157416589,
+    "stress_pf24": 2.2,
     "suara": [
      true,
      true,
@@ -9518,7 +10687,7 @@
     "jumlah_suara": 3,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9595,26 +10764,26 @@
       "r": null
      }
     },
-    "n6": 14,
-    "r6": 0.6079305257272617,
-    "stress6": 0.4313759479786955,
-    "stress_pf6": 1.4,
-    "n6_12": 54,
-    "r6_12": 0.1705161327256695,
-    "stress6_12": -0.002387419300166032,
-    "stress_pf6_12": 1.07,
-    "n12_24": 103,
-    "r12_24": 0.6998126779597305,
-    "stress12_24": 0.5190432250434541,
-    "stress_pf12_24": 2.24,
-    "n12": 68,
-    "r12": 0.2605720371671737,
-    "stress12": 0.08691680337489366,
-    "stress_pf12": 1.12,
-    "n24": 171,
-    "r24": 0.5251438851299416,
-    "stress24": 0.34720347841502075,
-    "stress_pf24": 1.68,
+    "n6": 13,
+    "r6": 0.7351898874347886,
+    "stress6": 0.5595157267824864,
+    "stress_pf6": 1.58,
+    "n6_12": 56,
+    "r6_12": 0.1274211062767836,
+    "stress6_12": -0.04584913144934296,
+    "stress_pf6_12": 1.01,
+    "n12_24": 104,
+    "r12_24": 0.6289861779564879,
+    "stress12_24": 0.45088242164673087,
+    "stress_pf12_24": 2.08,
+    "n12": 69,
+    "r12": 0.24192826794423375,
+    "stress12": 0.06820511720303069,
+    "stress_pf12": 1.09,
+    "n24": 173,
+    "r24": 0.47461047974350784,
+    "stress24": 0.2982539013772782,
+    "stress_pf24": 1.58,
     "suara": [
      true,
      false,
@@ -9624,7 +10793,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9706,26 +10875,26 @@
       "r": null
      }
     },
-    "n6": 82,
-    "r6": -0.04195724128136357,
-    "stress6": -0.23566701279357,
-    "stress_pf6": 0.74,
-    "n6_12": 90,
-    "r6_12": 0.8656889363801181,
-    "stress6_12": 0.457012300728841,
-    "stress_pf6_12": 1.3,
-    "n12_24": 189,
-    "r12_24": 0.6568111643712152,
-    "stress12_24": 0.4497345630737691,
-    "stress_pf12_24": 1.85,
-    "n12": 172,
-    "r12": 0.4329738981926676,
-    "stress12": 0.1267814652123427,
-    "stress_pf12": 1.06,
-    "n24": 361,
-    "r24": 0.5501629378263121,
-    "stress24": 0.29586217295696765,
-    "stress_pf24": 1.44,
+    "n6": 84,
+    "r6": -0.06551346068070614,
+    "stress6": -0.2603247491771097,
+    "stress_pf6": 0.7,
+    "n6_12": 86,
+    "r6_12": 0.7656465630280175,
+    "stress6_12": 0.34709547580208266,
+    "stress_pf6_12": 1.11,
+    "n12_24": 195,
+    "r12_24": 0.5442382122244822,
+    "stress12_24": 0.34106317599490016,
+    "stress_pf12_24": 1.68,
+    "n12": 170,
+    "r12": 0.35495572778370693,
+    "stress12": 0.04695842345942296,
+    "stress_pf12": 0.92,
+    "n24": 365,
+    "r24": 0.4560792468685051,
+    "stress24": 0.2040828802934453,
+    "stress_pf24": 1.3,
     "suara": [
      false,
      true,
@@ -9735,7 +10904,7 @@
     "jumlah_suara": 2,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9812,26 +10981,26 @@
       "r": null
      }
     },
-    "n6": 105,
-    "r6": 0.6030864746090985,
-    "stress6": 0.410817551077353,
-    "stress_pf6": 1.67,
-    "n6_12": 163,
-    "r6_12": 0.94290911557308,
-    "stress6_12": 0.7594224336462545,
-    "stress_pf6_12": 0.64,
-    "n12_24": 307,
-    "r12_24": 0.6595670977929564,
-    "stress12_24": 0.48790109673829773,
-    "stress_pf12_24": 1.62,
-    "n12": 268,
-    "r12": 0.8097696480312215,
-    "stress12": 0.6228421624905285,
-    "stress_pf12": 0.93,
-    "n24": 575,
-    "r24": 0.7295745472953128,
-    "stress24": 0.550795367384555,
-    "stress_pf24": 1.26,
+    "n6": 103,
+    "r6": 0.6348991499286506,
+    "stress6": 0.44199538765378105,
+    "stress_pf6": 1.73,
+    "n6_12": 155,
+    "r6_12": 0.9252133487133255,
+    "stress6_12": 0.7423866119942103,
+    "stress_pf6_12": 0.57,
+    "n12_24": 306,
+    "r12_24": 0.7906839185888356,
+    "stress12_24": 0.6183877714340302,
+    "stress_pf12_24": 1.82,
+    "n12": 258,
+    "r12": 0.8093127189659551,
+    "stress12": 0.6224629836722564,
+    "stress_pf12": 0.9,
+    "n24": 564,
+    "r24": 0.7992056038677303,
+    "stress24": 0.6202519642664103,
+    "stress_pf24": 1.35,
     "suara": [
      true,
      true,
@@ -9841,7 +11010,7 @@
     "jumlah_suara": 3,
     "aktif": true,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -9932,22 +11101,22 @@
     "r6": -0.2192054028823735,
     "stress6": -0.40438454001682916,
     "stress_pf6": 0.59,
-    "n6_12": 95,
-    "r6_12": -0.43543538574499385,
-    "stress6_12": -0.5895387785741137,
-    "stress_pf6_12": 0.45,
-    "n12_24": 144,
-    "r12_24": 0.4678054373526746,
-    "stress12_24": 0.30098839362721896,
-    "stress_pf12_24": 1.33,
-    "n12": 112,
-    "r12": -0.4026147633462033,
-    "stress12": -0.5614350102216689,
-    "stress_pf12": 0.47,
-    "n24": 256,
-    "r24": 0.08699659954691549,
-    "stress24": -0.07632184555666949,
-    "stress_pf24": 0.9,
+    "n6_12": 88,
+    "r6_12": -0.37237580520494196,
+    "stress6_12": -0.5288175180617689,
+    "stress_pf6_12": 0.51,
+    "n12_24": 145,
+    "r12_24": 0.7457894003071122,
+    "stress12_24": 0.5767895405228192,
+    "stress_pf12_24": 1.69,
+    "n12": 105,
+    "r12": -0.34757678768604994,
+    "stress12": -0.5086712263783025,
+    "stress_pf12": 0.52,
+    "n24": 250,
+    "r24": 0.2865756013499841,
+    "stress24": 0.12089601842434818,
+    "stress_pf24": 1.15,
     "suara": [
      false,
      false,
@@ -9957,7 +11126,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10059,29 +11228,29 @@
       "r": null
      }
     },
-    "n6": 24,
-    "r6": 0.4363113705935358,
-    "stress6": 0.09227860373514746,
-    "stress_pf6": 1.33,
+    "n6": 23,
+    "r6": 0.5016075171410809,
+    "stress6": 0.1531292262577935,
+    "stress_pf6": 1.46,
     "n6_12": 41,
-    "r6_12": -0.6240318442189823,
-    "stress6_12": -0.8868619813147239,
+    "r6_12": -0.6241178752611108,
+    "stress6_12": -0.8875202961705998,
     "stress_pf6_12": 0.3,
-    "n12_24": 115,
-    "r12_24": 0.6488028856465329,
-    "stress12_24": 0.33583061402362463,
-    "stress_pf12_24": 1.35,
-    "n12": 65,
-    "r12": -0.23252050336512933,
-    "stress12": -0.5253331499116943,
-    "stress_pf12": 0.54,
-    "n24": 180,
-    "r24": 0.33054721739232124,
-    "stress24": 0.024854810380315038,
-    "stress_pf24": 1.05,
+    "n12_24": 118,
+    "r12_24": 0.6045051590883745,
+    "stress12_24": 0.28562922726987333,
+    "stress_pf12_24": 1.3,
+    "n12": 64,
+    "r12": -0.2195603123665731,
+    "stress12": -0.5135368740478959,
+    "stress_pf12": 0.55,
+    "n24": 182,
+    "r24": 0.31472389440092025,
+    "stress24": 0.004603785048240303,
+    "stress_pf24": 1.04,
     "pembanding_valid": true,
-    "delta_stress6": 0.016772321428571477,
-    "delta_stress12": 0.048692857142857204,
+    "delta_stress6": 0.0175015527950311,
+    "delta_stress12": 0.04945368303571407,
     "tahan_parameter": false,
     "suara": [
      true,
@@ -10092,7 +11261,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10198,25 +11367,25 @@
     "r6": 0.2456500940286857,
     "stress6": 0.14396439870935965,
     "stress_pf6": 1.17,
-    "n6_12": 1375,
-    "r6_12": 0.014848652695732713,
-    "stress6_12": -0.08157808195413815,
-    "stress_pf6_12": 0.9,
-    "n12_24": 1565,
-    "r12_24": 0.3171713191328328,
-    "stress12_24": 0.20727144065782172,
-    "stress_pf12_24": 2.24,
-    "n12": 1797,
-    "r12": 0.06904910246896932,
-    "stress12": -0.028612624614129226,
-    "stress_pf12": 0.93,
-    "n24": 3362,
-    "r24": 0.18454918250434854,
-    "stress24": 0.08119063598985726,
-    "stress_pf24": 1.34,
+    "n6_12": 1344,
+    "r6_12": 0.018294839032871962,
+    "stress6_12": -0.07998054603285293,
+    "stress_pf6_12": 0.92,
+    "n12_24": 1537,
+    "r12_24": 0.3001322272878589,
+    "stress12_24": 0.1925694015129864,
+    "stress_pf12_24": 2.21,
+    "n12": 1766,
+    "r12": 0.07262321819948211,
+    "stress12": -0.026467088115970865,
+    "stress_pf12": 0.95,
+    "n24": 3303,
+    "r24": 0.1784910192799646,
+    "stress24": 0.0754581569823358,
+    "stress_pf24": 1.35,
     "pembanding_valid": true,
     "delta_stress6": 0.024316639533948275,
-    "delta_stress12": -0.01577920353678313,
+    "delta_stress12": -0.017274787308491787,
     "tahan_parameter": false,
     "suara": [
      true,
@@ -10227,7 +11396,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10339,29 +11508,29 @@
       "r": null
      }
     },
-    "n6": 23,
-    "r6": 0.4493772799869306,
-    "stress6": 0.11609802919398782,
-    "stress_pf6": 1.36,
+    "n6": 22,
+    "r6": 0.5182353381681547,
+    "stress6": 0.18079729026124686,
+    "stress_pf6": 1.49,
     "n6_12": 32,
-    "r6_12": -0.48654567013755445,
-    "stress6_12": -0.7518443207723756,
+    "r6_12": -0.4866558974102817,
+    "stress6_12": -0.7526877866814665,
     "stress_pf6_12": 0.39,
-    "n12_24": 97,
-    "r12_24": 0.8504570369889101,
-    "stress12_24": 0.5342890734246684,
-    "stress_pf12_24": 1.56,
-    "n12": 55,
-    "r12": -0.09515970917640622,
-    "stress12": -0.3888866107864419,
-    "stress_pf12": 0.66,
-    "n24": 152,
-    "r24": 0.5082930827843548,
-    "stress24": 0.2002452403219641,
-    "stress_pf24": 1.23,
+    "n12_24": 100,
+    "r12_24": 0.7922103258792427,
+    "stress12_24": 0.4702443178885952,
+    "stress_pf12_24": 1.5,
+    "n12": 54,
+    "r12": -0.07725576439684469,
+    "stress12": -0.37237905163073154,
+    "stress_pf12": 0.68,
+    "n24": 154,
+    "r24": 0.4873326059123029,
+    "stress24": 0.17477898052467555,
+    "stress_pf24": 1.22,
     "pembanding_valid": true,
-    "delta_stress6": 0.040591746887411836,
-    "delta_stress12": 0.18513939626810966,
+    "delta_stress6": 0.04516961679848447,
+    "delta_stress12": 0.19061150545287847,
     "tahan_parameter": false,
     "suara": [
      true,
@@ -10372,7 +11541,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10493,25 +11662,25 @@
     "r6": 0.7006022834774941,
     "stress6": 0.3441315510178447,
     "stress_pf6": 1.77,
-    "n6_12": 23,
-    "r6_12": -0.44352823330850066,
-    "stress6_12": -0.7141779700341727,
-    "stress_pf6_12": 0.35,
-    "n12_24": 64,
-    "r12_24": 1.1147857375717916,
-    "stress12_24": 0.7714405477995834,
-    "stress_pf12_24": 1.75,
-    "n12": 37,
-    "r12": -0.01061398371380003,
-    "stress12": -0.31373652963611204,
-    "stress_pf12": 0.7,
-    "n24": 101,
-    "r24": 0.7025105921503371,
-    "stress24": 0.3739004303231407,
-    "stress_pf24": 1.36,
+    "n6_12": 24,
+    "r6_12": -0.4695603902539798,
+    "stress6_12": -0.7415622212827487,
+    "stress_pf6_12": 0.33,
+    "n12_24": 65,
+    "r12_24": 1.081322880070687,
+    "stress12_24": 0.7387814624488206,
+    "stress_pf12_24": 1.71,
+    "n12": 38,
+    "r12": -0.038447826247647365,
+    "stress12": -0.3415697788562144,
+    "stress_pf12": 0.67,
+    "n24": 103,
+    "r24": 0.6682035903610102,
+    "stress24": 0.3402052763362837,
+    "stress_pf24": 1.32,
     "pembanding_valid": true,
-    "delta_stress6": 0.26862526871126874,
-    "delta_stress12": 0.2602894774184395,
+    "delta_stress6": 0.20850387755508232,
+    "delta_stress12": 0.2214207782273956,
     "tahan_parameter": false,
     "suara": [
      true,
@@ -10522,7 +11691,7 @@
     "jumlah_suara": 2,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10599,29 +11768,29 @@
       "r": null
      }
     },
-    "n6": 16,
-    "r6": 0.4612700792008922,
-    "stress6": 0.3355127160773884,
-    "stress_pf6": 4.72,
+    "n6": 15,
+    "r6": 0.2936251215179887,
+    "stress6": 0.16544134159365873,
+    "stress_pf6": 2.93,
     "n6_12": 11,
     "r6_12": 0.1617224620960218,
     "stress6_12": 0.10459124064209466,
     "stress_pf6_12": 1.0,
-    "n12_24": 32,
-    "r12_24": 0.3320430624168341,
-    "stress12_24": 0.2700574075098386,
-    "stress_pf12_24": 2.96,
-    "n12": 27,
-    "r12": 0.3392321611211302,
-    "stress12": 0.24143359645560206,
-    "stress_pf12": 1.99,
-    "n24": 59,
-    "r24": 0.33533298894252883,
-    "stress24": 0.256958375332476,
-    "stress_pf24": 2.5,
+    "n12_24": 31,
+    "r12_24": 0.30194261898292346,
+    "stress12_24": 0.23902626169978525,
+    "stress_pf12_24": 2.85,
+    "n12": 26,
+    "r12": 0.23782015022407965,
+    "stress12": 0.13969706811415084,
+    "stress_pf12": 1.51,
+    "n24": 57,
+    "r24": 0.2726937735841526,
+    "stress24": 0.19371820848528534,
+    "stress_pf24": 2.22,
     "pembanding_valid": true,
-    "delta_stress6": 0.6614738441054044,
-    "delta_stress12": 0.5942373086640175,
+    "delta_stress6": 0.4545110324381847,
+    "delta_stress12": 0.48338052838316814,
     "tahan_parameter": false,
     "suara": [
      true,
@@ -10632,7 +11801,7 @@
     "jumlah_suara": 3,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10724,26 +11893,26 @@
       "r": null
      }
     },
-    "n6": 97,
-    "r6": -0.07121664165208896,
-    "stress6": -0.16347750716182938,
-    "stress_pf6": 0.5,
-    "n6_12": 52,
-    "r6_12": -0.2611839408794914,
-    "stress6_12": -0.34490650199002465,
-    "stress_pf6_12": 0.36,
-    "n12_24": 146,
-    "r12_24": 0.3265113133772615,
-    "stress12_24": 0.23664284308543518,
-    "stress_pf12_24": 2.42,
-    "n12": 149,
-    "r12": -0.13751395413413556,
-    "stress12": -0.2267950087126089,
+    "n6": 87,
+    "r6": -0.04338164472248023,
+    "stress6": -0.13260827094639752,
+    "stress_pf6": 0.53,
+    "n6_12": 48,
+    "r6_12": -0.24748468201716392,
+    "stress6_12": -0.33285621693938766,
+    "stress_pf6_12": 0.32,
+    "n12_24": 129,
+    "r12_24": 0.44041760407147107,
+    "stress12_24": 0.3524067973863115,
+    "stress_pf12_24": 3.17,
+    "n12": 135,
+    "r12": -0.11595161353836785,
+    "stress12": -0.203807540632794,
     "stress_pf12": 0.44,
-    "n24": 295,
-    "r24": 0.09213922910879332,
-    "stress24": 0.002567453533202759,
-    "stress_pf24": 1.15,
+    "n24": 264,
+    "r24": 0.15591061779371268,
+    "stress24": 0.0679790108992689,
+    "stress_pf24": 1.36,
     "suara": [
      false,
      false,
@@ -10753,7 +11922,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10870,26 +12039,26 @@
       "r": null
      }
     },
-    "n6": 25,
-    "r6": -0.08276456737224162,
-    "stress6": -0.37698411654770153,
-    "stress_pf6": 0.55,
-    "n6_12": 13,
-    "r6_12": -0.2729517612111238,
-    "stress6_12": -0.5251530826629488,
-    "stress_pf6_12": 0.7,
-    "n12_24": 42,
-    "r12_24": 1.019045889154081,
-    "stress12_24": 0.7410209021162328,
-    "stress_pf12_24": 1.91,
-    "n12": 38,
-    "r12": -0.14782860736975387,
-    "stress12": -0.42767349969239143,
-    "stress_pf12": 0.6,
-    "n24": 80,
-    "r24": 0.46478050330525933,
-    "stress24": 0.18589106125713625,
-    "stress_pf24": 1.21,
+    "n6": 23,
+    "r6": 0.00290600854984092,
+    "stress6": -0.29451534407358876,
+    "stress_pf6": 0.62,
+    "n6_12": 12,
+    "r6_12": -0.2668945005713102,
+    "stress6_12": -0.5235107469589355,
+    "stress_pf6_12": 0.74,
+    "n12_24": 37,
+    "r12_24": 1.101818733872836,
+    "stress12_24": 0.8222595253928477,
+    "stress_pf12_24": 1.94,
+    "n12": 35,
+    "r12": -0.08959702314883942,
+    "stress12": -0.3730280536342791,
+    "stress_pf12": 0.66,
+    "n24": 72,
+    "r24": 0.5226582964317437,
+    "stress24": 0.24121695225466094,
+    "stress_pf24": 1.27,
     "suara": [
      false,
      false,
@@ -10899,7 +12068,7 @@
     "jumlah_suara": 1,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10949,7 +12118,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   },
@@ -10999,7 +12168,7 @@
     "jumlah_suara": 0,
     "aktif": false,
     "duplikat_dengan": null,
-    "data_sampai": "2026-11-30"
+    "data_sampai": "2026-12-04"
    },
    "kandidat": []
   }
