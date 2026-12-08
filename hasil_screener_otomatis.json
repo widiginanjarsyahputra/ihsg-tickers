@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-07",
+ "data_sampai": "2026-12-08",
  "ihsg": "Sideways",
- "cakupan": 296,
+ "cakupan": 297,
  "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 30.7,
+ "breadth_pct": 32.0,
  "vol": "NORMAL",
  "dd25": 1,
  "zona_distribusi": "normal",
@@ -6717,24 +6717,14 @@
    },
    "kandidat": [
     {
-     "kode": "ADRO",
+     "kode": "GGRM",
      "skor": 82,
-     "close": 2570.0,
-     "sl": 2290.0,
-     "tp": 3410.0,
+     "close": 18000.0,
+     "sl": 15125.0,
+     "tp": 26625.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
-    },
-    {
-     "kode": "SIDO",
-     "skor": 57,
-     "close": 336.0,
-     "sl": 314.0,
-     "tp": 402.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
     }
    ]
   },
@@ -6839,14 +6829,14 @@
    },
    "kandidat": [
     {
-     "kode": "SIDO",
-     "skor": 57,
-     "close": 336.0,
-     "sl": 314.0,
-     "tp": 402.0,
-     "label": "PANTAU",
+     "kode": "GGRM",
+     "skor": 82,
+     "close": 18000.0,
+     "sl": 15125.0,
+     "tp": 26625.0,
+     "label": "SIAP",
      "prioritas": false,
-     "siap_ai": false
+     "siap_ai": true
     }
    ]
   },
@@ -7418,18 +7408,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": [
-    {
-     "kode": "SIDO",
-     "skor": 57,
-     "close": 336.0,
-     "sl": 314.0,
-     "tp": 402.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -9833,34 +9812,14 @@
    },
    "kandidat": [
     {
-     "kode": "ADRO",
+     "kode": "GGRM",
      "skor": 82,
-     "close": 2570.0,
-     "sl": 2290.0,
-     "tp": 3410.0,
+     "close": 18000.0,
+     "sl": 15125.0,
+     "tp": 26625.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
-    },
-    {
-     "kode": "BREN",
-     "skor": 75,
-     "close": 2870.0,
-     "sl": 1955.0,
-     "tp": 5625.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    },
-    {
-     "kode": "SIDO",
-     "skor": 57,
-     "close": 336.0,
-     "sl": 314.0,
-     "tp": 402.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
     }
    ]
   },
@@ -10323,34 +10282,14 @@
    },
    "kandidat": [
     {
-     "kode": "ADRO",
+     "kode": "GGRM",
      "skor": 82,
-     "close": 2570.0,
-     "sl": 2290.0,
-     "tp": 3410.0,
+     "close": 18000.0,
+     "sl": 15125.0,
+     "tp": 26625.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
-    },
-    {
-     "kode": "BREN",
-     "skor": 75,
-     "close": 2870.0,
-     "sl": 1955.0,
-     "tp": 5625.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    },
-    {
-     "kode": "SIDO",
-     "skor": 57,
-     "close": 336.0,
-     "sl": 314.0,
-     "tp": 402.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
     }
    ]
   },
