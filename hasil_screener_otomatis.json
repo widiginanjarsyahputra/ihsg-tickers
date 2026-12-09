@@ -1,14 +1,14 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-08",
- "ihsg": "Sideways",
+ "data_sampai": "2026-12-09",
+ "ihsg": "Downtrend",
  "cakupan": 297,
  "total": 300,
  "status_valid": true,
- "alasan": null,
- "breadth_pct": 32.0,
+ "alasan": "IHSG downtrend / belum diketahui",
+ "breadth_pct": 27.9,
  "vol": "NORMAL",
- "dd25": 1,
+ "dd25": 2,
  "zona_distribusi": "normal",
  "sektor": [],
  "preset": [
@@ -6715,18 +6715,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": [
-    {
-     "kode": "GGRM",
-     "skor": 82,
-     "close": 18000.0,
-     "sl": 15125.0,
-     "tp": 26625.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_vol_normal",
@@ -6829,14 +6818,34 @@
    },
    "kandidat": [
     {
-     "kode": "GGRM",
-     "skor": 82,
-     "close": 18000.0,
-     "sl": 15125.0,
-     "tp": 26625.0,
-     "label": "SIAP",
+     "kode": "CFIN",
+     "skor": 65,
+     "close": 368.0,
+     "sl": 332.0,
+     "tp": 476.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "BNGA",
+     "skor": 60,
+     "close": 1645.0,
+     "sl": 1490.0,
+     "tp": 2110.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "AVIA",
+     "skor": 60,
+     "close": 334.0,
+     "sl": 286.0,
+     "tp": 478.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
@@ -9812,14 +9821,34 @@
    },
    "kandidat": [
     {
-     "kode": "GGRM",
-     "skor": 82,
-     "close": 18000.0,
-     "sl": 15125.0,
-     "tp": 26625.0,
-     "label": "SIAP",
+     "kode": "CFIN",
+     "skor": 65,
+     "close": 368.0,
+     "sl": 332.0,
+     "tp": 476.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "BNGA",
+     "skor": 60,
+     "close": 1645.0,
+     "sl": 1490.0,
+     "tp": 2110.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "AVIA",
+     "skor": 60,
+     "close": 334.0,
+     "sl": 286.0,
+     "tp": 478.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
@@ -10048,7 +10077,18 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "INDF",
+     "skor": 75,
+     "close": 7450.0,
+     "sl": 6775.0,
+     "tp": 10150.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "p_ftt_momentum70_ihsg",
@@ -10282,14 +10322,34 @@
    },
    "kandidat": [
     {
-     "kode": "GGRM",
-     "skor": 82,
-     "close": 18000.0,
-     "sl": 15125.0,
-     "tp": 26625.0,
-     "label": "SIAP",
+     "kode": "CFIN",
+     "skor": 65,
+     "close": 368.0,
+     "sl": 332.0,
+     "tp": 476.0,
+     "label": "PANTAU",
      "prioritas": false,
-     "siap_ai": true
+     "siap_ai": false
+    },
+    {
+     "kode": "BNGA",
+     "skor": 60,
+     "close": 1645.0,
+     "sl": 1490.0,
+     "tp": 2110.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "AVIA",
+     "skor": 60,
+     "close": 334.0,
+     "sl": 286.0,
+     "tp": 478.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
     }
    ]
   },
