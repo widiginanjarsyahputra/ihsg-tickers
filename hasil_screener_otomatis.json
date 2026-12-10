@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-09",
- "ihsg": "Downtrend",
- "cakupan": 297,
+ "data_sampai": "2026-12-10",
+ "ihsg": "Sideways",
+ "cakupan": 295,
  "total": 300,
  "status_valid": true,
- "alasan": "IHSG downtrend / belum diketahui",
- "breadth_pct": 27.9,
+ "alasan": null,
+ "breadth_pct": 30.8,
  "vol": "NORMAL",
  "dd25": 2,
  "zona_distribusi": "normal",
@@ -6715,7 +6715,28 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "PKPK",
+     "skor": 62,
+     "close": 6550.0,
+     "sl": 5900.0,
+     "tp": 8500.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "BBYB",
+     "skor": 55,
+     "close": 165.0,
+     "sl": 153.0,
+     "tp": 202.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "o_golden_cross_dasar_vol_normal",
@@ -6818,31 +6839,21 @@
    },
    "kandidat": [
     {
-     "kode": "CFIN",
-     "skor": 65,
-     "close": 368.0,
-     "sl": 332.0,
-     "tp": 476.0,
+     "kode": "PKPK",
+     "skor": 62,
+     "close": 6550.0,
+     "sl": 5900.0,
+     "tp": 8500.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
     },
     {
-     "kode": "BNGA",
-     "skor": 60,
-     "close": 1645.0,
-     "sl": 1490.0,
-     "tp": 2110.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "AVIA",
-     "skor": 60,
-     "close": 334.0,
-     "sl": 286.0,
-     "tp": 478.0,
+     "kode": "BBYB",
+     "skor": 55,
+     "close": 165.0,
+     "sl": 153.0,
+     "tp": 202.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -7417,7 +7428,18 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "PKPK",
+     "skor": 62,
+     "close": 6550.0,
+     "sl": 5900.0,
+     "tp": 8500.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -9821,31 +9843,31 @@
    },
    "kandidat": [
     {
-     "kode": "CFIN",
-     "skor": 65,
-     "close": 368.0,
-     "sl": 332.0,
-     "tp": 476.0,
+     "kode": "BRIS",
+     "skor": 62,
+     "close": 1150.0,
+     "sl": 1070.0,
+     "tp": 1390.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
     },
     {
-     "kode": "BNGA",
-     "skor": 60,
-     "close": 1645.0,
-     "sl": 1490.0,
-     "tp": 2110.0,
+     "kode": "PKPK",
+     "skor": 62,
+     "close": 6550.0,
+     "sl": 5900.0,
+     "tp": 8500.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
     },
     {
-     "kode": "AVIA",
-     "skor": 60,
-     "close": 334.0,
-     "sl": 286.0,
-     "tp": 478.0,
+     "kode": "BBYB",
+     "skor": 55,
+     "close": 165.0,
+     "sl": 153.0,
+     "tp": 202.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -10077,18 +10099,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": [
-    {
-     "kode": "INDF",
-     "skor": 75,
-     "close": 7450.0,
-     "sl": 6775.0,
-     "tp": 10150.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "p_ftt_momentum70_ihsg",
@@ -10322,31 +10333,11 @@
    },
    "kandidat": [
     {
-     "kode": "CFIN",
-     "skor": 65,
-     "close": 368.0,
-     "sl": 332.0,
-     "tp": 476.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "BNGA",
-     "skor": 60,
-     "close": 1645.0,
-     "sl": 1490.0,
-     "tp": 2110.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "AVIA",
-     "skor": 60,
-     "close": 334.0,
-     "sl": 286.0,
-     "tp": 478.0,
+     "kode": "PKPK",
+     "skor": 62,
+     "close": 6550.0,
+     "sl": 5900.0,
+     "tp": 8500.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
