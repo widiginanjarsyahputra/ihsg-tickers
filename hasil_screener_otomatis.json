@@ -1,14 +1,14 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-10",
- "ihsg": "Sideways",
- "cakupan": 295,
+ "data_sampai": "2026-12-11",
+ "ihsg": "Downtrend",
+ "cakupan": 297,
  "total": 300,
  "status_valid": true,
- "alasan": null,
- "breadth_pct": 30.8,
+ "alasan": "IHSG downtrend / belum diketahui",
+ "breadth_pct": 24.2,
  "vol": "NORMAL",
- "dd25": 2,
+ "dd25": 3,
  "zona_distribusi": "normal",
  "sektor": [],
  "preset": [
@@ -6715,28 +6715,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": [
-    {
-     "kode": "PKPK",
-     "skor": 62,
-     "close": 6550.0,
-     "sl": 5900.0,
-     "tp": 8500.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "BBYB",
-     "skor": 55,
-     "close": 165.0,
-     "sl": 153.0,
-     "tp": 202.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_vol_normal",
@@ -6837,28 +6816,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": [
-    {
-     "kode": "PKPK",
-     "skor": 62,
-     "close": 6550.0,
-     "sl": 5900.0,
-     "tp": 8500.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "BBYB",
-     "skor": 55,
-     "close": 165.0,
-     "sl": 153.0,
-     "tp": 202.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_koreksi_reli20_breadth_lebar",
@@ -7428,18 +7386,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-04"
    },
-   "kandidat": [
-    {
-     "kode": "PKPK",
-     "skor": 62,
-     "close": 6550.0,
-     "sl": 5900.0,
-     "tp": 8500.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -9843,32 +9790,12 @@
    },
    "kandidat": [
     {
-     "kode": "BRIS",
-     "skor": 62,
-     "close": 1150.0,
-     "sl": 1070.0,
-     "tp": 1390.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "PKPK",
-     "skor": 62,
-     "close": 6550.0,
-     "sl": 5900.0,
-     "tp": 8500.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "BBYB",
-     "skor": 55,
-     "close": 165.0,
-     "sl": 153.0,
-     "tp": 202.0,
-     "label": "PANTAU",
+     "kode": "UNTR",
+     "skor": 70,
+     "close": 25625.0,
+     "sl": 23025.0,
+     "tp": 33425.0,
+     "label": "SIAP",
      "prioritas": false,
      "siap_ai": false
     }
@@ -10333,12 +10260,12 @@
    },
    "kandidat": [
     {
-     "kode": "PKPK",
-     "skor": 62,
-     "close": 6550.0,
-     "sl": 5900.0,
-     "tp": 8500.0,
-     "label": "PANTAU",
+     "kode": "UNTR",
+     "skor": 70,
+     "close": 25625.0,
+     "sl": 23025.0,
+     "tp": 33425.0,
+     "label": "SIAP",
      "prioritas": false,
      "siap_ai": false
     }
