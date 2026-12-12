@@ -1,86 +1,188 @@
 {
  "versi": 1,
- "data_sampai": "2026-12-04",
+ "data_sampai": "2026-12-11",
  "usulan": [],
  "kandidat": [
   {
-   "id": "n_ai_ma5_cross_ma20_fresh_momentum",
-   "n": 1,
-   "hari": 1,
-   "rata_r": 1.86,
-   "ci80_bawah": 1.86,
-   "tumpang": 0.125,
-   "backtest_lolos": false,
-   "lulus": false,
-   "alasan_gagal": [
-    "forward selesai 1 < 30",
-    "hari masuk berbeda 1 < 20",
-    "backtest kelayakan belum dihitung"
-   ]
-  },
-  {
-   "id": "n_higher_low",
+   "id": "o_golden_cross_dasar_vol_normal",
    "n": 2,
    "hari": 2,
-   "rata_r": 0.69,
-   "ci80_bawah": -0.48,
-   "tumpang": 0.2,
+   "rata_r": -0.15,
+   "ci80_bawah": -0.33,
+   "tumpang": 0.0,
    "backtest_lolos": false,
    "lulus": false,
    "alasan_gagal": [
     "forward selesai 2 < 30",
     "hari masuk berbeda 2 < 20",
-    "batas bawah CI80 -0.48 <= -0.1",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -0.33 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "o_golden_cross_dasar_samping",
+   "n": 3,
+   "hari": 3,
+   "rata_r": -0.213,
+   "ci80_bawah": -0.337,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 3 < 30",
+    "hari masuk berbeda 3 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -0.337 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_higher_low",
+   "n": 4,
+   "hari": 4,
+   "rata_r": 0.22,
+   "ci80_bawah": -0.42,
+   "tumpang": 0.143,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 4 < 30",
+    "hari masuk berbeda 4 < 20",
+    "batas bawah CI80 -0.42 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_ai_ma5_cross_ma20_fresh_momentum",
+   "n": 5,
+   "hari": 4,
+   "rata_r": 0.15,
+   "ci80_bawah": -0.438,
+   "tumpang": 0.083,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 5 < 30",
+    "hari masuk berbeda 4 < 20",
+    "batas bawah CI80 -0.438 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "o_golden_cross_dasar_samping_40588e98",
+   "n": 3,
+   "hari": 2,
+   "rata_r": -0.287,
+   "ci80_bawah": -0.445,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 3 < 30",
+    "hari masuk berbeda 2 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -0.445 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "p_golden_cross_dasar",
+   "n": 6,
+   "hari": 6,
+   "rata_r": -0.353,
+   "ci80_bawah": -0.45,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 6 < 30",
+    "hari masuk berbeda 6 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -0.45 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "p_golden_cross_bawah_ma50",
+   "n": 5,
+   "hari": 5,
+   "rata_r": -0.356,
+   "ci80_bawah": -0.468,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 5 < 30",
+    "hari masuk berbeda 5 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -0.468 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "b_bsjp",
+   "n": 12,
+   "hari": 8,
+   "rata_r": -0.235,
+   "ci80_bawah": -0.522,
+   "tumpang": 0.083,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 12 < 30",
+    "hari masuk berbeda 8 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -0.522 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
   {
    "id": "n_momentum_moderat",
-   "n": 1,
-   "hari": 1,
-   "rata_r": -0.55,
+   "n": 2,
+   "hari": 2,
+   "rata_r": -0.52,
    "ci80_bawah": -0.55,
-   "tumpang": 0.111,
+   "tumpang": 0.1,
    "backtest_lolos": false,
    "lulus": false,
    "alasan_gagal": [
-    "forward selesai 1 < 30",
-    "hari masuk berbeda 1 < 20",
+    "forward selesai 2 < 30",
+    "hari masuk berbeda 2 < 20",
     "rata R forward tidak positif",
     "batas bawah CI80 -0.55 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
   {
-   "id": "b_bsjp",
-   "n": 11,
-   "hari": 7,
-   "rata_r": -0.24,
-   "ci80_bawah": -0.56,
-   "tumpang": 0.091,
+   "id": "b_dt",
+   "n": 37,
+   "hari": 22,
+   "rata_r": -0.494,
+   "ci80_bawah": -0.714,
+   "tumpang": 0.079,
    "backtest_lolos": false,
    "lulus": false,
    "alasan_gagal": [
-    "forward selesai 11 < 30",
-    "hari masuk berbeda 7 < 20",
     "rata R forward tidak positif",
-    "batas bawah CI80 -0.56 <= -0.1",
+    "batas bawah CI80 -0.714 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
   {
-   "id": "b_dt",
-   "n": 32,
-   "hari": 19,
-   "rata_r": -0.46,
-   "ci80_bawah": -0.706,
-   "tumpang": 0.091,
+   "id": "n_ai_kenaikan_stabil_dengan_likuidi",
+   "n": 9,
+   "hari": 7,
+   "rata_r": -0.899,
+   "ci80_bawah": -1.027,
+   "tumpang": 0.0,
    "backtest_lolos": false,
    "lulus": false,
    "alasan_gagal": [
-    "hari masuk berbeda 19 < 20",
+    "forward selesai 9 < 30",
+    "hari masuk berbeda 7 < 20",
     "rata R forward tidak positif",
-    "batas bawah CI80 -0.706 <= -0.1",
+    "batas bawah CI80 -1.027 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
@@ -102,11 +204,45 @@
    ]
   },
   {
-   "id": "n_ai_sideways_breakout_volume_surge",
+   "id": "n_lonjakan_nilai_awal",
+   "n": 4,
+   "hari": 4,
+   "rata_r": -0.75,
+   "ci80_bawah": -1.073,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 4 < 30",
+    "hari masuk berbeda 4 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.073 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_ai_breakout_likuiditas_tinggi",
+   "n": 3,
+   "hari": 2,
+   "rata_r": -1.08,
+   "ci80_bawah": -1.08,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 3 < 30",
+    "hari masuk berbeda 2 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.08 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_koreksi_volume_kering",
    "n": 2,
    "hari": 2,
-   "rata_r": -1.07,
-   "ci80_bawah": -1.07,
+   "rata_r": -1.075,
+   "ci80_bawah": -1.08,
    "tumpang": 0.0,
    "backtest_lolos": false,
    "lulus": false,
@@ -114,7 +250,58 @@
     "forward selesai 2 < 30",
     "hari masuk berbeda 2 < 20",
     "rata R forward tidak positif",
-    "batas bawah CI80 -1.07 <= -0.1",
+    "batas bawah CI80 -1.08 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_tenang_sebelum_lanjut",
+   "n": 1,
+   "hari": 1,
+   "rata_r": -1.08,
+   "ci80_bawah": -1.08,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 1 < 30",
+    "hari masuk berbeda 1 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.08 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_pantul_range",
+   "n": 9,
+   "hari": 6,
+   "rata_r": -0.628,
+   "ci80_bawah": -1.087,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 9 < 30",
+    "hari masuk berbeda 6 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.087 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_ai_momentum_awal_pasca_basing",
+   "n": 1,
+   "hari": 1,
+   "rata_r": -1.09,
+   "ci80_bawah": -1.09,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 1 < 30",
+    "hari masuk berbeda 1 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.09 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },
@@ -136,40 +323,6 @@
    ]
   },
   {
-   "id": "n_pullback_dangkal",
-   "n": 1,
-   "hari": 1,
-   "rata_r": -1.11,
-   "ci80_bawah": -1.11,
-   "tumpang": 0.0,
-   "backtest_lolos": false,
-   "lulus": false,
-   "alasan_gagal": [
-    "forward selesai 1 < 30",
-    "hari masuk berbeda 1 < 20",
-    "rata R forward tidak positif",
-    "batas bawah CI80 -1.11 <= -0.1",
-    "backtest kelayakan belum dihitung"
-   ]
-  },
-  {
-   "id": "n_pantul_range",
-   "n": 4,
-   "hari": 3,
-   "rata_r": -0.172,
-   "ci80_bawah": -1.13,
-   "tumpang": 0.0,
-   "backtest_lolos": false,
-   "lulus": false,
-   "alasan_gagal": [
-    "forward selesai 4 < 30",
-    "hari masuk berbeda 3 < 20",
-    "rata R forward tidak positif",
-    "batas bawah CI80 -1.13 <= -0.1",
-    "backtest kelayakan belum dihitung"
-   ]
-  },
-  {
    "id": "p_kuat_dd",
    "n": 1,
    "hari": 1,
@@ -183,6 +336,40 @@
     "hari masuk berbeda 1 < 20",
     "rata R forward tidak positif",
     "batas bawah CI80 -1.2 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_pullback_dangkal",
+   "n": 5,
+   "hari": 5,
+   "rata_r": -0.93,
+   "ci80_bawah": -1.232,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 5 < 30",
+    "hari masuk berbeda 5 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.232 <= -0.1",
+    "backtest kelayakan belum dihitung"
+   ]
+  },
+  {
+   "id": "n_ai_sideways_breakout_volume_surge",
+   "n": 4,
+   "hari": 4,
+   "rata_r": -1.17,
+   "ci80_bawah": -1.268,
+   "tumpang": 0.0,
+   "backtest_lolos": false,
+   "lulus": false,
+   "alasan_gagal": [
+    "forward selesai 4 < 30",
+    "hari masuk berbeda 4 < 20",
+    "rata R forward tidak positif",
+    "batas bawah CI80 -1.268 <= -0.1",
     "backtest kelayakan belum dihitung"
    ]
   },

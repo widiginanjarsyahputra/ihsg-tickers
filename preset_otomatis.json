@@ -1,15 +1,15 @@
 {
- "diperbarui": "2026-12-05",
- "data_sampai": "2026-12-04",
+ "diperbarui": "2026-12-12",
+ "data_sampai": "2026-12-11",
  "situasi_kini": {
-  "tanggal": "2026-12-04",
-  "ihsg": "SAMPING",
+  "tanggal": "2026-12-11",
+  "ihsg": "TURUN",
   "breadth": "SEMPIT",
   "vol": "NORMAL",
   "bulan": "AKHIR",
   "laporan": "BIASA",
   "hari": "JUMAT",
-  "breadth_pct": 33.7
+  "breadth_pct": 24.3
  },
  "keterangan": "Preset otomatis dari backtest mingguan (repo backtest-screener). jenis=varian: preset asli + satu syarat tambahan yang lolos uji walk-forward untuk satu situasi pasar (field situasi: dimensi ihsg/breadth/vol/bulan/laporan/hari; kondisi = kriteria induk + kondisi_tambahan). situasi_kini = situasi hari bursa terakhir. jenis=eksperimen: screener baru dirakit dari hipotesis trading (kondisi lengkap). Rumus SL/TP, skor, gaya, dan notifikasi mengikuti preset induk.",
  "preset": [
@@ -111,27 +111,27 @@
    ],
    "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
    "syarat": "RSI (14) ≥ 55",
-   "alasan": "Saat IHSG uptrend, menambah syarat \"RSI (14) ≥ 55\" ke Swing · Beli Saat Koreksi memperbaiki rata-rata dari +0.10R menjadi +0.64R per trade di data uji 4 bulan terakhir (38 trade) — data yang tidak dipakai saat mencari filter.",
+   "alasan": "Saat IHSG uptrend, menambah syarat \"RSI (14) ≥ 55\" ke Swing · Beli Saat Koreksi memperbaiki rata-rata dari +0.11R menjadi +0.67R per trade di data uji 4 bulan terakhir (37 trade) — data yang tidak dipakai saat mencari filter.",
    "dibuat": "2026-11-26",
    "uji": {
     "latih_dasar": 0.11,
     "latih_filter": 0.43,
-    "n_latih": 198,
-    "uji_dasar": 0.1,
-    "uji_filter": 0.64,
-    "n_uji": 38
+    "n_latih": 199,
+    "uji_dasar": 0.11,
+    "uji_filter": 0.67,
+    "n_uji": 37
    },
    "backtest_12_bulan": {
-    "n": 76,
+    "n": 72,
     "win_rate": 25.0,
-    "rata_r": -0.45,
-    "profit_factor": 0.41
+    "rata_r": -0.43,
+    "profit_factor": 0.43
    },
    "backtest_12_bulan_kondisi": {
-    "n": 70,
-    "win_rate": 27.1,
-    "rata_r": -0.41,
-    "profit_factor": 0.46
+    "n": 66,
+    "win_rate": 27.3,
+    "rata_r": -0.39,
+    "profit_factor": 0.48
    }
   },
   {
@@ -232,31 +232,31 @@
    ],
    "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
    "syarat": "RSI (14) ≥ 55",
-   "alasan": "Saat breadth lebar, menambah syarat \"RSI (14) ≥ 55\" ke Swing · Beli Saat Koreksi memperbaiki rata-rata dari -0.03R menjadi +0.52R per trade di data uji 4 bulan terakhir (46 trade) — data yang tidak dipakai saat mencari filter.",
+   "alasan": "Saat breadth lebar, menambah syarat \"RSI (14) ≥ 55\" ke Swing · Beli Saat Koreksi memperbaiki rata-rata dari -0.05R menjadi +0.52R per trade di data uji 4 bulan terakhir (42 trade) — data yang tidak dipakai saat mencari filter.",
    "dibuat": "2026-11-26",
    "uji": {
-    "latih_dasar": -0.14,
-    "latih_filter": 0.08,
-    "n_latih": 140,
-    "uji_dasar": -0.03,
+    "latih_dasar": -0.13,
+    "latih_filter": 0.09,
+    "n_latih": 144,
+    "uji_dasar": -0.05,
     "uji_filter": 0.52,
-    "n_uji": 46
+    "n_uji": 42
    },
    "backtest_12_bulan": {
-    "n": 76,
-    "win_rate": 26.3,
-    "rata_r": -0.44,
+    "n": 68,
+    "win_rate": 26.5,
+    "rata_r": -0.43,
     "profit_factor": 0.4
    },
    "backtest_12_bulan_kondisi": {
-    "n": 74,
-    "win_rate": 27.0,
-    "rata_r": -0.43,
-    "profit_factor": 0.41
+    "n": 66,
+    "win_rate": 27.3,
+    "rata_r": -0.41,
+    "profit_factor": 0.42
    }
   },
   {
-   "id": "o_ftt_breadth_lebar_79fe621c",
+   "id": "o_ftt_breadth_lebar_89d1ceb3",
    "jenis": "varian",
    "induk": "b_ftt",
    "basis": "b_ftt",
@@ -271,7 +271,7 @@
     {
      "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 12.0
+     "kananNilai": 13.0
     }
    ],
    "kondisi": [
@@ -323,36 +323,36 @@
     {
      "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 12.0
+     "kananNilai": 13.0
     }
    ],
    "aturan_keluar": "SL support 20 hari · TP R:R 3",
-   "syarat": "Market cap (Rp T) ≤ 12",
-   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 12\" ke Follow The Trend memperbaiki rata-rata dari -0.10R menjadi +0.12R per trade di data uji 4 bulan terakhir (38 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-12-04",
+   "syarat": "Market cap (Rp T) ≤ 13",
+   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 13\" ke Follow The Trend memperbaiki rata-rata dari -0.09R menjadi +0.16R per trade di data uji 4 bulan terakhir (35 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-11",
    "uji": {
-    "latih_dasar": 0.04,
-    "latih_filter": 0.24,
-    "n_latih": 69,
-    "uji_dasar": -0.1,
-    "uji_filter": 0.12,
-    "n_uji": 38
+    "latih_dasar": 0.03,
+    "latih_filter": 0.19,
+    "n_latih": 74,
+    "uji_dasar": -0.09,
+    "uji_filter": 0.16,
+    "n_uji": 35
    },
    "backtest_12_bulan": {
-    "n": 51,
-    "win_rate": 25.5,
-    "rata_r": -0.05,
-    "profit_factor": 1.13
+    "n": 48,
+    "win_rate": 25.0,
+    "rata_r": -0.07,
+    "profit_factor": 1.06
    },
    "backtest_12_bulan_kondisi": {
-    "n": 49,
-    "win_rate": 22.4,
-    "rata_r": -0.12,
-    "profit_factor": 0.94
+    "n": 46,
+    "win_rate": 21.7,
+    "rata_r": -0.14,
+    "profit_factor": 0.86
    }
   },
   {
-   "id": "o_ftt_vol_normal",
+   "id": "o_ftt_vol_normal_bcd88421",
    "jenis": "varian",
    "induk": "b_ftt",
    "basis": "b_ftt",
@@ -367,7 +367,7 @@
     {
      "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 12.0
+     "kananNilai": 14.0
     }
    ],
    "kondisi": [
@@ -419,32 +419,133 @@
     {
      "kiri": "mcap",
      "op": "<=",
-     "kananNilai": 12.0
+     "kananNilai": 14.0
     }
    ],
    "aturan_keluar": "SL support 20 hari · TP R:R 3",
-   "syarat": "Market cap (Rp T) ≤ 12",
-   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"Market cap (Rp T) ≤ 12\" ke Follow The Trend memperbaiki rata-rata dari -0.12R menjadi +0.11R per trade di data uji 4 bulan terakhir (37 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-12-04",
+   "syarat": "Market cap (Rp T) ≤ 14",
+   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"Market cap (Rp T) ≤ 14\" ke Follow The Trend memperbaiki rata-rata dari -0.10R menjadi +0.15R per trade di data uji 4 bulan terakhir (39 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-11",
    "uji": {
-    "latih_dasar": 0.17,
-    "latih_filter": 0.61,
-    "n_latih": 40,
-    "uji_dasar": -0.12,
-    "uji_filter": 0.11,
-    "n_uji": 37
+    "latih_dasar": 0.16,
+    "latih_filter": 0.53,
+    "n_latih": 43,
+    "uji_dasar": -0.1,
+    "uji_filter": 0.15,
+    "n_uji": 39
    },
    "backtest_12_bulan": {
-    "n": 35,
-    "win_rate": 31.4,
-    "rata_r": 0.09,
-    "profit_factor": 1.41
+    "n": 39,
+    "win_rate": 30.8,
+    "rata_r": 0.01,
+    "profit_factor": 1.23
    },
    "backtest_12_bulan_kondisi": {
-    "n": 31,
-    "win_rate": 32.3,
-    "rata_r": 0.17,
-    "profit_factor": 1.67
+    "n": 38,
+    "win_rate": 31.6,
+    "rata_r": 0.03,
+    "profit_factor": 1.39
+   }
+  },
+  {
+   "id": "o_ma50_ftt_breadth_lebar_4310fa44",
+   "jenis": "varian",
+   "induk": "b_ftt",
+   "basis": "p_ma50_ftt",
+   "nama": "Follow The Trend · IHSG > MA50 · Breadth lebar+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "breadth",
+    "nilai": "LEBAR",
+    "label": "breadth lebar"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 15.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": "<=",
+     "kananNilai": 15.0
+    }
+   ],
+   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+   "syarat": "Rata nilai 20 hari (Rp M) ≤ 15",
+   "alasan": "Saat breadth lebar, menambah syarat \"Rata nilai 20 hari (Rp M) ≤ 15\" ke Pantau · Follow The Trend · IHSG > MA50 memperbaiki rata-rata dari -0.09R menjadi +0.21R per trade di data uji 4 bulan terakhir (38 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-11",
+   "uji": {
+    "latih_dasar": 0.07,
+    "latih_filter": 0.21,
+    "n_latih": 75,
+    "uji_dasar": -0.09,
+    "uji_filter": 0.21,
+    "n_uji": 38
+   },
+   "backtest_12_bulan": {
+    "n": 49,
+    "win_rate": 28.6,
+    "rata_r": -0.09,
+    "profit_factor": 1.08
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 47,
+    "win_rate": 25.5,
+    "rata_r": -0.16,
+    "profit_factor": 0.81
    }
   },
   {
@@ -536,121 +637,20 @@
     "n_uji": 34
    },
    "backtest_12_bulan": {
-    "n": 45,
-    "win_rate": 22.2,
-    "rata_r": -0.04,
-    "profit_factor": 1.3
-   },
-   "backtest_12_bulan_kondisi": {
-    "n": 44,
-    "win_rate": 22.7,
-    "rata_r": -0.03,
-    "profit_factor": 1.33
-   }
-  },
-  {
-   "id": "o_ma50_ftt_breadth_lebar",
-   "jenis": "varian",
-   "induk": "b_ftt",
-   "basis": "p_ma50_ftt",
-   "nama": "Follow The Trend · IHSG > MA50 · Breadth lebar+",
-   "ihsg": null,
-   "situasi": {
-    "dimensi": "breadth",
-    "nilai": "LEBAR",
-    "label": "breadth lebar"
-   },
-   "kondisi_tambahan": [
-    {
-     "kiri": "mcap",
-     "op": "<=",
-     "kananNilai": 12.0
-    }
-   ],
-   "kondisi": [
-    {
-     "kiri": "ma20",
-     "op": ">",
-     "kananMetrik": "ma50"
-    },
-    {
-     "kiri": "ma50Naik",
-     "op": ">",
-     "kananNilai": 0
-    },
-    {
-     "kiri": "high",
-     "op": ">",
-     "kananMetrik": "ma20"
-    },
-    {
-     "kiri": "high",
-     "op": ">",
-     "kananMetrik": "high20"
-    },
-    {
-     "kiri": "prevHigh",
-     "op": "<=",
-     "kananMetrik": "prevHigh20"
-    },
-    {
-     "kiri": "low150Pct",
-     "op": ">",
-     "kananNilai": 50
-    },
-    {
-     "kiri": "nilai",
-     "op": ">",
-     "kananNilai": 4
-    },
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 70
-    },
-    {
-     "kiri": "mcap",
-     "op": ">",
-     "kananNilai": 1
-    },
-    {
-     "kiri": "ihsgAtasMa50",
-     "op": ">=",
-     "kananNilai": 1
-    },
-    {
-     "kiri": "mcap",
-     "op": "<=",
-     "kananNilai": 12.0
-    }
-   ],
-   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
-   "syarat": "Market cap (Rp T) ≤ 12",
-   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 12\" ke Pantau · Follow The Trend · IHSG > MA50 memperbaiki rata-rata dari -0.10R menjadi +0.13R per trade di data uji 4 bulan terakhir (37 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-12-04",
-   "uji": {
-    "latih_dasar": 0.09,
-    "latih_filter": 0.34,
-    "n_latih": 70,
-    "uji_dasar": -0.1,
-    "uji_filter": 0.13,
-    "n_uji": 37
-   },
-   "backtest_12_bulan": {
-    "n": 51,
-    "win_rate": 25.5,
+    "n": 43,
+    "win_rate": 20.9,
     "rata_r": -0.05,
-    "profit_factor": 1.13
+    "profit_factor": 1.19
    },
    "backtest_12_bulan_kondisi": {
-    "n": 49,
-    "win_rate": 22.4,
-    "rata_r": -0.12,
-    "profit_factor": 0.94
+    "n": 42,
+    "win_rate": 21.4,
+    "rata_r": -0.04,
+    "profit_factor": 1.22
    }
   },
   {
-   "id": "o_pocket_pivot_vol_normal",
+   "id": "o_pocket_pivot_vol_normal_05e5c2a7",
    "jenis": "varian",
    "induk": "b_aseng",
    "basis": "p_pocket_pivot",
@@ -665,7 +665,7 @@
     {
      "kiri": "pctHigh52",
      "op": ">=",
-     "kananNilai": 91.0
+     "kananNilai": 90.0
     }
    ],
    "kondisi": [
@@ -702,45 +702,45 @@
     {
      "kiri": "pctHigh52",
      "op": ">=",
-     "kananNilai": 91.0
+     "kananNilai": 90.0
     }
    ],
    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
-   "syarat": "% dari high 52 minggu ≥ 91",
-   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"% dari high 52 minggu ≥ 91\" ke Pantau · Pocket Pivot · keluar ala Aseng ACC memperbaiki rata-rata dari -0.06R menjadi +0.31R per trade di data uji 4 bulan terakhir (42 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-12-04",
+   "syarat": "% dari high 52 minggu ≥ 90",
+   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"% dari high 52 minggu ≥ 90\" ke Pantau · Pocket Pivot · keluar ala Aseng ACC memperbaiki rata-rata dari -0.05R menjadi +0.23R per trade di data uji 4 bulan terakhir (39 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-11",
    "uji": {
-    "latih_dasar": 0.02,
+    "latih_dasar": 0.01,
     "latih_filter": 0.23,
-    "n_latih": 149,
-    "uji_dasar": -0.06,
-    "uji_filter": 0.31,
-    "n_uji": 42
+    "n_latih": 166,
+    "uji_dasar": -0.05,
+    "uji_filter": 0.23,
+    "n_uji": 39
    },
    "backtest_12_bulan": {
-    "n": 44,
-    "win_rate": 50.0,
-    "rata_r": 0.29,
-    "profit_factor": 1.37
+    "n": 45,
+    "win_rate": 51.1,
+    "rata_r": 0.31,
+    "profit_factor": 1.5
    },
    "backtest_12_bulan_kondisi": {
-    "n": 41,
-    "win_rate": 46.3,
-    "rata_r": 0.17,
-    "profit_factor": 1.12
+    "n": 45,
+    "win_rate": 51.1,
+    "rata_r": 0.31,
+    "profit_factor": 1.5
    }
   },
   {
-   "id": "o_pocket_pivot_breadth_lebar_14bb73c8",
+   "id": "o_pocket_pivot_naik",
    "jenis": "varian",
    "induk": "b_aseng",
    "basis": "p_pocket_pivot",
-   "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
-   "ihsg": null,
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Uptrend+",
+   "ihsg": "NAIK",
    "situasi": {
-    "dimensi": "breadth",
-    "nilai": "LEBAR",
-    "label": "breadth lebar"
+    "dimensi": "ihsg",
+    "nilai": "NAIK",
+    "label": "IHSG uptrend"
    },
    "kondisi_tambahan": [
     {
@@ -788,117 +788,31 @@
    ],
    "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
    "syarat": "Jarak dari MA20 (%) ≥ 11,5",
-   "alasan": "Saat breadth lebar, menambah syarat \"Jarak dari MA20 (%) ≥ 11,5\" ke Pantau · Pocket Pivot · keluar ala Aseng ACC memperbaiki rata-rata dari -0.04R menjadi +0.28R per trade di data uji 4 bulan terakhir (57 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-12-04",
+   "alasan": "Saat IHSG uptrend, menambah syarat \"Jarak dari MA20 (%) ≥ 11,5\" ke Pantau · Pocket Pivot · keluar ala Aseng ACC memperbaiki rata-rata dari +0.03R menjadi +0.22R per trade di data uji 4 bulan terakhir (45 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-11",
    "uji": {
-    "latih_dasar": -0.02,
-    "latih_filter": 0.15,
-    "n_latih": 256,
-    "uji_dasar": -0.04,
-    "uji_filter": 0.28,
-    "n_uji": 57
+    "latih_dasar": 0.11,
+    "latih_filter": 0.4,
+    "n_latih": 320,
+    "uji_dasar": 0.03,
+    "uji_filter": 0.22,
+    "n_uji": 45
    },
    "backtest_12_bulan": {
-    "n": 109,
-    "win_rate": 36.7,
-    "rata_r": -0.12,
-    "profit_factor": 0.77
+    "n": 94,
+    "win_rate": 42.6,
+    "rata_r": -0.06,
+    "profit_factor": 1.03
    },
    "backtest_12_bulan_kondisi": {
-    "n": 101,
-    "win_rate": 37.6,
+    "n": 86,
+    "win_rate": 40.7,
     "rata_r": -0.04,
-    "profit_factor": 0.86
+    "profit_factor": 1.01
    }
   },
   {
-   "id": "o_lanjutan_lonjakan_breadth_lebar",
-   "jenis": "varian",
-   "induk": "b_sw_kor",
-   "basis": "p_lanjutan_lonjakan",
-   "nama": "Lanjutan sehari setelah lonjakan · Breadth lebar+",
-   "ihsg": null,
-   "situasi": {
-    "dimensi": "breadth",
-    "nilai": "LEBAR",
-    "label": "breadth lebar"
-   },
-   "kondisi_tambahan": [
-    {
-     "kiri": "posTutup",
-     "op": "<=",
-     "kananNilai": 79.0
-    }
-   ],
-   "kondisi": [
-    {
-     "kiri": "harga",
-     "op": ">=",
-     "kananNilai": 100
-    },
-    {
-     "kiri": "nilaiAvg20",
-     "op": ">=",
-     "kananNilai": 5
-    },
-    {
-     "kiri": "mcap",
-     "op": ">=",
-     "kananNilai": 1
-    },
-    {
-     "kiri": "ihsgAtasMa50",
-     "op": ">=",
-     "kananNilai": 1
-    },
-    {
-     "kiri": "prevChg",
-     "op": ">=",
-     "kananNilai": 5
-    },
-    {
-     "kiri": "chg",
-     "op": ">=",
-     "kananNilai": 0
-    },
-    {
-     "kiri": "posTutup",
-     "op": ">=",
-     "kananNilai": 60
-    },
-    {
-     "kiri": "posTutup",
-     "op": "<=",
-     "kananNilai": 79.0
-    }
-   ],
-   "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
-   "syarat": "Posisi tutup di rentang hari (%) ≤ 79",
-   "alasan": "Saat breadth lebar, menambah syarat \"Posisi tutup di rentang hari (%) ≤ 79\" ke Pantau · Lanjutan sehari setelah lonjakan memperbaiki rata-rata dari -0.03R menjadi +0.30R per trade di data uji 4 bulan terakhir (30 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-11-26",
-   "uji": {
-    "latih_dasar": 0.46,
-    "latih_filter": 0.67,
-    "n_latih": 97,
-    "uji_dasar": -0.03,
-    "uji_filter": 0.3,
-    "n_uji": 30
-   },
-   "backtest_12_bulan": {
-    "n": 51,
-    "win_rate": 29.4,
-    "rata_r": 0.15,
-    "profit_factor": 1.22
-   },
-   "backtest_12_bulan_kondisi": {
-    "n": 49,
-    "win_rate": 28.6,
-    "rata_r": 0.09,
-    "profit_factor": 1.13
-   }
-  },
-  {
-   "id": "o_lanjutan_lonjakan_vol_normal_503c76cb",
+   "id": "o_lanjutan_lonjakan_vol_normal_578b9dfd",
    "jenis": "varian",
    "induk": "b_sw_kor",
    "basis": "p_lanjutan_lonjakan",
@@ -911,9 +825,9 @@
    },
    "kondisi_tambahan": [
     {
-     "kiri": "posTutup",
-     "op": "<=",
-     "kananNilai": 79.0
+     "kiri": "volatil5",
+     "op": ">=",
+     "kananNilai": 3.5
     }
    ],
    "kondisi": [
@@ -953,34 +867,34 @@
      "kananNilai": 60
     },
     {
-     "kiri": "posTutup",
-     "op": "<=",
-     "kananNilai": 79.0
+     "kiri": "volatil5",
+     "op": ">=",
+     "kananNilai": 3.5
     }
    ],
    "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
-   "syarat": "Posisi tutup di rentang hari (%) ≤ 79",
-   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"Posisi tutup di rentang hari (%) ≤ 79\" ke Pantau · Lanjutan sehari setelah lonjakan memperbaiki rata-rata dari -0.15R menjadi +0.17R per trade di data uji 4 bulan terakhir (32 trade) — data yang tidak dipakai saat mencari filter.",
-   "dibuat": "2026-12-04",
+   "syarat": "Volatilitas 5 hari (%) ≥ 3,5",
+   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"Volatilitas 5 hari (%) ≥ 3,5\" ke Pantau · Lanjutan sehari setelah lonjakan memperbaiki rata-rata dari -0.15R menjadi +0.06R per trade di data uji 4 bulan terakhir (35 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-11",
    "uji": {
-    "latih_dasar": 0.97,
-    "latih_filter": 1.31,
-    "n_latih": 51,
+    "latih_dasar": 0.87,
+    "latih_filter": 1.18,
+    "n_latih": 103,
     "uji_dasar": -0.15,
-    "uji_filter": 0.17,
-    "n_uji": 32
+    "uji_filter": 0.06,
+    "n_uji": 35
    },
    "backtest_12_bulan": {
-    "n": 29,
-    "win_rate": 37.9,
-    "rata_r": 0.48,
-    "profit_factor": 1.93
+    "n": 36,
+    "win_rate": 33.3,
+    "rata_r": 0.44,
+    "profit_factor": 1.79
    },
    "backtest_12_bulan_kondisi": {
-    "n": 28,
-    "win_rate": 35.7,
-    "rata_r": 0.48,
-    "profit_factor": 1.9
+    "n": 34,
+    "win_rate": 32.4,
+    "rata_r": 0.46,
+    "profit_factor": 1.82
    }
   },
   {
@@ -1097,16 +1011,16 @@
     "n_uji": 33
    },
    "backtest_12_bulan": {
-    "n": 49,
-    "win_rate": 26.5,
-    "rata_r": 0.14,
-    "profit_factor": 1.39
+    "n": 47,
+    "win_rate": 27.7,
+    "rata_r": 0.19,
+    "profit_factor": 1.48
    },
    "backtest_12_bulan_kondisi": {
-    "n": 46,
-    "win_rate": 28.3,
-    "rata_r": 0.21,
-    "profit_factor": 1.52
+    "n": 44,
+    "win_rate": 29.5,
+    "rata_r": 0.27,
+    "profit_factor": 1.62
    }
   },
   {
@@ -1212,27 +1126,27 @@
    ],
    "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
    "syarat": "Market cap (Rp T) ≤ 15",
-   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 15\" ke Swing · Beli Saat Koreksi · Breadth lebar+ memperbaiki rata-rata dari +0.17R menjadi +0.42R per trade di data uji 4 bulan terakhir (37 trade) — data yang tidak dipakai saat mencari filter.",
+   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 15\" ke Swing · Beli Saat Koreksi · Breadth lebar+ memperbaiki rata-rata dari +0.17R menjadi +0.44R per trade di data uji 4 bulan terakhir (33 trade) — data yang tidak dipakai saat mencari filter.",
    "dibuat": "2026-11-30",
    "uji": {
-    "latih_dasar": -0.13,
-    "latih_filter": 0.13,
-    "n_latih": 77,
+    "latih_dasar": -0.11,
+    "latih_filter": 0.14,
+    "n_latih": 81,
     "uji_dasar": 0.17,
-    "uji_filter": 0.42,
-    "n_uji": 37
+    "uji_filter": 0.44,
+    "n_uji": 33
    },
    "backtest_12_bulan": {
-    "n": 47,
-    "win_rate": 25.5,
-    "rata_r": -0.08,
-    "profit_factor": 0.93
-   },
-   "backtest_12_bulan_kondisi": {
     "n": 45,
     "win_rate": 26.7,
     "rata_r": -0.03,
-    "profit_factor": 0.99
+    "profit_factor": 0.98
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 43,
+    "win_rate": 27.9,
+    "rata_r": 0.02,
+    "profit_factor": 1.05
    }
   },
   {
@@ -1297,37 +1211,37 @@
     }
    ],
    "syarat": "Market cap kecil–menengah yang sudah naik ≥30% dari low tahunan, masih 75–90% dari high, volume naik.",
-   "alasan": "Dirakit dari ide: Market cap kecil–menengah yang sudah naik ≥30% dari low tahunan, masih 75–90% dari high, volume naik. Minggu ini tidak ada eksperimen yang lolos semua syarat, jadi ini yang PALING DEKAT lolos (gagal: trade uji 14 < 60; tidak positif di kedua paruh uji; rata R latih tidak positif; 79% sinyalnya sama dengan preset lama). Diuji di semua kondisi IHSG: data uji 4 bulan terakhir rata +0.07R per trade (14 trade, win 21.4%); pilihan acak -0.52R. Pola keluar mengikuti Bandar (SL −5% / MA20 · tanpa TP — keluar saat patah tren / maks 20 hari bursa (acuan high 52W)). Belum teruji forward test — pakai ukuran posisi kecil.",
+   "alasan": "Dirakit dari ide: Market cap kecil–menengah yang sudah naik ≥30% dari low tahunan, masih 75–90% dari high, volume naik. Minggu ini tidak ada eksperimen yang lolos semua syarat, jadi ini yang PALING DEKAT lolos (gagal: trade uji 14 < 60; tidak positif di kedua paruh uji; rata R latih tidak positif; 80% sinyalnya sama dengan preset lama). Diuji di semua kondisi IHSG: data uji 4 bulan terakhir rata +0.07R per trade (14 trade, win 21.4%); pilihan acak -0.47R. Pola keluar mengikuti Bandar (SL −5% / MA20 · tanpa TP — keluar saat patah tren / maks 20 hari bursa (acuan high 52W)). Belum teruji forward test — pakai ukuran posisi kecil.",
    "dibuat": "2026-10-23",
    "uji": {
-    "n_latih": 51,
-    "r_latih": -0.19,
+    "n_latih": 45,
+    "r_latih": -0.49,
     "n_uji": 14,
     "r_uji": 0.07,
-    "r_uji_paruh1": 0.26,
-    "r_uji_paruh2": -1.08,
+    "r_uji_paruh1": 0.16,
+    "r_uji_paruh2": -1.1,
     "win_uji": 21.4,
-    "r_acak_uji": -0.52,
-    "tumpang_tindih": 0.79,
+    "r_acak_uji": -0.47,
+    "tumpang_tindih": 0.8,
     "terdekat": true,
     "alasan_gagal": [
      "trade uji 14 < 60",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "79% sinyalnya sama dengan preset lama"
+     "80% sinyalnya sama dengan preset lama"
     ]
    },
    "backtest_12_bulan": {
-    "n": 65,
-    "win_rate": 18.5,
-    "rata_r": -0.14,
-    "profit_factor": 0.83
+    "n": 59,
+    "win_rate": 16.9,
+    "rata_r": -0.36,
+    "profit_factor": 0.6
    },
    "backtest_12_bulan_kondisi": {
-    "n": 65,
-    "win_rate": 18.5,
-    "rata_r": -0.14,
-    "profit_factor": 0.83
+    "n": 59,
+    "win_rate": 16.9,
+    "rata_r": -0.36,
+    "profit_factor": 0.6
    }
   },
   {
@@ -1397,7 +1311,7 @@
     }
    ],
    "syarat": "Saham dalam tren naik yang baru turun tipis ke dekat MA20 lalu hijau lagi: pembeli masih menjaga tren.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_pullback_dangkal",
@@ -1405,34 +1319,34 @@
     "logika": "Saham dalam tren naik yang baru turun tipis ke dekat MA20 lalu hijau lagi: pembeli masih menjaga tren.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 124,
+    "n_latih": 123,
     "r_latih": -0.32,
-    "n_uji": 86,
-    "r_uji": -0.42,
-    "r_uji_paruh1": -0.44,
-    "r_uji_paruh2": -0.33,
-    "win_uji": 25.6,
-    "r_acak_uji": -0.28,
-    "tumpang_tindih": 0.48,
+    "n_uji": 85,
+    "r_uji": -0.45,
+    "r_uji_paruh1": -0.4,
+    "r_uji_paruh2": -0.68,
+    "win_uji": 24.7,
+    "r_acak_uji": -0.22,
+    "tumpang_tindih": 0.45,
     "lolos": false,
     "alasan_gagal": [
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 210,
-    "win_rate": 31.0,
-    "rata_r": -0.36,
-    "profit_factor": 0.52
+    "n": 208,
+    "win_rate": 30.3,
+    "rata_r": -0.37,
+    "profit_factor": 0.5
    },
    "backtest_12_bulan_kondisi": {
-    "n": 210,
-    "win_rate": 31.0,
-    "rata_r": -0.36,
-    "profit_factor": 0.52
+    "n": 208,
+    "win_rate": 30.3,
+    "rata_r": -0.37,
+    "profit_factor": 0.5
    }
   },
   {
@@ -1487,7 +1401,7 @@
     }
    ],
    "syarat": "Harga lama bergerak sempit lalu menembus high 20 hari dengan volume 2×: energi yang tertahan dilepas.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 16 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.39R); 92% sinyalnya sama dengan preset lama",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 15 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.33R); 92% sinyalnya sama dengan preset lama",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_breakout_rapat",
@@ -1495,36 +1409,36 @@
     "logika": "Harga lama bergerak sempit lalu menembus high 20 hari dengan volume 2×: energi yang tertahan dilepas.",
     "induk": "b_sw_bo",
     "ihsg": null,
-    "n_latih": 23,
-    "r_latih": -0.12,
-    "n_uji": 16,
-    "r_uji": -0.4,
-    "r_uji_paruh1": -0.24,
-    "r_uji_paruh2": -1.47,
-    "win_uji": 37.5,
-    "r_acak_uji": -0.39,
+    "n_latih": 22,
+    "r_latih": -0.15,
+    "n_uji": 15,
+    "r_uji": -0.35,
+    "r_uji_paruh1": -0.3,
+    "r_uji_paruh2": -1.08,
+    "win_uji": 40.0,
+    "r_acak_uji": -0.33,
     "tumpang_tindih": 0.92,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 16 < 60",
+     "trade uji 15 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.39R)",
+     "tidak cukup unggul dari pilihan acak (-0.33R)",
      "92% sinyalnya sama dengan preset lama"
     ]
    },
    "backtest_12_bulan": {
-    "n": 39,
-    "win_rate": 35.9,
+    "n": 37,
+    "win_rate": 35.1,
     "rata_r": -0.23,
-    "profit_factor": 0.65
+    "profit_factor": 0.66
    },
    "backtest_12_bulan_kondisi": {
-    "n": 39,
-    "win_rate": 35.9,
+    "n": 37,
+    "win_rate": 35.1,
     "rata_r": -0.23,
-    "profit_factor": 0.65
+    "profit_factor": 0.66
    }
   },
   {
@@ -1584,7 +1498,7 @@
     }
    ],
    "syarat": "Dekat high 52 minggu tetapi volume dan volatilitas tenang: penjual sudah habis, belum banyak yang melirik.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 36 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.14R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 33 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.30R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_akumulasi_senyap",
@@ -1592,35 +1506,35 @@
     "logika": "Dekat high 52 minggu tetapi volume dan volatilitas tenang: penjual sudah habis, belum banyak yang melirik.",
     "induk": "b_ftt",
     "ihsg": null,
-    "n_latih": 85,
-    "r_latih": -0.25,
-    "n_uji": 36,
-    "r_uji": -0.33,
-    "r_uji_paruh1": -0.29,
-    "r_uji_paruh2": -0.48,
-    "win_uji": 16.7,
-    "r_acak_uji": -0.14,
-    "tumpang_tindih": 0.3,
+    "n_latih": 82,
+    "r_latih": -0.18,
+    "n_uji": 33,
+    "r_uji": -0.45,
+    "r_uji_paruh1": -0.51,
+    "r_uji_paruh2": -0.17,
+    "win_uji": 15.2,
+    "r_acak_uji": -0.3,
+    "tumpang_tindih": 0.29,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 36 < 60",
+     "trade uji 33 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.14R)"
+     "tidak cukup unggul dari pilihan acak (-0.30R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 121,
-    "win_rate": 19.0,
-    "rata_r": -0.27,
-    "profit_factor": 0.4
+    "n": 115,
+    "win_rate": 20.0,
+    "rata_r": -0.26,
+    "profit_factor": 0.43
    },
    "backtest_12_bulan_kondisi": {
-    "n": 121,
-    "win_rate": 19.0,
-    "rata_r": -0.27,
-    "profit_factor": 0.4
+    "n": 115,
+    "win_rate": 20.0,
+    "rata_r": -0.26,
+    "profit_factor": 0.43
    }
   },
   {
@@ -1675,7 +1589,7 @@
     }
    ],
    "syarat": "Saat IHSG downtrend, saham yang tetap naik dan bertahan di atas MA20 menunjukkan kekuatan relatif.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 26 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.38R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 26 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.36R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_kuat_saat_lemah",
@@ -1687,23 +1601,23 @@
     "r_latih": -0.23,
     "n_uji": 26,
     "r_uji": -0.88,
-    "r_uji_paruh1": null,
-    "r_uji_paruh2": -0.88,
+    "r_uji_paruh1": -0.99,
+    "r_uji_paruh2": -0.84,
     "win_uji": 11.5,
-    "r_acak_uji": -0.38,
-    "tumpang_tindih": 0.54,
+    "r_acak_uji": -0.36,
+    "tumpang_tindih": 0.52,
     "lolos": false,
     "alasan_gagal": [
      "trade uji 26 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.38R)"
+     "tidak cukup unggul dari pilihan acak (-0.36R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 106,
-    "win_rate": 30.2,
+    "n": 108,
+    "win_rate": 30.6,
     "rata_r": -0.31,
     "profit_factor": 0.43
    },
@@ -1766,7 +1680,7 @@
     }
    ],
    "syarat": "Tren besar masih naik (MA50 > MA150, MA200 menanjak) tetapi RSI jenuh jual, lalu muncul candle hijau kuat.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 6 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 6 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_rebound_tren_panjang",
@@ -1778,10 +1692,10 @@
     "r_latih": -0.39,
     "n_uji": 6,
     "r_uji": -0.98,
-    "r_uji_paruh1": -0.89,
-    "r_uji_paruh2": -1.16,
+    "r_uji_paruh1": -0.98,
+    "r_uji_paruh2": null,
     "win_uji": 16.7,
-    "r_acak_uji": -0.28,
+    "r_acak_uji": -0.22,
     "tumpang_tindih": 0.0,
     "lolos": false,
     "alasan_gagal": [
@@ -1789,7 +1703,7 @@
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
@@ -1867,7 +1781,7 @@
     }
    ],
    "syarat": "Naik 10–25% dalam sebulan tanpa lari terlalu jauh dari MA20: tren sehat yang belum kepanasan.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 56 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.14R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 50 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.30R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_momentum_moderat",
@@ -1875,35 +1789,35 @@
     "logika": "Naik 10–25% dalam sebulan tanpa lari terlalu jauh dari MA20: tren sehat yang belum kepanasan.",
     "induk": "b_ftt",
     "ihsg": null,
-    "n_latih": 124,
-    "r_latih": -0.16,
-    "n_uji": 56,
-    "r_uji": -0.33,
-    "r_uji_paruh1": -0.28,
-    "r_uji_paruh2": -0.57,
-    "win_uji": 7.1,
-    "r_acak_uji": -0.14,
+    "n_latih": 129,
+    "r_latih": -0.15,
+    "n_uji": 50,
+    "r_uji": -0.41,
+    "r_uji_paruh1": -0.39,
+    "r_uji_paruh2": -0.51,
+    "win_uji": 6.0,
+    "r_acak_uji": -0.3,
     "tumpang_tindih": 0.32,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 56 < 60",
+     "trade uji 50 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.14R)"
+     "tidak cukup unggul dari pilihan acak (-0.30R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 180,
-    "win_rate": 19.4,
-    "rata_r": -0.21,
-    "profit_factor": 0.51
+    "n": 179,
+    "win_rate": 19.0,
+    "rata_r": -0.23,
+    "profit_factor": 0.47
    },
    "backtest_12_bulan_kondisi": {
-    "n": 180,
-    "win_rate": 19.4,
-    "rata_r": -0.21,
-    "profit_factor": 0.51
+    "n": 179,
+    "win_rate": 19.0,
+    "rata_r": -0.23,
+    "profit_factor": 0.47
    }
   },
   {
@@ -1958,7 +1872,7 @@
     }
    ],
    "syarat": "Tren naik dengan volatilitas rendah dan dekat high tahunan: kenaikan teratur, jarang dibanting.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.34R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 59 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.39R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_tren_tenang",
@@ -1967,33 +1881,34 @@
     "induk": "b_sw_kuat",
     "ihsg": null,
     "n_latih": 137,
-    "r_latih": -0.04,
-    "n_uji": 67,
-    "r_uji": -0.26,
-    "r_uji_paruh1": -0.04,
-    "r_uji_paruh2": -0.93,
-    "win_uji": 40.3,
-    "r_acak_uji": -0.34,
-    "tumpang_tindih": 0.34,
+    "r_latih": -0.06,
+    "n_uji": 59,
+    "r_uji": -0.42,
+    "r_uji_paruh1": -0.32,
+    "r_uji_paruh2": -0.7,
+    "win_uji": 32.2,
+    "r_acak_uji": -0.39,
+    "tumpang_tindih": 0.32,
     "lolos": false,
     "alasan_gagal": [
+     "trade uji 59 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.34R)"
+     "tidak cukup unggul dari pilihan acak (-0.39R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 204,
-    "win_rate": 39.2,
-    "rata_r": -0.12,
-    "profit_factor": 0.87
+    "n": 196,
+    "win_rate": 37.2,
+    "rata_r": -0.17,
+    "profit_factor": 0.71
    },
    "backtest_12_bulan_kondisi": {
-    "n": 204,
-    "win_rate": 39.2,
-    "rata_r": -0.12,
-    "profit_factor": 0.87
+    "n": 196,
+    "win_rate": 37.2,
+    "rata_r": -0.17,
+    "profit_factor": 0.71
    }
   },
   {
@@ -2048,7 +1963,7 @@
     }
    ],
    "syarat": "Sempat menyentuh MA20 dalam 3 hari lalu naik ≥1% dengan volume di atas rata-rata: pantulan yang dikonfirmasi.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_higher_low",
@@ -2056,34 +1971,34 @@
     "logika": "Sempat menyentuh MA20 dalam 3 hari lalu naik ≥1% dengan volume di atas rata-rata: pantulan yang dikonfirmasi.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 187,
-    "r_latih": -0.18,
-    "n_uji": 93,
-    "r_uji": -0.2,
-    "r_uji_paruh1": -0.01,
-    "r_uji_paruh2": -0.71,
-    "win_uji": 34.4,
-    "r_acak_uji": -0.28,
+    "n_latih": 182,
+    "r_latih": -0.19,
+    "n_uji": 89,
+    "r_uji": -0.18,
+    "r_uji_paruh1": -0.09,
+    "r_uji_paruh2": -0.5,
+    "win_uji": 36.0,
+    "r_acak_uji": -0.22,
     "tumpang_tindih": 0.68,
     "lolos": false,
     "alasan_gagal": [
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 280,
-    "win_rate": 35.0,
+    "n": 271,
+    "win_rate": 35.4,
     "rata_r": -0.18,
-    "profit_factor": 0.74
+    "profit_factor": 0.73
    },
    "backtest_12_bulan_kondisi": {
-    "n": 280,
-    "win_rate": 35.0,
+    "n": 271,
+    "win_rate": 35.4,
     "rata_r": -0.18,
-    "profit_factor": 0.74
+    "profit_factor": 0.73
    }
   },
   {
@@ -2143,7 +2058,7 @@
     }
    ],
    "syarat": "Saham besar (≥ Rp50 T) yang turun seminggu terakhir tetapi tren panjangnya masih utuh, mulai memantul.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 6 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 6 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_bigcap_tertinggal",
@@ -2151,14 +2066,14 @@
     "logika": "Saham besar (≥ Rp50 T) yang turun seminggu terakhir tetapi tren panjangnya masih utuh, mulai memantul.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 24,
-    "r_latih": -0.42,
+    "n_latih": 23,
+    "r_latih": -0.5,
     "n_uji": 6,
     "r_uji": -0.42,
-    "r_uji_paruh1": -0.64,
-    "r_uji_paruh2": 0.69,
+    "r_uji_paruh1": -0.42,
+    "r_uji_paruh2": null,
     "win_uji": 16.7,
-    "r_acak_uji": -0.28,
+    "r_acak_uji": -0.22,
     "tumpang_tindih": 0.03,
     "lolos": false,
     "alasan_gagal": [
@@ -2166,20 +2081,20 @@
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 30,
-    "win_rate": 33.3,
-    "rata_r": -0.42,
-    "profit_factor": 0.42
+    "n": 29,
+    "win_rate": 31.0,
+    "rata_r": -0.48,
+    "profit_factor": 0.35
    },
    "backtest_12_bulan_kondisi": {
-    "n": 30,
-    "win_rate": 33.3,
-    "rata_r": -0.42,
-    "profit_factor": 0.42
+    "n": 29,
+    "win_rate": 31.0,
+    "rata_r": -0.48,
+    "profit_factor": 0.35
    }
   },
   {
@@ -2224,7 +2139,7 @@
     }
    ],
    "syarat": "Harga di puncak setahun dengan volume 1,5× dan tutup kuat: tidak ada lagi penjual nyangkut di atas.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 16 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.14R); 79% sinyalnya sama dengan preset lama",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 16 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.30R); 77% sinyalnya sama dengan preset lama",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_tembus_high52",
@@ -2232,36 +2147,36 @@
     "logika": "Harga di puncak setahun dengan volume 1,5× dan tutup kuat: tidak ada lagi penjual nyangkut di atas.",
     "induk": "b_ftt",
     "ihsg": null,
-    "n_latih": 63,
-    "r_latih": -0.19,
+    "n_latih": 56,
+    "r_latih": -0.33,
     "n_uji": 16,
     "r_uji": -0.4,
-    "r_uji_paruh1": -0.28,
-    "r_uji_paruh2": -0.93,
+    "r_uji_paruh1": -0.36,
+    "r_uji_paruh2": -0.67,
     "win_uji": 18.8,
-    "r_acak_uji": -0.14,
-    "tumpang_tindih": 0.79,
+    "r_acak_uji": -0.3,
+    "tumpang_tindih": 0.77,
     "lolos": false,
     "alasan_gagal": [
      "trade uji 16 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.14R)",
-     "79% sinyalnya sama dengan preset lama"
+     "tidak cukup unggul dari pilihan acak (-0.30R)",
+     "77% sinyalnya sama dengan preset lama"
     ]
    },
    "backtest_12_bulan": {
-    "n": 79,
-    "win_rate": 21.5,
-    "rata_r": -0.23,
-    "profit_factor": 0.42
+    "n": 72,
+    "win_rate": 18.1,
+    "rata_r": -0.34,
+    "profit_factor": 0.2
    },
    "backtest_12_bulan_kondisi": {
-    "n": 79,
-    "win_rate": 21.5,
-    "rata_r": -0.23,
-    "profit_factor": 0.42
+    "n": 72,
+    "win_rate": 18.1,
+    "rata_r": -0.34,
+    "profit_factor": 0.2
    }
   },
   {
@@ -2321,7 +2236,7 @@
     }
    ],
    "syarat": "Saat IHSG sideways, saham yang bergerak di range sempit dan memantul dari MA20 cenderung kembali ke atas range.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 48 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.41R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 48 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.43R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_pantul_range",
@@ -2329,33 +2244,33 @@
     "logika": "Saat IHSG sideways, saham yang bergerak di range sempit dan memantul dari MA20 cenderung kembali ke atas range.",
     "induk": "b_aseng",
     "ihsg": "SAMPING",
-    "n_latih": 71,
-    "r_latih": -0.2,
+    "n_latih": 76,
+    "r_latih": -0.24,
     "n_uji": 48,
-    "r_uji": -0.46,
-    "r_uji_paruh1": -0.66,
-    "r_uji_paruh2": 0.04,
-    "win_uji": 20.8,
-    "r_acak_uji": -0.41,
-    "tumpang_tindih": 0.24,
+    "r_uji": -0.4,
+    "r_uji_paruh1": -0.55,
+    "r_uji_paruh2": -0.11,
+    "win_uji": 25.0,
+    "r_acak_uji": -0.43,
+    "tumpang_tindih": 0.23,
     "lolos": false,
     "alasan_gagal": [
      "trade uji 48 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.41R)"
+     "tidak cukup unggul dari pilihan acak (-0.43R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 124,
-    "win_rate": 29.0,
-    "rata_r": -0.3,
-    "profit_factor": 0.53
+    "n": 130,
+    "win_rate": 29.2,
+    "rata_r": -0.31,
+    "profit_factor": 0.52
    },
    "backtest_12_bulan_kondisi": {
-    "n": 111,
-    "win_rate": 28.8,
+    "n": 116,
+    "win_rate": 29.3,
     "rata_r": -0.33,
     "profit_factor": 0.52
    }
@@ -2417,7 +2332,7 @@
     }
    ],
    "syarat": "Nilai transaksi melonjak 2× rata-rata 5 hari dengan kenaikan wajar (2–6%), belum jauh dari MA20.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 32 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 35 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_lonjakan_nilai_awal",
@@ -2425,34 +2340,34 @@
     "logika": "Nilai transaksi melonjak 2× rata-rata 5 hari dengan kenaikan wajar (2–6%), belum jauh dari MA20.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 67,
-    "r_latih": -0.2,
-    "n_uji": 32,
-    "r_uji": -0.54,
-    "r_uji_paruh1": -0.26,
-    "r_uji_paruh2": -1.55,
-    "win_uji": 25.0,
-    "r_acak_uji": -0.28,
+    "n_latih": 65,
+    "r_latih": -0.14,
+    "n_uji": 35,
+    "r_uji": -0.6,
+    "r_uji_paruh1": -0.32,
+    "r_uji_paruh2": -1.28,
+    "win_uji": 22.9,
+    "r_acak_uji": -0.22,
     "tumpang_tindih": 0.42,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 32 < 60",
+     "trade uji 35 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 99,
-    "win_rate": 30.3,
-    "rata_r": -0.31,
+    "n": 100,
+    "win_rate": 31.0,
+    "rata_r": -0.3,
     "profit_factor": 0.54
    },
    "backtest_12_bulan_kondisi": {
-    "n": 99,
-    "win_rate": 30.3,
-    "rata_r": -0.31,
+    "n": 100,
+    "win_rate": 31.0,
+    "rata_r": -0.3,
     "profit_factor": 0.54
    }
   },
@@ -2508,7 +2423,7 @@
     }
    ],
    "syarat": "RSI ≥ 65 di tren naik dengan volume normal: momentum kuat cenderung berlanjut beberapa hari.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 57 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.39R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_rsi_kuat",
@@ -2516,31 +2431,33 @@
     "logika": "RSI ≥ 65 di tren naik dengan volume normal: momentum kuat cenderung berlanjut beberapa hari.",
     "induk": "b_sw_kuat",
     "ihsg": null,
-    "n_latih": 87,
-    "r_latih": -0.22,
-    "n_uji": 64,
-    "r_uji": -0.23,
-    "r_uji_paruh1": -0.12,
-    "r_uji_paruh2": -0.81,
-    "win_uji": 31.2,
-    "r_acak_uji": -0.34,
-    "tumpang_tindih": 0.5,
+    "n_latih": 88,
+    "r_latih": -0.18,
+    "n_uji": 57,
+    "r_uji": -0.32,
+    "r_uji_paruh1": -0.29,
+    "r_uji_paruh2": -0.72,
+    "win_uji": 28.1,
+    "r_acak_uji": -0.39,
+    "tumpang_tindih": 0.49,
     "lolos": false,
     "alasan_gagal": [
+     "trade uji 57 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "rata R latih tidak positif"
+     "rata R latih tidak positif",
+     "tidak cukup unggul dari pilihan acak (-0.39R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 151,
-    "win_rate": 31.8,
+    "n": 145,
+    "win_rate": 31.0,
     "rata_r": -0.23,
     "profit_factor": 0.54
    },
    "backtest_12_bulan_kondisi": {
-    "n": 151,
-    "win_rate": 31.8,
+    "n": 145,
+    "win_rate": 31.0,
     "rata_r": -0.23,
     "profit_factor": 0.54
    }
@@ -2592,7 +2509,7 @@
     }
    ],
    "syarat": "Volatilitas dan rentang 20 hari sangat sempit di atas MA20 dalam tren naik: jeda sebelum langkah berikutnya.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.33R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_tenang_sebelum_lanjut",
@@ -2600,33 +2517,34 @@
     "logika": "Volatilitas dan rentang 20 hari sangat sempit di atas MA20 dalam tren naik: jeda sebelum langkah berikutnya.",
     "induk": "b_sw_bo",
     "ihsg": null,
-    "n_latih": 88,
-    "r_latih": -0.24,
-    "n_uji": 68,
-    "r_uji": -0.27,
-    "r_uji_paruh1": -0.1,
-    "r_uji_paruh2": -1.24,
-    "win_uji": 30.9,
-    "r_acak_uji": -0.39,
-    "tumpang_tindih": 0.35,
+    "n_latih": 89,
+    "r_latih": -0.13,
+    "n_uji": 62,
+    "r_uji": -0.36,
+    "r_uji_paruh1": -0.31,
+    "r_uji_paruh2": -0.7,
+    "win_uji": 27.4,
+    "r_acak_uji": -0.33,
+    "tumpang_tindih": 0.33,
     "lolos": false,
     "alasan_gagal": [
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "rata R latih tidak positif"
+     "rata R latih tidak positif",
+     "tidak cukup unggul dari pilihan acak (-0.33R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 156,
-    "win_rate": 32.1,
-    "rata_r": -0.25,
-    "profit_factor": 0.6
+    "n": 151,
+    "win_rate": 33.8,
+    "rata_r": -0.22,
+    "profit_factor": 0.64
    },
    "backtest_12_bulan_kondisi": {
-    "n": 156,
-    "win_rate": 32.1,
-    "rata_r": -0.25,
-    "profit_factor": 0.6
+    "n": 151,
+    "win_rate": 33.8,
+    "rata_r": -0.22,
+    "profit_factor": 0.64
    }
   },
   {
@@ -2693,11 +2611,11 @@
     "r_latih": -0.19,
     "n_uji": 13,
     "r_uji": -0.23,
-    "r_uji_paruh1": null,
-    "r_uji_paruh2": -0.23,
+    "r_uji_paruh1": -0.1,
+    "r_uji_paruh2": -0.28,
     "win_uji": 7.7,
-    "r_acak_uji": -0.47,
-    "tumpang_tindih": 0.3,
+    "r_acak_uji": -0.38,
+    "tumpang_tindih": 0.28,
     "lolos": false,
     "alasan_gagal": [
      "trade uji 13 < 60",
@@ -2781,7 +2699,7 @@
     }
    ],
    "syarat": "Tren naik yang terkoreksi tipis ke bawah MA20 dengan volume di bawah rata-rata: tekanan jual lemah, bukan distribusi.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.57R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.55R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_koreksi_volume_kering",
@@ -2789,33 +2707,33 @@
     "logika": "Tren naik yang terkoreksi tipis ke bawah MA20 dengan volume di bawah rata-rata: tekanan jual lemah, bukan distribusi.",
     "induk": "b_sw_kor",
     "ihsg": null,
-    "n_latih": 79,
-    "r_latih": 0.49,
+    "n_latih": 78,
+    "r_latih": 0.46,
     "n_uji": 80,
-    "r_uji": -0.64,
-    "r_uji_paruh1": -0.54,
-    "r_uji_paruh2": -1.08,
-    "win_uji": 17.5,
-    "r_acak_uji": -0.57,
-    "tumpang_tindih": 0.21,
+    "r_uji": -0.71,
+    "r_uji_paruh1": -0.72,
+    "r_uji_paruh2": -0.65,
+    "win_uji": 16.2,
+    "r_acak_uji": -0.55,
+    "tumpang_tindih": 0.2,
     "lolos": false,
     "alasan_gagal": [
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "tidak cukup unggul dari pilihan acak (-0.57R)"
+     "tidak cukup unggul dari pilihan acak (-0.55R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 159,
-    "win_rate": 23.9,
-    "rata_r": -0.08,
-    "profit_factor": 0.6
+    "n": 158,
+    "win_rate": 23.4,
+    "rata_r": -0.13,
+    "profit_factor": 0.53
    },
    "backtest_12_bulan_kondisi": {
-    "n": 159,
-    "win_rate": 23.9,
-    "rata_r": -0.08,
-    "profit_factor": 0.6
+    "n": 158,
+    "win_rate": 23.4,
+    "rata_r": -0.13,
+    "profit_factor": 0.53
    }
   },
   {
@@ -2875,7 +2793,7 @@
     }
    ],
    "syarat": "Harga sempat menyentuh MA50 lalu memantul dengan lonjakan volume 2× menunjukkan pembeli agresif membela support kuat.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 4 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.57R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 4 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.55R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_ai_rebound_volume_spike_dari_ma50",
@@ -2890,7 +2808,7 @@
     "r_uji_paruh1": -1.07,
     "r_uji_paruh2": null,
     "win_uji": 0.0,
-    "r_acak_uji": -0.57,
+    "r_acak_uji": -0.55,
     "tumpang_tindih": 0.67,
     "lolos": false,
     "alasan_gagal": [
@@ -2898,7 +2816,7 @@
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.57R)"
+     "tidak cukup unggul dari pilihan acak (-0.55R)"
     ]
    },
    "backtest_12_bulan": {
@@ -2971,7 +2889,7 @@
     }
    ],
    "syarat": "Saham likuid menembus resistance 20 hari dengan nilai transaksi besar menandakan institutional buying yang serius.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 28 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; 85% sinyalnya sama dengan preset lama",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 26 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.33R); 87% sinyalnya sama dengan preset lama",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_ai_breakout_likuiditas_tinggi",
@@ -2979,35 +2897,36 @@
     "logika": "Saham likuid menembus resistance 20 hari dengan nilai transaksi besar menandakan institutional buying yang serius.",
     "induk": "b_sw_bo",
     "ihsg": null,
-    "n_latih": 76,
+    "n_latih": 79,
     "r_latih": -0.17,
-    "n_uji": 28,
-    "r_uji": -0.14,
-    "r_uji_paruh1": 0.02,
-    "r_uji_paruh2": -1.07,
-    "win_uji": 32.1,
-    "r_acak_uji": -0.39,
-    "tumpang_tindih": 0.85,
+    "n_uji": 26,
+    "r_uji": -0.26,
+    "r_uji_paruh1": -0.07,
+    "r_uji_paruh2": -0.8,
+    "win_uji": 26.9,
+    "r_acak_uji": -0.33,
+    "tumpang_tindih": 0.87,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 28 < 60",
+     "trade uji 26 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "85% sinyalnya sama dengan preset lama"
+     "tidak cukup unggul dari pilihan acak (-0.33R)",
+     "87% sinyalnya sama dengan preset lama"
     ]
    },
    "backtest_12_bulan": {
-    "n": 104,
-    "win_rate": 30.8,
-    "rata_r": -0.16,
-    "profit_factor": 0.81
+    "n": 105,
+    "win_rate": 29.5,
+    "rata_r": -0.19,
+    "profit_factor": 0.76
    },
    "backtest_12_bulan_kondisi": {
-    "n": 104,
-    "win_rate": 30.8,
-    "rata_r": -0.16,
-    "profit_factor": 0.81
+    "n": 105,
+    "win_rate": 29.5,
+    "rata_r": -0.19,
+    "profit_factor": 0.76
    }
   },
   {
@@ -3077,7 +2996,7 @@
     }
    ],
    "syarat": "Volatilitas rendah dan range sempit saat harga jauh di atas MA150 menandakan akumulasi tenang sebelum kelanjutan tren.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 15 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.14R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 14 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.30R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_ai_konsolidasi_ketat_di_zona_aman",
@@ -3085,35 +3004,34 @@
     "logika": "Volatilitas rendah dan range sempit saat harga jauh di atas MA150 menandakan akumulasi tenang sebelum kelanjutan tren.",
     "induk": "b_ftt",
     "ihsg": null,
-    "n_latih": 62,
-    "r_latih": -0.05,
-    "n_uji": 15,
-    "r_uji": -0.25,
-    "r_uji_paruh1": -0.06,
-    "r_uji_paruh2": -0.77,
-    "win_uji": 40.0,
-    "r_acak_uji": -0.14,
-    "tumpang_tindih": 0.16,
+    "n_latih": 55,
+    "r_latih": 0.01,
+    "n_uji": 14,
+    "r_uji": -0.27,
+    "r_uji_paruh1": -0.12,
+    "r_uji_paruh2": -0.84,
+    "win_uji": 35.7,
+    "r_acak_uji": -0.3,
+    "tumpang_tindih": 0.17,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 15 < 60",
+     "trade uji 14 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.14R)"
+     "tidak cukup unggul dari pilihan acak (-0.30R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 77,
-    "win_rate": 26.0,
-    "rata_r": -0.09,
-    "profit_factor": 0.93
+    "n": 69,
+    "win_rate": 27.5,
+    "rata_r": -0.04,
+    "profit_factor": 1.0
    },
    "backtest_12_bulan_kondisi": {
-    "n": 77,
-    "win_rate": 26.0,
-    "rata_r": -0.09,
-    "profit_factor": 0.93
+    "n": 69,
+    "win_rate": 27.5,
+    "rata_r": -0.04,
+    "profit_factor": 1.0
    }
   },
   {
@@ -3183,7 +3101,7 @@
     }
    ],
    "syarat": "Saham mulai naik dari low 52W dengan MA20 baru memotong MA50 ke atas dan volume meningkat: awal fase akumulasi yang masih fresh.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 27 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.52R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 26 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.47R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_ai_momentum_awal_pasca_basing",
@@ -3191,34 +3109,34 @@
     "logika": "Saham mulai naik dari low 52W dengan MA20 baru memotong MA50 ke atas dan volume meningkat: awal fase akumulasi yang masih fresh.",
     "induk": "b_bandar",
     "ihsg": null,
-    "n_latih": 18,
-    "r_latih": 0.02,
-    "n_uji": 27,
-    "r_uji": -0.6,
-    "r_uji_paruh1": -0.58,
-    "r_uji_paruh2": -1.07,
-    "win_uji": 14.8,
-    "r_acak_uji": -0.52,
-    "tumpang_tindih": 0.56,
+    "n_latih": 19,
+    "r_latih": 0.23,
+    "n_uji": 26,
+    "r_uji": -0.77,
+    "r_uji_paruh1": -0.74,
+    "r_uji_paruh2": -1.08,
+    "win_uji": 7.7,
+    "r_acak_uji": -0.47,
+    "tumpang_tindih": 0.54,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 27 < 60",
+     "trade uji 26 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "tidak cukup unggul dari pilihan acak (-0.52R)"
+     "tidak cukup unggul dari pilihan acak (-0.47R)"
     ]
    },
    "backtest_12_bulan": {
     "n": 45,
     "win_rate": 24.4,
     "rata_r": -0.35,
-    "profit_factor": 0.54
+    "profit_factor": 0.53
    },
    "backtest_12_bulan_kondisi": {
     "n": 45,
     "win_rate": 24.4,
     "rata_r": -0.35,
-    "profit_factor": 0.54
+    "profit_factor": 0.53
    }
   },
   {
@@ -3291,15 +3209,15 @@
     "logika": "RSI turun ke 45–55 setelah rally tetapi harga masih di atas MA5 dan MA20 menanjak: koreksi sehat di tren kuat siap lanjut.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 21,
-    "r_latih": -0.13,
+    "n_latih": 20,
+    "r_latih": -0.23,
     "n_uji": 2,
     "r_uji": -0.12,
     "r_uji_paruh1": -0.12,
     "r_uji_paruh2": null,
     "win_uji": 50.0,
-    "r_acak_uji": -0.28,
-    "tumpang_tindih": 0.48,
+    "r_acak_uji": -0.22,
+    "tumpang_tindih": 0.5,
     "lolos": false,
     "alasan_gagal": [
      "trade uji 2 < 60",
@@ -3309,16 +3227,16 @@
     ]
    },
    "backtest_12_bulan": {
-    "n": 23,
-    "win_rate": 39.1,
-    "rata_r": -0.13,
-    "profit_factor": 0.61
+    "n": 22,
+    "win_rate": 36.4,
+    "rata_r": -0.22,
+    "profit_factor": 0.53
    },
    "backtest_12_bulan_kondisi": {
-    "n": 23,
-    "win_rate": 39.1,
-    "rata_r": -0.13,
-    "profit_factor": 0.61
+    "n": 22,
+    "win_rate": 36.4,
+    "rata_r": -0.22,
+    "profit_factor": 0.53
    }
   },
   {
@@ -3383,7 +3301,7 @@
     }
    ],
    "syarat": "Naik moderat 1-3% dengan nilai transaksi besar dan tutup kuat menandakan akumulasi institusi yang terukur.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_ai_kenaikan_stabil_dengan_likuidi",
@@ -3391,32 +3309,32 @@
     "logika": "Naik moderat 1-3% dengan nilai transaksi besar dan tutup kuat menandakan akumulasi institusi yang terukur.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 183,
-    "r_latih": -0.2,
-    "n_uji": 84,
-    "r_uji": -0.43,
-    "r_uji_paruh1": -0.42,
+    "n_latih": 182,
+    "r_latih": -0.16,
+    "n_uji": 87,
+    "r_uji": -0.48,
+    "r_uji_paruh1": -0.51,
     "r_uji_paruh2": -0.43,
-    "win_uji": 27.4,
-    "r_acak_uji": -0.28,
-    "tumpang_tindih": 0.21,
+    "win_uji": 24.1,
+    "r_acak_uji": -0.22,
+    "tumpang_tindih": 0.2,
     "lolos": false,
     "alasan_gagal": [
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 267,
-    "win_rate": 31.5,
+    "n": 269,
+    "win_rate": 31.2,
     "rata_r": -0.27,
     "profit_factor": 0.56
    },
    "backtest_12_bulan_kondisi": {
-    "n": 267,
-    "win_rate": 31.5,
+    "n": 269,
+    "win_rate": 31.2,
     "rata_r": -0.27,
     "profit_factor": 0.56
    }
@@ -3483,7 +3401,7 @@
     }
    ],
    "syarat": "Harga menyentuh support kuat MA150 lalu memantul dengan volume 1.5× menandakan pembeli masuk di zona value jangka panjang.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 8 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.14R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 8 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.30R)",
    "dibuat": "2026-11-26",
    "uji": {
     "id": "n_ai_bounce_ma150_volume_konfirmasi",
@@ -3491,14 +3409,14 @@
     "logika": "Harga menyentuh support kuat MA150 lalu memantul dengan volume 1.5× menandakan pembeli masuk di zona value jangka panjang.",
     "induk": "b_ftt",
     "ihsg": null,
-    "n_latih": 66,
-    "r_latih": -0.08,
+    "n_latih": 64,
+    "r_latih": -0.11,
     "n_uji": 8,
     "r_uji": -0.56,
-    "r_uji_paruh1": 0.09,
-    "r_uji_paruh2": -0.65,
+    "r_uji_paruh1": -0.47,
+    "r_uji_paruh2": -0.59,
     "win_uji": 25.0,
-    "r_acak_uji": -0.14,
+    "r_acak_uji": -0.3,
     "tumpang_tindih": 0.26,
     "lolos": false,
     "alasan_gagal": [
@@ -3506,20 +3424,20 @@
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.14R)"
+     "tidak cukup unggul dari pilihan acak (-0.30R)"
     ]
    },
    "backtest_12_bulan": {
-    "n": 74,
-    "win_rate": 32.4,
-    "rata_r": -0.13,
-    "profit_factor": 0.59
+    "n": 72,
+    "win_rate": 31.9,
+    "rata_r": -0.16,
+    "profit_factor": 0.55
    },
    "backtest_12_bulan_kondisi": {
-    "n": 74,
-    "win_rate": 32.4,
-    "rata_r": -0.13,
-    "profit_factor": 0.59
+    "n": 72,
+    "win_rate": 31.9,
+    "rata_r": -0.16,
+    "profit_factor": 0.55
    }
   },
   {
@@ -3597,15 +3515,15 @@
     "logika": "Naik kecil 0-2% dengan posisi tutup tinggi di tren kuat menunjukkan akumulasi berkelanjutan tanpa euphoria.",
     "induk": "b_sw_kuat",
     "ihsg": null,
-    "n_latih": 44,
-    "r_latih": -0.1,
+    "n_latih": 39,
+    "r_latih": -0.09,
     "n_uji": 47,
     "r_uji": -0.12,
-    "r_uji_paruh1": 0.01,
-    "r_uji_paruh2": -1.18,
+    "r_uji_paruh1": -0.01,
+    "r_uji_paruh2": -1.69,
     "win_uji": 42.6,
-    "r_acak_uji": -0.34,
-    "tumpang_tindih": 0.3,
+    "r_acak_uji": -0.39,
+    "tumpang_tindih": 0.29,
     "lolos": false,
     "alasan_gagal": [
      "trade uji 47 < 60",
@@ -3615,16 +3533,16 @@
     ]
    },
    "backtest_12_bulan": {
-    "n": 91,
-    "win_rate": 41.8,
-    "rata_r": -0.11,
-    "profit_factor": 1.1
+    "n": 86,
+    "win_rate": 41.9,
+    "rata_r": -0.1,
+    "profit_factor": 1.17
    },
    "backtest_12_bulan_kondisi": {
-    "n": 91,
-    "win_rate": 41.8,
-    "rata_r": -0.11,
-    "profit_factor": 1.1
+    "n": 86,
+    "win_rate": 41.9,
+    "rata_r": -0.1,
+    "profit_factor": 1.17
    }
   },
   {
@@ -3679,7 +3597,7 @@
     }
    ],
    "syarat": "Saat IHSG sideways, saham yang tembus high 20 hari dengan volume 2.5× dan range lebar menandakan breakout sejati dari konsolidasi panjang.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 15 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; 81% sinyalnya sama dengan preset lama",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 11 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.46R); 80% sinyalnya sama dengan preset lama",
    "dibuat": "2026-11-27",
    "uji": {
     "id": "n_ai_sideways_breakout_volume_surge",
@@ -3687,34 +3605,35 @@
     "logika": "Saat IHSG sideways, saham yang tembus high 20 hari dengan volume 2.5× dan range lebar menandakan breakout sejati dari konsolidasi panjang.",
     "induk": "b_sw_bo",
     "ihsg": "SAMPING",
-    "n_latih": 37,
-    "r_latih": 0.42,
-    "n_uji": 15,
-    "r_uji": -0.19,
-    "r_uji_paruh1": 0.08,
-    "r_uji_paruh2": -0.91,
-    "win_uji": 26.7,
-    "r_acak_uji": -0.33,
-    "tumpang_tindih": 0.81,
+    "n_latih": 42,
+    "r_latih": 0.46,
+    "n_uji": 11,
+    "r_uji": -0.71,
+    "r_uji_paruh1": -0.52,
+    "r_uji_paruh2": -0.95,
+    "win_uji": 9.1,
+    "r_acak_uji": -0.46,
+    "tumpang_tindih": 0.8,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 15 < 60",
+     "trade uji 11 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "81% sinyalnya sama dengan preset lama"
+     "tidak cukup unggul dari pilihan acak (-0.46R)",
+     "80% sinyalnya sama dengan preset lama"
     ]
    },
    "backtest_12_bulan": {
-    "n": 56,
-    "win_rate": 37.5,
-    "rata_r": 0.16,
-    "profit_factor": 1.26
+    "n": 59,
+    "win_rate": 35.6,
+    "rata_r": 0.09,
+    "profit_factor": 1.13
    },
    "backtest_12_bulan_kondisi": {
-    "n": 46,
-    "win_rate": 34.8,
-    "rata_r": 0.11,
-    "profit_factor": 1.18
+    "n": 47,
+    "win_rate": 34.0,
+    "rata_r": 0.09,
+    "profit_factor": 1.14
    }
   },
   {
@@ -3779,7 +3698,7 @@
     }
    ],
    "syarat": "MA5 baru memotong MA20 ke atas dengan harga naik dan volume konfirmasi menangkap awal momentum sebelum crowd masuk.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R); 72% sinyalnya sama dengan preset lama",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R); 71% sinyalnya sama dengan preset lama",
    "dibuat": "2026-11-27",
    "uji": {
     "id": "n_ai_ma5_cross_ma20_fresh_momentum",
@@ -3787,35 +3706,35 @@
     "logika": "MA5 baru memotong MA20 ke atas dengan harga naik dan volume konfirmasi menangkap awal momentum sebelum crowd masuk.",
     "induk": "b_aseng",
     "ihsg": null,
-    "n_latih": 195,
-    "r_latih": -0.14,
-    "n_uji": 87,
-    "r_uji": -0.3,
-    "r_uji_paruh1": -0.18,
-    "r_uji_paruh2": -0.56,
-    "win_uji": 29.9,
-    "r_acak_uji": -0.28,
-    "tumpang_tindih": 0.72,
+    "n_latih": 194,
+    "r_latih": -0.1,
+    "n_uji": 86,
+    "r_uji": -0.38,
+    "r_uji_paruh1": -0.32,
+    "r_uji_paruh2": -0.49,
+    "win_uji": 26.7,
+    "r_acak_uji": -0.22,
+    "tumpang_tindih": 0.71,
     "lolos": false,
     "alasan_gagal": [
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)",
-     "72% sinyalnya sama dengan preset lama"
+     "tidak cukup unggul dari pilihan acak (-0.22R)",
+     "71% sinyalnya sama dengan preset lama"
     ]
    },
    "backtest_12_bulan": {
-    "n": 282,
-    "win_rate": 34.8,
+    "n": 280,
+    "win_rate": 35.0,
     "rata_r": -0.19,
-    "profit_factor": 0.78
+    "profit_factor": 0.77
    },
    "backtest_12_bulan_kondisi": {
-    "n": 282,
-    "win_rate": 34.8,
+    "n": 280,
+    "win_rate": 35.0,
     "rata_r": -0.19,
-    "profit_factor": 0.78
+    "profit_factor": 0.77
    }
   },
   {
@@ -3880,7 +3799,7 @@
     }
    ],
    "syarat": "Saat IHSG sideways, saham yang naik 5–15% dalam 20 hari dengan MA50 menanjak dan volume normal adalah pemimpin relatif yang siap lanjut saat pasar break.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 21 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.44R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 13 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.59R)",
    "dibuat": "2026-12-04",
    "uji": {
     "id": "n_ai_kepemimpinan_relatif_pasar_sid",
@@ -3888,21 +3807,21 @@
     "logika": "Saat IHSG sideways, saham yang naik 5–15% dalam 20 hari dengan MA50 menanjak dan volume normal adalah pemimpin relatif yang siap lanjut saat pasar break.",
     "induk": "b_ftt",
     "ihsg": "SAMPING",
-    "n_latih": 38,
-    "r_latih": 0.16,
-    "n_uji": 21,
-    "r_uji": -0.43,
-    "r_uji_paruh1": -0.43,
+    "n_latih": 46,
+    "r_latih": 0.1,
+    "n_uji": 13,
+    "r_uji": -0.59,
+    "r_uji_paruh1": -0.59,
     "r_uji_paruh2": null,
-    "win_uji": 9.5,
-    "r_acak_uji": -0.44,
-    "tumpang_tindih": 0.51,
+    "win_uji": 7.7,
+    "r_acak_uji": -0.59,
+    "tumpang_tindih": 0.5,
     "lolos": false,
     "alasan_gagal": [
-     "trade uji 21 < 60",
+     "trade uji 13 < 60",
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
-     "tidak cukup unggul dari pilihan acak (-0.44R)"
+     "tidak cukup unggul dari pilihan acak (-0.59R)"
     ]
    },
    "backtest_12_bulan": {
@@ -3985,7 +3904,7 @@
     }
    ],
    "syarat": "Mid-cap (10–50T) yang naik dari zona oversold (RSI 35–50) dengan volume spike 2× dan tutup kuat: smart money masuk sebelum crowd.",
-   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 1 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.28R)",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 1 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.22R)",
    "dibuat": "2026-12-04",
    "uji": {
     "id": "n_ai_recovery_play_mid_cap",
@@ -3997,10 +3916,10 @@
     "r_latih": -1.07,
     "n_uji": 1,
     "r_uji": -1.03,
-    "r_uji_paruh1": null,
-    "r_uji_paruh2": -1.03,
+    "r_uji_paruh1": -1.03,
+    "r_uji_paruh2": null,
     "win_uji": 0.0,
-    "r_acak_uji": -0.28,
+    "r_acak_uji": -0.22,
     "tumpang_tindih": 0.33,
     "lolos": false,
     "alasan_gagal": [
@@ -4008,7 +3927,7 @@
      "rata R uji tidak positif",
      "tidak positif di kedua paruh uji",
      "rata R latih tidak positif",
-     "tidak cukup unggul dari pilihan acak (-0.28R)"
+     "tidak cukup unggul dari pilihan acak (-0.22R)"
     ]
    },
    "backtest_12_bulan": {
@@ -4022,6 +3941,838 @@
     "win_rate": 0.0,
     "rata_r": -1.06,
     "profit_factor": 0.0
+   }
+  },
+  {
+   "id": "n_ai_momentum_lanjutan_pasca_konsol",
+   "jenis": "eksperimen",
+   "induk": "b_ftt",
+   "basis": "b_ftt",
+   "independen": false,
+   "nama": "Eksperimen · Momentum Lanjutan Pasca Konsolidasi",
+   "ihsg": null,
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "chg20",
+     "op": ">=",
+     "kananNilai": 15
+    },
+    {
+     "kiri": "chg20",
+     "op": "<=",
+     "kananNilai": 30
+    },
+    {
+     "kiri": "volatil5",
+     "op": "<=",
+     "kananNilai": 3
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "volRasio",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 50
+    }
+   ],
+   "syarat": "Saham yang baru naik 15-30% lalu konsolidasi sempit (volatilitas rendah) kemudian mulai naik lagi dengan volume: fase akumulasi selesai, siap lanjut.",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 20 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.30R)",
+   "dibuat": "2026-12-11",
+   "uji": {
+    "id": "n_ai_momentum_lanjutan_pasca_konsol",
+    "nama": "Eksperimen · Momentum Lanjutan Pasca Konsolidasi",
+    "logika": "Saham yang baru naik 15-30% lalu konsolidasi sempit (volatilitas rendah) kemudian mulai naik lagi dengan volume: fase akumulasi selesai, siap lanjut.",
+    "induk": "b_ftt",
+    "ihsg": null,
+    "n_latih": 46,
+    "r_latih": -0.2,
+    "n_uji": 20,
+    "r_uji": -0.45,
+    "r_uji_paruh1": -0.43,
+    "r_uji_paruh2": -0.58,
+    "win_uji": 15.0,
+    "r_acak_uji": -0.3,
+    "tumpang_tindih": 0.33,
+    "lolos": false,
+    "alasan_gagal": [
+     "trade uji 20 < 60",
+     "rata R uji tidak positif",
+     "tidak positif di kedua paruh uji",
+     "rata R latih tidak positif",
+     "tidak cukup unggul dari pilihan acak (-0.30R)"
+    ]
+   },
+   "backtest_12_bulan": {
+    "n": 66,
+    "win_rate": 22.7,
+    "rata_r": -0.27,
+    "profit_factor": 0.31
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 66,
+    "win_rate": 22.7,
+    "rata_r": -0.27,
+    "profit_factor": 0.31
+   }
+  },
+  {
+   "id": "n_ai_koreksi_terbatas_di_zona_kuat",
+   "jenis": "eksperimen",
+   "induk": "b_sw_kor",
+   "basis": "b_sw_kor",
+   "independen": false,
+   "nama": "Eksperimen · Koreksi Terbatas di Zona Kuat",
+   "ihsg": null,
+   "aturan_keluar": "SL MA50 / −5% · tanpa TP — jual hari ke-15 bila SL tidak kena (acuan high 20D)",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "chg5",
+     "op": ">=",
+     "kananNilai": -5
+    },
+    {
+     "kiri": "chg5",
+     "op": "<=",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 45
+    },
+    {
+     "kiri": "rsi",
+     "op": "<=",
+     "kananNilai": 60
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 0
+    }
+   ],
+   "syarat": "Turun tipis 1-5 hari terakhir tetapi masih jauh di atas MA50 dengan RSI belum oversold dan MA50 menanjak: koreksi wajar dalam tren sehat.",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; rata R uji tidak positif; tidak positif di kedua paruh uji; tidak cukup unggul dari pilihan acak (-0.55R)",
+   "dibuat": "2026-12-11",
+   "uji": {
+    "id": "n_ai_koreksi_terbatas_di_zona_kuat",
+    "nama": "Eksperimen · Koreksi Terbatas di Zona Kuat",
+    "logika": "Turun tipis 1-5 hari terakhir tetapi masih jauh di atas MA50 dengan RSI belum oversold dan MA50 menanjak: koreksi wajar dalam tren sehat.",
+    "induk": "b_sw_kor",
+    "ihsg": null,
+    "n_latih": 115,
+    "r_latih": 0.2,
+    "n_uji": 78,
+    "r_uji": -0.57,
+    "r_uji_paruh1": -0.53,
+    "r_uji_paruh2": -0.74,
+    "win_uji": 17.9,
+    "r_acak_uji": -0.55,
+    "tumpang_tindih": 0.28,
+    "lolos": false,
+    "alasan_gagal": [
+     "rata R uji tidak positif",
+     "tidak positif di kedua paruh uji",
+     "tidak cukup unggul dari pilihan acak (-0.55R)"
+    ]
+   },
+   "backtest_12_bulan": {
+    "n": 193,
+    "win_rate": 21.2,
+    "rata_r": -0.11,
+    "profit_factor": 0.57
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 193,
+    "win_rate": 21.2,
+    "rata_r": -0.11,
+    "profit_factor": 0.57
+   }
+  },
+  {
+   "id": "o_ftt_breadth_lebar_79fe621c",
+   "jenis": "varian",
+   "induk": "b_ftt",
+   "basis": "b_ftt",
+   "nama": "Follow The Trend · Breadth lebar+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "breadth",
+    "nilai": "LEBAR",
+    "label": "breadth lebar"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "syarat": "Market cap (Rp T) ≤ 12",
+   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 12\" ke Follow The Trend memperbaiki rata-rata dari -0.10R menjadi +0.12R per trade di data uji 4 bulan terakhir (38 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-04",
+   "uji": {
+    "latih_dasar": 0.04,
+    "latih_filter": 0.24,
+    "n_latih": 69,
+    "uji_dasar": -0.1,
+    "uji_filter": 0.12,
+    "n_uji": 38
+   },
+   "backtest_12_bulan": {
+    "n": 47,
+    "win_rate": 25.5,
+    "rata_r": -0.05,
+    "profit_factor": 1.11
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 45,
+    "win_rate": 22.2,
+    "rata_r": -0.13,
+    "profit_factor": 0.9
+   }
+  },
+  {
+   "id": "o_ftt_vol_normal",
+   "jenis": "varian",
+   "induk": "b_ftt",
+   "basis": "b_ftt",
+   "nama": "Follow The Trend · Volatilitas IHSG normal+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "vol",
+    "nilai": "NORMAL",
+    "label": "volatilitas IHSG normal"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "syarat": "Market cap (Rp T) ≤ 12",
+   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"Market cap (Rp T) ≤ 12\" ke Follow The Trend memperbaiki rata-rata dari -0.12R menjadi +0.11R per trade di data uji 4 bulan terakhir (37 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-04",
+   "uji": {
+    "latih_dasar": 0.17,
+    "latih_filter": 0.61,
+    "n_latih": 40,
+    "uji_dasar": -0.12,
+    "uji_filter": 0.11,
+    "n_uji": 37
+   },
+   "backtest_12_bulan": {
+    "n": 37,
+    "win_rate": 29.7,
+    "rata_r": 0.07,
+    "profit_factor": 1.32
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 36,
+    "win_rate": 30.6,
+    "rata_r": 0.1,
+    "profit_factor": 1.5
+   }
+  },
+  {
+   "id": "o_ma50_ftt_breadth_lebar",
+   "jenis": "varian",
+   "induk": "b_ftt",
+   "basis": "p_ma50_ftt",
+   "nama": "Follow The Trend · IHSG > MA50 · Breadth lebar+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "breadth",
+    "nilai": "LEBAR",
+    "label": "breadth lebar"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50Naik",
+     "op": ">",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "high",
+     "op": ">",
+     "kananMetrik": "high20"
+    },
+    {
+     "kiri": "prevHigh",
+     "op": "<=",
+     "kananMetrik": "prevHigh20"
+    },
+    {
+     "kiri": "low150Pct",
+     "op": ">",
+     "kananNilai": 50
+    },
+    {
+     "kiri": "nilai",
+     "op": ">",
+     "kananNilai": 4
+    },
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 70
+    },
+    {
+     "kiri": "mcap",
+     "op": ">",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "mcap",
+     "op": "<=",
+     "kananNilai": 12.0
+    }
+   ],
+   "aturan_keluar": "SL support 20 hari · TP R:R 3 · hanya bila IHSG close > MA50",
+   "syarat": "Market cap (Rp T) ≤ 12",
+   "alasan": "Saat breadth lebar, menambah syarat \"Market cap (Rp T) ≤ 12\" ke Pantau · Follow The Trend · IHSG > MA50 memperbaiki rata-rata dari -0.10R menjadi +0.13R per trade di data uji 4 bulan terakhir (37 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-04",
+   "uji": {
+    "latih_dasar": 0.09,
+    "latih_filter": 0.34,
+    "n_latih": 70,
+    "uji_dasar": -0.1,
+    "uji_filter": 0.13,
+    "n_uji": 37
+   },
+   "backtest_12_bulan": {
+    "n": 47,
+    "win_rate": 25.5,
+    "rata_r": -0.05,
+    "profit_factor": 1.11
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 45,
+    "win_rate": 22.2,
+    "rata_r": -0.13,
+    "profit_factor": 0.9
+   }
+  },
+  {
+   "id": "o_pocket_pivot_vol_normal",
+   "jenis": "varian",
+   "induk": "b_aseng",
+   "basis": "p_pocket_pivot",
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Volatilitas IHSG normal+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "vol",
+    "nilai": "NORMAL",
+    "label": "volatilitas IHSG normal"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "pctHigh52",
+     "op": ">=",
+     "kananNilai": 91.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "pp10",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ma20",
+     "op": ">=",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "pctHigh52",
+     "op": ">=",
+     "kananNilai": 91.0
+    }
+   ],
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+   "syarat": "% dari high 52 minggu ≥ 91",
+   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"% dari high 52 minggu ≥ 91\" ke Pantau · Pocket Pivot · keluar ala Aseng ACC memperbaiki rata-rata dari -0.06R menjadi +0.31R per trade di data uji 4 bulan terakhir (42 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-04",
+   "uji": {
+    "latih_dasar": 0.02,
+    "latih_filter": 0.23,
+    "n_latih": 149,
+    "uji_dasar": -0.06,
+    "uji_filter": 0.31,
+    "n_uji": 42
+   },
+   "backtest_12_bulan": {
+    "n": 44,
+    "win_rate": 50.0,
+    "rata_r": 0.29,
+    "profit_factor": 1.37
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 44,
+    "win_rate": 50.0,
+    "rata_r": 0.29,
+    "profit_factor": 1.37
+   }
+  },
+  {
+   "id": "o_pocket_pivot_breadth_lebar_14bb73c8",
+   "jenis": "varian",
+   "induk": "b_aseng",
+   "basis": "p_pocket_pivot",
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "breadth",
+    "nilai": "LEBAR",
+    "label": "breadth lebar"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "dariMa20",
+     "op": ">=",
+     "kananNilai": 11.5
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "pp10",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ma20",
+     "op": ">=",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "dariMa20",
+     "op": ">=",
+     "kananNilai": 11.5
+    }
+   ],
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2 · pocket pivot: naik, volume > volume terbesar hari turun 10 hari, close > MA50 · + IHSG > MA50",
+   "syarat": "Jarak dari MA20 (%) ≥ 11,5",
+   "alasan": "Saat breadth lebar, menambah syarat \"Jarak dari MA20 (%) ≥ 11,5\" ke Pantau · Pocket Pivot · keluar ala Aseng ACC memperbaiki rata-rata dari -0.04R menjadi +0.28R per trade di data uji 4 bulan terakhir (57 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-04",
+   "uji": {
+    "latih_dasar": -0.02,
+    "latih_filter": 0.15,
+    "n_latih": 256,
+    "uji_dasar": -0.04,
+    "uji_filter": 0.28,
+    "n_uji": 57
+   },
+   "backtest_12_bulan": {
+    "n": 99,
+    "win_rate": 34.3,
+    "rata_r": -0.17,
+    "profit_factor": 0.69
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 91,
+    "win_rate": 35.2,
+    "rata_r": -0.1,
+    "profit_factor": 0.77
+   }
+  },
+  {
+   "id": "o_lanjutan_lonjakan_breadth_lebar",
+   "jenis": "varian",
+   "induk": "b_sw_kor",
+   "basis": "p_lanjutan_lonjakan",
+   "nama": "Lanjutan sehari setelah lonjakan · Breadth lebar+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "breadth",
+    "nilai": "LEBAR",
+    "label": "breadth lebar"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "posTutup",
+     "op": "<=",
+     "kananNilai": 79.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "prevChg",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "posTutup",
+     "op": ">=",
+     "kananNilai": 60
+    },
+    {
+     "kiri": "posTutup",
+     "op": "<=",
+     "kananNilai": 79.0
+    }
+   ],
+   "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "syarat": "Posisi tutup di rentang hari (%) ≤ 79",
+   "alasan": "Saat breadth lebar, menambah syarat \"Posisi tutup di rentang hari (%) ≤ 79\" ke Pantau · Lanjutan sehari setelah lonjakan memperbaiki rata-rata dari -0.03R menjadi +0.30R per trade di data uji 4 bulan terakhir (30 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-11-26",
+   "uji": {
+    "latih_dasar": 0.46,
+    "latih_filter": 0.67,
+    "n_latih": 97,
+    "uji_dasar": -0.03,
+    "uji_filter": 0.3,
+    "n_uji": 30
+   },
+   "backtest_12_bulan": {
+    "n": 46,
+    "win_rate": 30.4,
+    "rata_r": 0.09,
+    "profit_factor": 1.11
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 44,
+    "win_rate": 29.5,
+    "rata_r": 0.02,
+    "profit_factor": 1.01
+   }
+  },
+  {
+   "id": "o_lanjutan_lonjakan_vol_normal_503c76cb",
+   "jenis": "varian",
+   "induk": "b_sw_kor",
+   "basis": "p_lanjutan_lonjakan",
+   "nama": "Lanjutan sehari setelah lonjakan · Volatilitas IHSG normal+",
+   "ihsg": null,
+   "situasi": {
+    "dimensi": "vol",
+    "nilai": "NORMAL",
+    "label": "volatilitas IHSG normal"
+   },
+   "kondisi_tambahan": [
+    {
+     "kiri": "posTutup",
+     "op": "<=",
+     "kananNilai": 79.0
+    }
+   ],
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ihsgAtasMa50",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "prevChg",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 0
+    },
+    {
+     "kiri": "posTutup",
+     "op": ">=",
+     "kananNilai": 60
+    },
+    {
+     "kiri": "posTutup",
+     "op": "<=",
+     "kananNilai": 79.0
+    }
+   ],
+   "aturan_keluar": "Kemarin naik ≥5%, hari ini tidak turun dan tutup di 60% atas rentang · SL 2×ATR14 (3–10%) · tanpa TP · maks 20 sesi · IHSG > MA50",
+   "syarat": "Posisi tutup di rentang hari (%) ≤ 79",
+   "alasan": "Saat volatilitas IHSG normal, menambah syarat \"Posisi tutup di rentang hari (%) ≤ 79\" ke Pantau · Lanjutan sehari setelah lonjakan memperbaiki rata-rata dari -0.15R menjadi +0.17R per trade di data uji 4 bulan terakhir (32 trade) — data yang tidak dipakai saat mencari filter.",
+   "dibuat": "2026-12-04",
+   "uji": {
+    "latih_dasar": 0.97,
+    "latih_filter": 1.31,
+    "n_latih": 51,
+    "uji_dasar": -0.15,
+    "uji_filter": 0.17,
+    "n_uji": 32
+   },
+   "backtest_12_bulan": {
+    "n": 29,
+    "win_rate": 37.9,
+    "rata_r": 0.48,
+    "profit_factor": 1.93
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 29,
+    "win_rate": 37.9,
+    "rata_r": 0.48,
+    "profit_factor": 1.93
    }
   },
   {
@@ -4108,16 +4859,16 @@
     "n_uji": 40
    },
    "backtest_12_bulan": {
-    "n": 48,
-    "win_rate": 18.8,
-    "rata_r": -0.25,
-    "profit_factor": 0.8
+    "n": 44,
+    "win_rate": 18.2,
+    "rata_r": -0.27,
+    "profit_factor": 0.69
    },
    "backtest_12_bulan_kondisi": {
-    "n": 47,
-    "win_rate": 19.1,
-    "rata_r": -0.25,
-    "profit_factor": 0.82
+    "n": 43,
+    "win_rate": 18.6,
+    "rata_r": -0.26,
+    "profit_factor": 0.71
    }
   },
   {
@@ -4204,16 +4955,16 @@
     "n_uji": 51
    },
    "backtest_12_bulan": {
-    "n": 57,
-    "win_rate": 22.8,
-    "rata_r": -0.19,
-    "profit_factor": 0.83
+    "n": 50,
+    "win_rate": 24.0,
+    "rata_r": -0.18,
+    "profit_factor": 0.85
    },
    "backtest_12_bulan_kondisi": {
-    "n": 55,
-    "win_rate": 20.0,
-    "rata_r": -0.26,
-    "profit_factor": 0.62
+    "n": 48,
+    "win_rate": 20.8,
+    "rata_r": -0.25,
+    "profit_factor": 0.6
    }
   },
   {
@@ -4305,16 +5056,16 @@
     "n_uji": 40
    },
    "backtest_12_bulan": {
-    "n": 48,
-    "win_rate": 18.8,
-    "rata_r": -0.25,
-    "profit_factor": 0.8
+    "n": 44,
+    "win_rate": 18.2,
+    "rata_r": -0.27,
+    "profit_factor": 0.69
    },
    "backtest_12_bulan_kondisi": {
-    "n": 47,
-    "win_rate": 19.1,
-    "rata_r": -0.25,
-    "profit_factor": 0.82
+    "n": 43,
+    "win_rate": 18.6,
+    "rata_r": -0.26,
+    "profit_factor": 0.71
    }
   },
   {
@@ -4406,16 +5157,16 @@
     "n_uji": 38
    },
    "backtest_12_bulan": {
-    "n": 36,
-    "win_rate": 30.6,
-    "rata_r": 0.02,
-    "profit_factor": 1.0
+    "n": 38,
+    "win_rate": 31.6,
+    "rata_r": 0.01,
+    "profit_factor": 1.08
    },
    "backtest_12_bulan_kondisi": {
-    "n": 32,
-    "win_rate": 25.0,
-    "rata_r": -0.07,
-    "profit_factor": 0.76
+    "n": 38,
+    "win_rate": 31.6,
+    "rata_r": 0.01,
+    "profit_factor": 1.08
    }
   },
   {
@@ -4487,10 +5238,10 @@
     "n_uji": 31
    },
    "backtest_12_bulan": {
-    "n": 31,
-    "win_rate": 41.9,
-    "rata_r": 0.13,
-    "profit_factor": 0.98
+    "n": 29,
+    "win_rate": 41.4,
+    "rata_r": 0.09,
+    "profit_factor": 0.82
    },
    "backtest_12_bulan_kondisi": {
     "n": 0,
@@ -4568,16 +5319,16 @@
     "n_uji": 34
    },
    "backtest_12_bulan": {
-    "n": 86,
-    "win_rate": 40.7,
-    "rata_r": -0.12,
-    "profit_factor": 0.6
+    "n": 76,
+    "win_rate": 39.5,
+    "rata_r": -0.15,
+    "profit_factor": 0.56
    },
    "backtest_12_bulan_kondisi": {
-    "n": 79,
-    "win_rate": 40.5,
-    "rata_r": -0.09,
-    "profit_factor": 0.6
+    "n": 69,
+    "win_rate": 39.1,
+    "rata_r": -0.11,
+    "profit_factor": 0.55
    }
   },
   {
@@ -4644,16 +5395,16 @@
     "n_uji": 30
    },
    "backtest_12_bulan": {
-    "n": 54,
-    "win_rate": 40.7,
-    "rata_r": 0.22,
-    "profit_factor": 1.54
+    "n": 60,
+    "win_rate": 38.3,
+    "rata_r": 0.17,
+    "profit_factor": 1.37
    },
    "backtest_12_bulan_kondisi": {
-    "n": 48,
-    "win_rate": 43.8,
-    "rata_r": 0.22,
-    "profit_factor": 1.65
+    "n": 51,
+    "win_rate": 41.2,
+    "rata_r": 0.18,
+    "profit_factor": 1.53
    }
   },
   {
@@ -4720,16 +5471,16 @@
     "n_uji": 30
    },
    "backtest_12_bulan": {
-    "n": 22,
-    "win_rate": 27.3,
+    "n": 26,
+    "win_rate": 34.6,
     "rata_r": 0.04,
-    "profit_factor": 1.43
+    "profit_factor": 1.47
    },
    "backtest_12_bulan_kondisi": {
-    "n": 20,
-    "win_rate": 25.0,
-    "rata_r": 0.03,
-    "profit_factor": 1.42
+    "n": 24,
+    "win_rate": 29.2,
+    "rata_r": 0.02,
+    "profit_factor": 1.39
    }
   },
   {
@@ -4811,16 +5562,16 @@
     "n_uji": 34
    },
    "backtest_12_bulan": {
-    "n": 69,
-    "win_rate": 27.5,
-    "rata_r": -0.39,
-    "profit_factor": 1.09
+    "n": 63,
+    "win_rate": 25.4,
+    "rata_r": -0.68,
+    "profit_factor": 0.76
    },
    "backtest_12_bulan_kondisi": {
-    "n": 65,
-    "win_rate": 29.2,
-    "rata_r": -0.2,
-    "profit_factor": 1.2
+    "n": 59,
+    "win_rate": 27.1,
+    "rata_r": -0.49,
+    "profit_factor": 0.84
    }
   },
   {
@@ -4902,16 +5653,16 @@
     "n_uji": 32
    },
    "backtest_12_bulan": {
-    "n": 38,
-    "win_rate": 34.2,
-    "rata_r": 0.28,
-    "profit_factor": 1.4
+    "n": 41,
+    "win_rate": 34.1,
+    "rata_r": 0.21,
+    "profit_factor": 1.3
    },
    "backtest_12_bulan_kondisi": {
-    "n": 36,
+    "n": 39,
     "win_rate": 33.3,
-    "rata_r": 0.3,
-    "profit_factor": 1.42
+    "rata_r": 0.25,
+    "profit_factor": 1.35
    }
   },
   {
@@ -4994,10 +5745,10 @@
     "profit_factor": 1.93
    },
    "backtest_12_bulan_kondisi": {
-    "n": 28,
-    "win_rate": 35.7,
+    "n": 29,
+    "win_rate": 37.9,
     "rata_r": 0.48,
-    "profit_factor": 1.9
+    "profit_factor": 1.93
    }
   },
   {
@@ -5089,16 +5840,16 @@
     "n_uji": 33
    },
    "backtest_12_bulan": {
-    "n": 33,
-    "win_rate": 30.3,
-    "rata_r": 0.09,
-    "profit_factor": 1.55
+    "n": 35,
+    "win_rate": 28.6,
+    "rata_r": 0.07,
+    "profit_factor": 1.45
    },
    "backtest_12_bulan_kondisi": {
-    "n": 30,
-    "win_rate": 30.0,
-    "rata_r": 0.13,
-    "profit_factor": 1.61
+    "n": 35,
+    "win_rate": 28.6,
+    "rata_r": 0.07,
+    "profit_factor": 1.45
    }
   },
   {
@@ -5165,16 +5916,16 @@
     "n_uji": 31
    },
    "backtest_12_bulan": {
-    "n": 47,
-    "win_rate": 42.6,
-    "rata_r": 0.14,
-    "profit_factor": 1.92
+    "n": 52,
+    "win_rate": 40.4,
+    "rata_r": 0.1,
+    "profit_factor": 1.61
    },
    "backtest_12_bulan_kondisi": {
-    "n": 46,
-    "win_rate": 41.3,
-    "rata_r": 0.14,
-    "profit_factor": 1.91
+    "n": 48,
+    "win_rate": 39.6,
+    "rata_r": 0.12,
+    "profit_factor": 1.79
    }
   },
   {
@@ -5241,16 +5992,16 @@
     "n_uji": 46
    },
    "backtest_12_bulan": {
-    "n": 49,
-    "win_rate": 28.6,
-    "rata_r": 0.11,
-    "profit_factor": 1.4
+    "n": 43,
+    "win_rate": 25.6,
+    "rata_r": -0.04,
+    "profit_factor": 0.95
    },
    "backtest_12_bulan_kondisi": {
-    "n": 44,
-    "win_rate": 29.5,
-    "rata_r": 0.09,
-    "profit_factor": 1.54
+    "n": 38,
+    "win_rate": 26.3,
+    "rata_r": -0.08,
+    "profit_factor": 1.03
    }
   },
   {
@@ -5327,16 +6078,16 @@
     "n_uji": 37
    },
    "backtest_12_bulan": {
+    "n": 31,
+    "win_rate": 32.3,
+    "rata_r": 0.53,
+    "profit_factor": 1.9
+   },
+   "backtest_12_bulan_kondisi": {
     "n": 30,
     "win_rate": 30.0,
     "rata_r": 0.5,
     "profit_factor": 1.83
-   },
-   "backtest_12_bulan_kondisi": {
-    "n": 29,
-    "win_rate": 27.6,
-    "rata_r": 0.42,
-    "profit_factor": 1.67
    }
   },
   {
@@ -5433,16 +6184,16 @@
     "n_uji": 30
    },
    "backtest_12_bulan": {
-    "n": 31,
-    "win_rate": 38.7,
+    "n": 33,
+    "win_rate": 39.4,
     "rata_r": 0.05,
-    "profit_factor": 1.29
+    "profit_factor": 1.32
    },
    "backtest_12_bulan_kondisi": {
-    "n": 27,
-    "win_rate": 37.0,
-    "rata_r": 0.02,
-    "profit_factor": 1.3
+    "n": 33,
+    "win_rate": 39.4,
+    "rata_r": 0.05,
+    "profit_factor": 1.32
    }
   },
   {
@@ -5529,16 +6280,16 @@
     "n_uji": 32
    },
    "backtest_12_bulan": {
-    "n": 46,
-    "win_rate": 30.4,
-    "rata_r": -0.11,
-    "profit_factor": 1.08
+    "n": 44,
+    "win_rate": 29.5,
+    "rata_r": -0.22,
+    "profit_factor": 0.95
    },
    "backtest_12_bulan_kondisi": {
-    "n": 44,
-    "win_rate": 31.8,
-    "rata_r": 0.15,
-    "profit_factor": 1.17
+    "n": 42,
+    "win_rate": 31.0,
+    "rata_r": 0.05,
+    "profit_factor": 1.04
    }
   }
  ]
