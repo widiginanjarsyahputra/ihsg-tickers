@@ -1,15 +1,15 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-14",
+ "data_sampai": "2026-12-15",
  "ihsg": "Downtrend",
- "cakupan": 297,
+ "cakupan": 296,
  "total": 300,
  "status_valid": true,
  "alasan": "IHSG downtrend / belum diketahui",
- "breadth_pct": 24.6,
+ "breadth_pct": 20.9,
  "vol": "NORMAL",
- "dd25": 3,
- "zona_distribusi": "normal",
+ "dd25": 4,
+ "zona_distribusi": "waspada",
  "sektor": [],
  "preset": [
   {
@@ -10728,21 +10728,31 @@
    },
    "kandidat": [
     {
-     "kode": "JSMR",
-     "skor": 75,
-     "close": 2850.0,
-     "sl": 2470.0,
-     "tp": 3990.0,
-     "label": "SIAP",
+     "kode": "EXCL",
+     "skor": 52,
+     "close": 1835.0,
+     "sl": 1505.0,
+     "tp": 2830.0,
+     "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
     },
     {
-     "kode": "MBMA",
-     "skor": 52,
-     "close": 390.0,
-     "sl": 294.0,
-     "tp": 680.0,
+     "kode": "BUMI",
+     "skor": 50,
+     "close": 130.0,
+     "sl": 117.0,
+     "tp": 169.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    },
+    {
+     "kode": "AMRT",
+     "skor": 50,
+     "close": 995.0,
+     "sl": 925.0,
+     "tp": 1205.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -10976,21 +10986,11 @@
    },
    "kandidat": [
     {
-     "kode": "ACES",
-     "skor": 75,
-     "close": 372.0,
-     "sl": 340.0,
-     "tp": 500.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "HMSP",
-     "skor": 75,
-     "close": 705.0,
-     "sl": 610.0,
-     "tp": 1085.0,
+     "kode": "MKAP",
+     "skor": 70,
+     "close": 1170.0,
+     "sl": 1075.0,
+     "tp": 1550.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": false
@@ -11227,18 +11227,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-11"
    },
-   "kandidat": [
-    {
-     "kode": "JSMR",
-     "skor": 75,
-     "close": 2850.0,
-     "sl": 2470.0,
-     "tp": 3990.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "p_rebut_ma50",
