@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-15",
+ "data_sampai": "2026-12-16",
  "ihsg": "Downtrend",
- "cakupan": 296,
+ "cakupan": 295,
  "total": 300,
  "status_valid": true,
  "alasan": "IHSG downtrend / belum diketahui",
- "breadth_pct": 20.9,
+ "breadth_pct": 19.7,
  "vol": "NORMAL",
  "dd25": 4,
  "zona_distribusi": "waspada",
@@ -10728,31 +10728,11 @@
    },
    "kandidat": [
     {
-     "kode": "EXCL",
-     "skor": 52,
-     "close": 1835.0,
-     "sl": 1505.0,
-     "tp": 2830.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "BUMI",
-     "skor": 50,
-     "close": 130.0,
-     "sl": 117.0,
-     "tp": 169.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "AMRT",
-     "skor": 50,
-     "close": 995.0,
-     "sl": 925.0,
-     "tp": 1205.0,
+     "kode": "IRSX",
+     "skor": 62,
+     "close": 264.0,
+     "sl": 178.0,
+     "tp": 525.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -10984,18 +10964,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-11"
    },
-   "kandidat": [
-    {
-     "kode": "MKAP",
-     "skor": 70,
-     "close": 1170.0,
-     "sl": 1075.0,
-     "tp": 1550.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "p_ftt_momentum70_ihsg",
