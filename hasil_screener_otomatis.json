@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-16",
+ "data_sampai": "2026-12-17",
  "ihsg": "Downtrend",
- "cakupan": 295,
+ "cakupan": 297,
  "total": 300,
  "status_valid": true,
  "alasan": "IHSG downtrend / belum diketahui",
- "breadth_pct": 19.7,
+ "breadth_pct": 19.5,
  "vol": "NORMAL",
  "dd25": 4,
  "zona_distribusi": "waspada",
@@ -10726,18 +10726,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-11"
    },
-   "kandidat": [
-    {
-     "kode": "IRSX",
-     "skor": 62,
-     "close": 264.0,
-     "sl": 178.0,
-     "tp": 525.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "p_golden_cross_momentum",
