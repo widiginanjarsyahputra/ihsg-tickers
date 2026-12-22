@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-21",
+ "data_sampai": "2026-12-22",
  "ihsg": "Sideways",
  "cakupan": 299,
  "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 22.7,
+ "breadth_pct": 23.4,
  "vol": "NORMAL",
  "dd25": 4,
  "zona_distribusi": "waspada",
@@ -8663,11 +8663,11 @@
    },
    "kandidat": [
     {
-     "kode": "DOID",
-     "skor": 65,
-     "close": 171.0,
-     "sl": 105.0,
-     "tp": 370.0,
+     "kode": "MINA",
+     "skor": 62,
+     "close": 155.0,
+     "sl": 136.0,
+     "tp": 212.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -9343,7 +9343,18 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-18"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "MINA",
+     "skor": 62,
+     "close": 155.0,
+     "sl": 136.0,
+     "tp": 212.0,
+     "label": "PANTAU",
+     "prioritas": false,
+     "siap_ai": false
+    }
+   ]
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -11747,21 +11758,11 @@
    },
    "kandidat": [
     {
-     "kode": "DOID",
-     "skor": 65,
-     "close": 171.0,
-     "sl": 105.0,
-     "tp": 370.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    },
-    {
-     "kode": "INCO",
+     "kode": "MINA",
      "skor": 62,
-     "close": 3540.0,
-     "sl": 3140.0,
-     "tp": 4740.0,
+     "close": 155.0,
+     "sl": 136.0,
+     "tp": 212.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
