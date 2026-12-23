@@ -1,15 +1,15 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-22",
+ "data_sampai": "2026-12-23",
  "ihsg": "Sideways",
  "cakupan": 299,
  "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 23.4,
+ "breadth_pct": 24.1,
  "vol": "NORMAL",
- "dd25": 4,
- "zona_distribusi": "waspada",
+ "dd25": 3,
+ "zona_distribusi": "normal",
  "sektor": [],
  "preset": [
   {
@@ -8663,11 +8663,11 @@
    },
    "kandidat": [
     {
-     "kode": "MINA",
+     "kode": "AMMN",
      "skor": 62,
-     "close": 155.0,
-     "sl": 136.0,
-     "tp": 212.0,
+     "close": 3560.0,
+     "sl": 3120.0,
+     "tp": 4880.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -9343,18 +9343,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-18"
    },
-   "kandidat": [
-    {
-     "kode": "MINA",
-     "skor": 62,
-     "close": 155.0,
-     "sl": 136.0,
-     "tp": 212.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_breadth_lebar",
@@ -11758,11 +11747,11 @@
    },
    "kandidat": [
     {
-     "kode": "MINA",
+     "kode": "AMMN",
      "skor": 62,
-     "close": 155.0,
-     "sl": 136.0,
-     "tp": 212.0,
+     "close": 3560.0,
+     "sl": 3120.0,
+     "tp": 4880.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
