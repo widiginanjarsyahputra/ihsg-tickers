@@ -1,26 +1,26 @@
 {
- "diperbarui": "2026-12-18",
- "data_sampai": "2026-12-18",
- "ihsg_sekarang": "TURUN",
+ "diperbarui": "2026-12-25",
+ "data_sampai": "2026-12-23",
+ "ihsg_sekarang": "SAMPING",
  "keterangan": "Status preset per kondisi IHSG dari backtest 12 bulan (maks 2 saham/hari, skor v2). aktif = layak dipakai; hati = pakai dengan ukuran posisi kecil; istirahat = historis rugi. Hanya label pengingat: preset tetap bisa dipakai.",
  "preset": {
   "b_sw_kor": {
    "nama": "Swing · Beli Saat Koreksi",
    "NAIK": {
     "status": "istirahat",
-    "n": 72,
-    "win_rate": 25.0,
-    "rata_r": -0.4,
-    "profit_factor": 0.38,
-    "dasar": "72 trade saat IHSG uptrend"
+    "n": 68,
+    "win_rate": 23.5,
+    "rata_r": -0.41,
+    "profit_factor": 0.37,
+    "dasar": "68 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 31,
-    "win_rate": 32.3,
-    "rata_r": -0.05,
-    "profit_factor": 1.05,
-    "dasar": "31 trade saat IHSG sideways"
+    "n": 29,
+    "win_rate": 31.0,
+    "rata_r": -0.07,
+    "profit_factor": 1.03,
+    "dasar": "29 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -31,10 +31,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 103,
-    "win_rate": 27.2,
-    "rata_r": -0.29,
-    "profit_factor": 0.57
+    "n": 97,
+    "win_rate": 25.8,
+    "rata_r": -0.31,
+    "profit_factor": 0.55
    },
    "forward": {
     "selesai": 11,
@@ -47,25 +47,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.31,
-     "n_latih": 218,
+     "latih_r": 0.28,
+     "n_latih": 224,
      "uji_r": -0.7,
-     "n_uji": 29
+     "n_uji": 23
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.2,
-      "n_latih": 195,
+      "latih_r": 0.17,
+      "n_latih": 201,
       "uji_r": -0.68,
-      "n_uji": 28
+      "n_uji": 22
      },
      {
       "batas": 80,
-      "latih_r": 0.22,
-      "n_latih": 178,
-      "uji_r": -0.67,
-      "n_uji": 27
+      "latih_r": 0.2,
+      "n_latih": 183,
+      "uji_r": -0.68,
+      "n_uji": 22
      },
      {
       "batas": 85,
@@ -88,11 +88,11 @@
    "nama": "Swing · Tembus Resistance",
    "NAIK": {
     "status": "istirahat",
-    "n": 24,
-    "win_rate": 37.5,
-    "rata_r": -0.29,
+    "n": 23,
+    "win_rate": 34.8,
+    "rata_r": -0.31,
     "profit_factor": 0.59,
-    "dasar": "24 trade saat IHSG uptrend"
+    "dasar": "23 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "aktif",
@@ -111,8 +111,8 @@
     "dasar": "sampel kecil (14 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 59,
-    "win_rate": 40.7,
+    "n": 58,
+    "win_rate": 39.7,
     "rata_r": -0.16,
     "profit_factor": 0.77
    },
@@ -127,39 +127,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.24,
-     "n_latih": 84,
-     "uji_r": 0.08,
-     "n_uji": 19
+     "latih_r": -0.17,
+     "n_latih": 87,
+     "uji_r": -0.27,
+     "n_uji": 16
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.25,
-      "n_latih": 77,
-      "uji_r": 0.22,
-      "n_uji": 17
+      "latih_r": -0.17,
+      "n_latih": 80,
+      "uji_r": -0.15,
+      "n_uji": 14
      },
      {
       "batas": 80,
-      "latih_r": -0.36,
-      "n_latih": 61,
-      "uji_r": 0.55,
-      "n_uji": 13
+      "latih_r": -0.25,
+      "n_latih": 64,
+      "uji_r": 0.14,
+      "n_uji": 10
      },
      {
       "batas": 85,
-      "latih_r": -0.39,
-      "n_latih": 57,
-      "uji_r": 0.55,
-      "n_uji": 13
+      "latih_r": -0.28,
+      "n_latih": 60,
+      "uji_r": 0.14,
+      "n_uji": 10
      },
      {
       "batas": 90,
-      "latih_r": -0.35,
-      "n_latih": 42,
-      "uji_r": 0.47,
-      "n_uji": 10
+      "latih_r": -0.19,
+      "n_latih": 45,
+      "uji_r": -0.16,
+      "n_uji": 7
      }
     ]
    }
@@ -168,19 +168,19 @@
    "nama": "Swing · Tren Super Kuat",
    "NAIK": {
     "status": "hati",
-    "n": 64,
-    "win_rate": 43.8,
-    "rata_r": -0.06,
-    "profit_factor": 0.67,
-    "dasar": "64 trade saat IHSG uptrend"
+    "n": 60,
+    "win_rate": 41.7,
+    "rata_r": -0.1,
+    "profit_factor": 0.57,
+    "dasar": "60 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "aktif",
-    "n": 34,
-    "win_rate": 47.1,
-    "rata_r": 0.21,
-    "profit_factor": 2.96,
-    "dasar": "34 trade saat IHSG sideways"
+    "n": 32,
+    "win_rate": 43.8,
+    "rata_r": 0.14,
+    "profit_factor": 2.27,
+    "dasar": "32 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "hati",
@@ -191,10 +191,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 98,
-    "win_rate": 44.9,
-    "rata_r": 0.03,
-    "profit_factor": 1.09
+    "n": 92,
+    "win_rate": 42.4,
+    "rata_r": -0.02,
+    "profit_factor": 0.89
    },
    "forward": {
     "selesai": 12,
@@ -207,39 +207,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.32,
-     "n_latih": 313,
-     "uji_r": 0.08,
-     "n_uji": 28
+     "latih_r": 0.33,
+     "n_latih": 315,
+     "uji_r": -0.02,
+     "n_uji": 26
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.34,
-      "n_latih": 310,
-      "uji_r": 0.12,
-      "n_uji": 27
+      "n_latih": 312,
+      "uji_r": 0.02,
+      "n_uji": 25
      },
      {
       "batas": 80,
       "latih_r": 0.34,
-      "n_latih": 292,
-      "uji_r": 0.05,
-      "n_uji": 25
+      "n_latih": 294,
+      "uji_r": -0.06,
+      "n_uji": 23
      },
      {
       "batas": 85,
-      "latih_r": 0.35,
-      "n_latih": 282,
-      "uji_r": 0.05,
-      "n_uji": 25
+      "latih_r": 0.36,
+      "n_latih": 284,
+      "uji_r": -0.06,
+      "n_uji": 23
      },
      {
       "batas": 90,
-      "latih_r": 0.33,
-      "n_latih": 221,
-      "uji_r": 0.34,
-      "n_uji": 18
+      "latih_r": 0.34,
+      "n_latih": 223,
+      "uji_r": 0.22,
+      "n_uji": 16
      }
     ]
    }
@@ -248,18 +248,18 @@
    "nama": "Day Trade",
    "NAIK": {
     "status": "istirahat",
-    "n": 71,
-    "win_rate": 38.0,
-    "rata_r": -0.19,
-    "profit_factor": 0.65,
+    "n": 68,
+    "win_rate": 38.2,
+    "rata_r": -0.17,
+    "profit_factor": 0.68,
     "dasar": "Diistirahatkan 17 Nov 2026: setelah biaya & selisih 1 tick tidak ada versi yang untung (eksperimen_pendek 1–4)"
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 140,
-    "win_rate": 32.1,
-    "rata_r": -0.44,
-    "profit_factor": 0.38,
+    "n": 142,
+    "win_rate": 31.0,
+    "rata_r": -0.47,
+    "profit_factor": 0.35,
     "dasar": "Diistirahatkan 17 Nov 2026: setelah biaya & selisih 1 tick tidak ada versi yang untung (eksperimen_pendek 1–4)"
    },
    "TURUN": {
@@ -271,16 +271,16 @@
     "dasar": "Diistirahatkan 17 Nov 2026: setelah biaya & selisih 1 tick tidak ada versi yang untung (eksperimen_pendek 1–4)"
    },
    "12_bulan": {
-    "n": 319,
-    "win_rate": 28.8,
-    "rata_r": -0.48,
-    "profit_factor": 0.35
+    "n": 318,
+    "win_rate": 28.3,
+    "rata_r": -0.49,
+    "profit_factor": 0.34
    },
    "forward": {
-    "selesai": 39,
+    "selesai": 43,
     "terbuka": 0,
     "win_rate": 25.6,
-    "rata_r": -0.52
+    "rata_r": -0.54
    },
    "siap_beli": {
     "siap_min": 70,
@@ -288,38 +288,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": -0.45,
-     "n_latih": 433,
-     "uji_r": -0.27,
-     "n_uji": 68
+     "n_latih": 439,
+     "uji_r": -0.26,
+     "n_uji": 64
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.4,
-      "n_latih": 305,
-      "uji_r": -0.17,
-      "n_uji": 42
+      "latih_r": -0.41,
+      "n_latih": 311,
+      "uji_r": -0.12,
+      "n_uji": 36
      },
      {
       "batas": 80,
       "latih_r": -0.41,
-      "n_latih": 287,
-      "uji_r": -0.2,
-      "n_uji": 39
+      "n_latih": 293,
+      "uji_r": -0.15,
+      "n_uji": 33
      },
      {
       "batas": 85,
-      "latih_r": -0.45,
-      "n_latih": 120,
-      "uji_r": 0.15,
-      "n_uji": 16
+      "latih_r": -0.44,
+      "n_latih": 125,
+      "uji_r": 0.35,
+      "n_uji": 11
      },
      {
       "batas": 90,
-      "latih_r": -0.47,
-      "n_latih": 114,
-      "uji_r": 0.15,
-      "n_uji": 16
+      "latih_r": -0.46,
+      "n_latih": 119,
+      "uji_r": 0.35,
+      "n_uji": 11
      }
     ]
    }
@@ -368,38 +368,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.03,
-     "n_latih": 123,
-     "uji_r": -0.03,
-     "n_uji": 26
+     "n_latih": 126,
+     "uji_r": 0.0,
+     "n_uji": 23
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.1,
-      "n_latih": 60,
-      "uji_r": -0.17,
-      "n_uji": 12
+      "latih_r": -0.11,
+      "n_latih": 63,
+      "uji_r": -0.14,
+      "n_uji": 9
      },
      {
       "batas": 80,
-      "latih_r": -0.1,
-      "n_latih": 55,
-      "uji_r": -0.12,
-      "n_uji": 11
+      "latih_r": -0.11,
+      "n_latih": 58,
+      "uji_r": -0.07,
+      "n_uji": 8
      },
      {
       "batas": 85,
-      "latih_r": -0.05,
-      "n_latih": 8,
-      "uji_r": -0.48,
-      "n_uji": 1
+      "latih_r": -0.1,
+      "n_latih": 9,
+      "uji_r": null,
+      "n_uji": 0
      },
      {
       "batas": 90,
-      "latih_r": -0.02,
-      "n_latih": 6,
-      "uji_r": -0.48,
-      "n_uji": 1
+      "latih_r": -0.09,
+      "n_latih": 7,
+      "uji_r": null,
+      "n_uji": 0
      }
     ]
    }
@@ -408,11 +408,11 @@
    "nama": "Aseng ACC",
    "NAIK": {
     "status": "istirahat",
-    "n": 40,
-    "win_rate": 27.5,
-    "rata_r": -0.44,
-    "profit_factor": 0.36,
-    "dasar": "40 trade saat IHSG uptrend"
+    "n": 36,
+    "win_rate": 30.6,
+    "rata_r": -0.39,
+    "profit_factor": 0.4,
+    "dasar": "36 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "aktif",
@@ -431,10 +431,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 61,
-    "win_rate": 36.1,
-    "rata_r": -0.17,
-    "profit_factor": 0.59
+    "n": 57,
+    "win_rate": 38.6,
+    "rata_r": -0.12,
+    "profit_factor": 0.63
    },
    "forward": {
     "selesai": 1,
@@ -448,38 +448,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": -0.16,
-     "n_latih": 148,
-     "uji_r": -0.28,
-     "n_uji": 18
+     "n_latih": 150,
+     "uji_r": -0.29,
+     "n_uji": 16
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": -0.1,
-      "n_latih": 136,
-      "uji_r": -0.51,
-      "n_uji": 16
+      "n_latih": 138,
+      "uji_r": -0.55,
+      "n_uji": 14
      },
      {
       "batas": 80,
-      "latih_r": -0.09,
-      "n_latih": 121,
-      "uji_r": -0.61,
-      "n_uji": 13
+      "latih_r": -0.1,
+      "n_latih": 123,
+      "uji_r": -0.68,
+      "n_uji": 11
      },
      {
       "batas": 85,
       "latih_r": -0.09,
-      "n_latih": 107,
-      "uji_r": -0.71,
-      "n_uji": 12
+      "n_latih": 108,
+      "uji_r": -0.68,
+      "n_uji": 11
      },
      {
       "batas": 90,
-      "latih_r": -0.15,
-      "n_latih": 87,
-      "uji_r": -0.68,
-      "n_uji": 11
+      "latih_r": -0.17,
+      "n_latih": 88,
+      "uji_r": -0.64,
+      "n_uji": 10
      }
     ]
    }
@@ -488,11 +488,11 @@
    "nama": "Bandar",
    "NAIK": {
     "status": "istirahat",
-    "n": 37,
-    "win_rate": 18.9,
-    "rata_r": -0.61,
-    "profit_factor": 0.38,
-    "dasar": "37 trade saat IHSG uptrend"
+    "n": 35,
+    "win_rate": 17.1,
+    "rata_r": -0.62,
+    "profit_factor": 0.37,
+    "dasar": "35 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
@@ -511,8 +511,8 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 49,
-    "win_rate": 22.4,
+    "n": 47,
+    "win_rate": 21.3,
     "rata_r": -0.39,
     "profit_factor": 0.55
    },
@@ -527,25 +527,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.77,
-     "n_latih": 157,
-     "uji_r": 0.26,
-     "n_uji": 11
+     "latih_r": 0.8,
+     "n_latih": 160,
+     "uji_r": -0.47,
+     "n_uji": 8
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.93,
-      "n_latih": 138,
-      "uji_r": 0.28,
-      "n_uji": 10
+      "latih_r": 0.95,
+      "n_latih": 141,
+      "uji_r": -0.55,
+      "n_uji": 7
      },
      {
       "batas": 80,
-      "latih_r": 0.85,
-      "n_latih": 110,
-      "uji_r": -0.49,
-      "n_uji": 6
+      "latih_r": 0.83,
+      "n_latih": 111,
+      "uji_r": -0.35,
+      "n_uji": 5
      },
      {
       "batas": 85,
@@ -568,153 +568,78 @@
    "nama": "Follow The Trend",
    "NAIK": {
     "status": "istirahat",
-    "n": 65,
-    "win_rate": 13.8,
+    "n": 64,
+    "win_rate": 14.1,
     "rata_r": -0.4,
-    "profit_factor": 0.23,
-    "dasar": "65 trade saat IHSG uptrend"
+    "profit_factor": 0.24,
+    "dasar": "64 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 58,
-    "win_rate": 22.4,
-    "rata_r": -0.1,
-    "profit_factor": 0.52,
-    "dasar": "58 trade saat IHSG sideways"
+    "n": 56,
+    "win_rate": 21.4,
+    "rata_r": -0.11,
+    "profit_factor": 0.51,
+    "dasar": "56 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "aktif",
-    "n": 35,
-    "win_rate": 25.7,
+    "n": 36,
+    "win_rate": 27.8,
     "rata_r": 0.06,
-    "profit_factor": 1.1,
-    "dasar": "35 trade saat IHSG downtrend"
+    "profit_factor": 1.13,
+    "dasar": "36 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 158,
-    "win_rate": 19.6,
+    "n": 156,
+    "win_rate": 19.9,
     "rata_r": -0.19,
-    "profit_factor": 0.49
+    "profit_factor": 0.5
    },
    "forward": {
-    "selesai": 6,
-    "terbuka": 10,
-    "win_rate": 16.7,
-    "rata_r": -0.32
+    "selesai": 7,
+    "terbuka": 9,
+    "win_rate": 14.3,
+    "rata_r": -0.31
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.16,
-     "n_latih": 278,
-     "uji_r": -0.4,
-     "n_uji": 44
+     "latih_r": 0.14,
+     "n_latih": 284,
+     "uji_r": -0.39,
+     "n_uji": 39
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.14,
-      "n_latih": 268,
-      "uji_r": -0.4,
-      "n_uji": 44
+      "latih_r": 0.13,
+      "n_latih": 274,
+      "uji_r": -0.39,
+      "n_uji": 39
      },
      {
       "batas": 80,
-      "latih_r": 0.14,
-      "n_latih": 233,
-      "uji_r": -0.39,
-      "n_uji": 42
-     },
-     {
-      "batas": 85,
-      "latih_r": 0.12,
-      "n_latih": 202,
+      "latih_r": 0.13,
+      "n_latih": 239,
       "uji_r": -0.4,
       "n_uji": 36
      },
      {
-      "batas": 90,
-      "latih_r": 0.07,
-      "n_latih": 151,
-      "uji_r": -0.39,
-      "n_uji": 28
-     }
-    ]
-   }
-  },
-  "o_sw_kor_hari_jumat": {
-   "nama": "Swing · Beli Saat Koreksi · Hari Jumat+",
-   "NAIK": {
-    "status": "istirahat",
-    "n": 13,
-    "win_rate": 38.5,
-    "rata_r": -0.2,
-    "profit_factor": 0.6,
-    "dasar": "sampel kecil (13 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "SAMPING": {
-    "status": "istirahat",
-    "n": 7,
-    "win_rate": 28.6,
-    "rata_r": -0.39,
-    "profit_factor": 0.42,
-    "dasar": "sampel kecil (7 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "TURUN": {
-    "status": "istirahat",
-    "n": 0,
-    "win_rate": null,
-    "rata_r": null,
-    "profit_factor": null,
-    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "12_bulan": {
-    "n": 20,
-    "win_rate": 35.0,
-    "rata_r": -0.27,
-    "profit_factor": 0.53
-   },
-   "forward": null,
-   "siap_beli": {
-    "siap_min": 70,
-    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
-    "dasar": {
-     "batas": 70,
-     "latih_r": 0.94,
-     "n_latih": 41,
-     "uji_r": -0.12,
-     "n_uji": 5
-    },
-    "kandidat": [
-     {
-      "batas": 75,
-      "latih_r": 0.97,
-      "n_latih": 40,
-      "uji_r": -0.12,
-      "n_uji": 5
-     },
-     {
-      "batas": 80,
-      "latih_r": 1.04,
-      "n_latih": 38,
-      "uji_r": -0.61,
-      "n_uji": 4
-     },
-     {
       "batas": 85,
-      "latih_r": null,
-      "n_latih": 0,
-      "uji_r": null,
-      "n_uji": 0
+      "latih_r": 0.11,
+      "n_latih": 208,
+      "uji_r": -0.41,
+      "n_uji": 30
      },
      {
       "batas": 90,
-      "latih_r": null,
-      "n_latih": 0,
-      "uji_r": null,
-      "n_uji": 0
+      "latih_r": 0.05,
+      "n_latih": 157,
+      "uji_r": -0.41,
+      "n_uji": 22
      }
     ]
    }
@@ -757,25 +682,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.11,
-     "n_latih": 64,
-     "uji_r": -0.49,
-     "n_uji": 27
+     "latih_r": 0.05,
+     "n_latih": 65,
+     "uji_r": -0.47,
+     "n_uji": 23
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.07,
+      "latih_r": -0.12,
+      "n_latih": 63,
+      "uji_r": -0.47,
+      "n_uji": 23
+     },
+     {
+      "batas": 80,
+      "latih_r": -0.15,
       "n_latih": 62,
-      "uji_r": -0.49,
-      "n_uji": 27
-     },
-     {
-      "batas": 80,
-      "latih_r": -0.09,
-      "n_latih": 61,
-      "uji_r": -0.49,
-      "n_uji": 27
+      "uji_r": -0.47,
+      "n_uji": 23
      },
      {
       "batas": 85,
@@ -794,102 +719,22 @@
     ]
    }
   },
-  "o_ftt_vol_normal_bcd88421": {
-   "nama": "Follow The Trend · Volatilitas IHSG normal+",
-   "NAIK": {
-    "status": "aktif",
-    "n": 29,
-    "win_rate": 24.1,
-    "rata_r": 0.02,
-    "profit_factor": 1.64,
-    "dasar": "29 trade saat IHSG uptrend"
-   },
-   "SAMPING": {
-    "status": "hati",
-    "n": 7,
-    "win_rate": 57.1,
-    "rata_r": -0.03,
-    "profit_factor": 0.49,
-    "dasar": "sampel kecil (7 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "TURUN": {
-    "status": "hati",
-    "n": 1,
-    "win_rate": 0.0,
-    "rata_r": -0.77,
-    "profit_factor": 0.0,
-    "dasar": "sampel kecil (1 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "12_bulan": {
-    "n": 37,
-    "win_rate": 29.7,
-    "rata_r": -0.01,
-    "profit_factor": 1.22
-   },
-   "forward": {
-    "selesai": 0,
-    "terbuka": 2,
-    "win_rate": null,
-    "rata_r": null
-   },
-   "siap_beli": {
-    "siap_min": 70,
-    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
-    "dasar": {
-     "batas": 70,
-     "latih_r": 0.54,
-     "n_latih": 49,
-     "uji_r": -0.21,
-     "n_uji": 26
-    },
-    "kandidat": [
-     {
-      "batas": 75,
-      "latih_r": 0.57,
-      "n_latih": 48,
-      "uji_r": -0.21,
-      "n_uji": 26
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.54,
-      "n_latih": 46,
-      "uji_r": -0.22,
-      "n_uji": 25
-     },
-     {
-      "batas": 85,
-      "latih_r": 0.58,
-      "n_latih": 38,
-      "uji_r": -0.16,
-      "n_uji": 22
-     },
-     {
-      "batas": 90,
-      "latih_r": 0.6,
-      "n_latih": 30,
-      "uji_r": -0.03,
-      "n_uji": 18
-     }
-    ]
-   }
-  },
-  "o_ftt_breadth_lebar_92403124": {
-   "nama": "Follow The Trend · Breadth lebar+",
+  "o_sw_kor_breadth_lebar_d3f0641b": {
+   "nama": "Swing · Beli Saat Koreksi · Breadth lebar+",
    "NAIK": {
     "status": "istirahat",
-    "n": 44,
-    "win_rate": 18.2,
-    "rata_r": -0.3,
-    "profit_factor": 0.65,
-    "dasar": "44 trade saat IHSG uptrend"
+    "n": 40,
+    "win_rate": 17.5,
+    "rata_r": -0.47,
+    "profit_factor": 0.44,
+    "dasar": "40 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
     "n": 10,
-    "win_rate": 50.0,
-    "rata_r": 0.24,
-    "profit_factor": 3.96,
+    "win_rate": 20.0,
+    "rata_r": -0.62,
+    "profit_factor": 0.27,
     "dasar": "sampel kecil (10 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "TURUN": {
@@ -901,10 +746,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 54,
-    "win_rate": 24.1,
-    "rata_r": -0.2,
-    "profit_factor": 0.83
+    "n": 50,
+    "win_rate": 18.0,
+    "rata_r": -0.5,
+    "profit_factor": 0.41
    },
    "forward": null,
    "siap_beli": {
@@ -912,285 +757,60 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.27,
-     "n_latih": 99,
-     "uji_r": -0.19,
-     "n_uji": 27
+     "latih_r": -0.18,
+     "n_latih": 93,
+     "uji_r": -0.46,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.23,
-      "n_latih": 98,
-      "uji_r": -0.19,
-      "n_uji": 27
+      "latih_r": -0.35,
+      "n_latih": 81,
+      "uji_r": -0.39,
+      "n_uji": 16
      },
      {
       "batas": 80,
-      "latih_r": 0.22,
-      "n_latih": 94,
-      "uji_r": -0.19,
-      "n_uji": 27
+      "latih_r": -0.23,
+      "n_latih": 67,
+      "uji_r": -0.45,
+      "n_uji": 13
      },
      {
       "batas": 85,
-      "latih_r": 0.16,
-      "n_latih": 84,
-      "uji_r": -0.16,
-      "n_uji": 25
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
      },
      {
       "batas": 90,
-      "latih_r": 0.1,
-      "n_latih": 71,
-      "uji_r": -0.2,
-      "n_uji": 22
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
      }
     ]
    }
   },
-  "o_ma50_ftt_vol_normal_13c22d01": {
-   "nama": "Follow The Trend · IHSG > MA50 · Volatilitas IHSG normal+",
-   "NAIK": {
-    "status": "aktif",
-    "n": 29,
-    "win_rate": 24.1,
-    "rata_r": 0.02,
-    "profit_factor": 1.64,
-    "dasar": "29 trade saat IHSG uptrend"
-   },
-   "SAMPING": {
-    "status": "hati",
-    "n": 7,
-    "win_rate": 57.1,
-    "rata_r": -0.03,
-    "profit_factor": 0.49,
-    "dasar": "sampel kecil (7 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "TURUN": {
-    "status": "hati",
-    "n": 0,
-    "win_rate": null,
-    "rata_r": null,
-    "profit_factor": null,
-    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "12_bulan": {
-    "n": 36,
-    "win_rate": 30.6,
-    "rata_r": 0.01,
-    "profit_factor": 1.38
-   },
-   "forward": null,
-   "siap_beli": {
-    "siap_min": 70,
-    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
-    "dasar": {
-     "batas": 70,
-     "latih_r": 0.49,
-     "n_latih": 46,
-     "uji_r": -0.21,
-     "n_uji": 26
-    },
-    "kandidat": [
-     {
-      "batas": 75,
-      "latih_r": 0.49,
-      "n_latih": 46,
-      "uji_r": -0.21,
-      "n_uji": 26
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.51,
-      "n_latih": 45,
-      "uji_r": -0.22,
-      "n_uji": 25
-     },
-     {
-      "batas": 85,
-      "latih_r": 0.57,
-      "n_latih": 40,
-      "uji_r": -0.16,
-      "n_uji": 22
-     },
-     {
-      "batas": 90,
-      "latih_r": 0.58,
-      "n_latih": 32,
-      "uji_r": -0.03,
-      "n_uji": 18
-     }
-    ]
-   }
-  },
-  "o_ma50_ftt_breadth_lebar_95b755e3": {
-   "nama": "Follow The Trend · IHSG > MA50 · Breadth lebar+",
-   "NAIK": {
-    "status": "istirahat",
-    "n": 44,
-    "win_rate": 18.2,
-    "rata_r": -0.3,
-    "profit_factor": 0.63,
-    "dasar": "44 trade saat IHSG uptrend"
-   },
-   "SAMPING": {
-    "status": "istirahat",
-    "n": 10,
-    "win_rate": 50.0,
-    "rata_r": 0.24,
-    "profit_factor": 3.96,
-    "dasar": "sampel kecil (10 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "TURUN": {
-    "status": "istirahat",
-    "n": 0,
-    "win_rate": null,
-    "rata_r": null,
-    "profit_factor": null,
-    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "12_bulan": {
-    "n": 54,
-    "win_rate": 24.1,
-    "rata_r": -0.2,
-    "profit_factor": 0.81
-   },
-   "forward": null,
-   "siap_beli": {
-    "siap_min": 70,
-    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
-    "dasar": {
-     "batas": 70,
-     "latih_r": 0.27,
-     "n_latih": 100,
-     "uji_r": -0.2,
-     "n_uji": 27
-    },
-    "kandidat": [
-     {
-      "batas": 75,
-      "latih_r": 0.24,
-      "n_latih": 99,
-      "uji_r": -0.2,
-      "n_uji": 27
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.22,
-      "n_latih": 95,
-      "uji_r": -0.2,
-      "n_uji": 27
-     },
-     {
-      "batas": 85,
-      "latih_r": 0.16,
-      "n_latih": 85,
-      "uji_r": -0.16,
-      "n_uji": 25
-     },
-     {
-      "batas": 90,
-      "latih_r": 0.11,
-      "n_latih": 72,
-      "uji_r": -0.21,
-      "n_uji": 22
-     }
-    ]
-   }
-  },
-  "o_pocket_pivot_naik_57266d3a": {
-   "nama": "Pocket Pivot · keluar ala Aseng ACC · Uptrend+",
-   "NAIK": {
-    "status": "istirahat",
-    "n": 76,
-    "win_rate": 31.6,
-    "rata_r": -0.21,
-    "profit_factor": 0.68,
-    "dasar": "76 trade saat IHSG uptrend"
-   },
-   "SAMPING": {
-    "status": "istirahat",
-    "n": 8,
-    "win_rate": 37.5,
-    "rata_r": -0.17,
-    "profit_factor": 1.02,
-    "dasar": "sampel kecil (8 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "TURUN": {
-    "status": "istirahat",
-    "n": 0,
-    "win_rate": null,
-    "rata_r": null,
-    "profit_factor": null,
-    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
-   },
-   "12_bulan": {
-    "n": 84,
-    "win_rate": 32.1,
-    "rata_r": -0.2,
-    "profit_factor": 0.71
-   },
-   "forward": null,
-   "siap_beli": {
-    "siap_min": 70,
-    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
-    "dasar": {
-     "batas": 70,
-     "latih_r": 0.17,
-     "n_latih": 263,
-     "uji_r": -0.26,
-     "n_uji": 34
-    },
-    "kandidat": [
-     {
-      "batas": 75,
-      "latih_r": 0.17,
-      "n_latih": 263,
-      "uji_r": -0.26,
-      "n_uji": 34
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.17,
-      "n_latih": 263,
-      "uji_r": -0.26,
-      "n_uji": 34
-     },
-     {
-      "batas": 85,
-      "latih_r": 0.17,
-      "n_latih": 263,
-      "uji_r": -0.26,
-      "n_uji": 34
-     },
-     {
-      "batas": 90,
-      "latih_r": 0.17,
-      "n_latih": 263,
-      "uji_r": -0.26,
-      "n_uji": 34
-     }
-    ]
-   }
-  },
-  "o_pocket_pivot_breadth_lebar_14bb73c8": {
+  "o_pocket_pivot_breadth_lebar_f07d8383": {
    "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
    "NAIK": {
-    "status": "istirahat",
-    "n": 69,
-    "win_rate": 30.4,
-    "rata_r": -0.22,
-    "profit_factor": 0.59,
-    "dasar": "69 trade saat IHSG uptrend"
+    "status": "hati",
+    "n": 67,
+    "win_rate": 34.3,
+    "rata_r": -0.19,
+    "profit_factor": 0.52,
+    "dasar": "67 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 28,
-    "win_rate": 46.4,
-    "rata_r": -0.03,
-    "profit_factor": 1.25,
-    "dasar": "28 trade saat IHSG sideways"
+    "n": 23,
+    "win_rate": 47.8,
+    "rata_r": -0.15,
+    "profit_factor": 1.32,
+    "dasar": "23 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "hati",
@@ -1201,10 +821,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 97,
-    "win_rate": 35.1,
-    "rata_r": -0.16,
-    "profit_factor": 0.72
+    "n": 90,
+    "win_rate": 37.8,
+    "rata_r": -0.18,
+    "profit_factor": 0.65
    },
    "forward": null,
    "siap_beli": {
@@ -1213,38 +833,113 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.13,
-     "n_latih": 210,
-     "uji_r": -0.19,
-     "n_uji": 38
+     "n_latih": 211,
+     "uji_r": -0.22,
+     "n_uji": 28
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.13,
-      "n_latih": 210,
-      "uji_r": -0.19,
-      "n_uji": 38
+      "n_latih": 211,
+      "uji_r": -0.22,
+      "n_uji": 28
      },
      {
       "batas": 80,
-      "latih_r": 0.13,
+      "latih_r": 0.12,
       "n_latih": 210,
       "uji_r": -0.19,
-      "n_uji": 38
+      "n_uji": 27
      },
      {
       "batas": 85,
-      "latih_r": 0.14,
-      "n_latih": 205,
+      "latih_r": 0.11,
+      "n_latih": 199,
       "uji_r": -0.19,
-      "n_uji": 38
+      "n_uji": 27
      },
      {
       "batas": 90,
-      "latih_r": 0.11,
-      "n_latih": 167,
-      "uji_r": -0.27,
-      "n_uji": 33
+      "latih_r": 0.12,
+      "n_latih": 170,
+      "uji_r": -0.25,
+      "n_uji": 24
+     }
+    ]
+   }
+  },
+  "o_pocket_pivot_vol_normal_c53b71fd": {
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Volatilitas IHSG normal+",
+   "NAIK": {
+    "status": "aktif",
+    "n": 29,
+    "win_rate": 55.2,
+    "rata_r": 0.3,
+    "profit_factor": 2.12,
+    "dasar": "29 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "aktif",
+    "n": 19,
+    "win_rate": 52.6,
+    "rata_r": 0.32,
+    "profit_factor": 1.32,
+    "dasar": "19 trade saat IHSG sideways"
+   },
+   "TURUN": {
+    "status": "hati",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 48,
+    "win_rate": 54.2,
+    "rata_r": 0.3,
+    "profit_factor": 1.67
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.43,
+     "n_latih": 117,
+     "uji_r": 0.08,
+     "n_uji": 29
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.43,
+      "n_latih": 117,
+      "uji_r": 0.08,
+      "n_uji": 29
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.42,
+      "n_latih": 116,
+      "uji_r": -0.02,
+      "n_uji": 26
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.43,
+      "n_latih": 113,
+      "uji_r": 0.02,
+      "n_uji": 25
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.4,
+      "n_latih": 76,
+      "uji_r": -0.01,
+      "n_uji": 22
      }
     ]
    }
@@ -1252,20 +947,20 @@
   "n_pullback_dangkal": {
    "nama": "Eksperimen · Pullback Dangkal di Tren Kuat",
    "NAIK": {
-    "status": "istirahat",
-    "n": 80,
-    "win_rate": 36.2,
-    "rata_r": -0.23,
-    "profit_factor": 0.65,
-    "dasar": "80 trade saat IHSG uptrend"
+    "status": "hati",
+    "n": 76,
+    "win_rate": 38.2,
+    "rata_r": -0.19,
+    "profit_factor": 0.71,
+    "dasar": "76 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 89,
-    "win_rate": 28.1,
-    "rata_r": -0.42,
-    "profit_factor": 0.43,
-    "dasar": "89 trade saat IHSG sideways"
+    "n": 90,
+    "win_rate": 26.7,
+    "rata_r": -0.45,
+    "profit_factor": 0.41,
+    "dasar": "90 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -1276,41 +971,41 @@
     "dasar": "34 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 203,
+    "n": 200,
     "win_rate": 30.5,
     "rata_r": -0.36,
-    "profit_factor": 0.51
+    "profit_factor": 0.52
    },
    "forward": {
-    "selesai": 9,
-    "terbuka": 0,
-    "win_rate": 11.1,
-    "rata_r": -1.02
+    "selesai": 12,
+    "terbuka": 2,
+    "win_rate": 8.3,
+    "rata_r": -1.08
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.31,
-     "n_latih": 241,
-     "uji_r": -0.44,
-     "n_uji": 34
+     "latih_r": -0.32,
+     "n_latih": 247,
+     "uji_r": -0.41,
+     "n_uji": 28
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.22,
-      "n_latih": 73,
-      "uji_r": -0.52,
-      "n_uji": 21
+      "latih_r": -0.24,
+      "n_latih": 75,
+      "uji_r": -0.46,
+      "n_uji": 19
      },
      {
       "batas": 80,
-      "latih_r": -0.2,
-      "n_latih": 70,
-      "uji_r": -0.42,
-      "n_uji": 17
+      "latih_r": -0.23,
+      "n_latih": 72,
+      "uji_r": -0.33,
+      "n_uji": 15
      },
      {
       "batas": 85,
@@ -1341,11 +1036,11 @@
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 9,
-    "win_rate": 55.6,
-    "rata_r": 0.46,
-    "profit_factor": 2.55,
-    "dasar": "sampel kecil (9 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 10,
+    "win_rate": 50.0,
+    "rata_r": 0.31,
+    "profit_factor": 1.82,
+    "dasar": "sampel kecil (10 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "TURUN": {
     "status": "istirahat",
@@ -1356,55 +1051,55 @@
     "dasar": "sampel kecil (5 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 35,
-    "win_rate": 37.1,
-    "rata_r": -0.21,
-    "profit_factor": 0.69
+    "n": 36,
+    "win_rate": 36.1,
+    "rata_r": -0.23,
+    "profit_factor": 0.66
    },
    "forward": {
-    "selesai": 0,
-    "terbuka": 2,
-    "win_rate": null,
-    "rata_r": null
+    "selesai": 1,
+    "terbuka": 1,
+    "win_rate": 0.0,
+    "rata_r": -1.08
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.42,
-     "n_latih": 49,
-     "uji_r": -0.27,
-     "n_uji": 13
+     "latih_r": -0.39,
+     "n_latih": 51,
+     "uji_r": -0.42,
+     "n_uji": 11
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.49,
-      "n_latih": 47,
-      "uji_r": -0.2,
-      "n_uji": 12
-     },
-     {
-      "batas": 80,
-      "latih_r": -0.6,
-      "n_latih": 39,
-      "uji_r": -0.04,
-      "n_uji": 11
-     },
-     {
-      "batas": 85,
-      "latih_r": -0.64,
-      "n_latih": 35,
-      "uji_r": -0.06,
+      "latih_r": -0.44,
+      "n_latih": 49,
+      "uji_r": -0.35,
       "n_uji": 10
      },
      {
-      "batas": 90,
-      "latih_r": -0.75,
-      "n_latih": 26,
-      "uji_r": -0.13,
+      "batas": 80,
+      "latih_r": -0.54,
+      "n_latih": 41,
+      "uji_r": -0.18,
       "n_uji": 9
+     },
+     {
+      "batas": 85,
+      "latih_r": -0.6,
+      "n_latih": 36,
+      "uji_r": -0.18,
+      "n_uji": 9
+     },
+     {
+      "batas": 90,
+      "latih_r": -0.69,
+      "n_latih": 27,
+      "uji_r": -0.27,
+      "n_uji": 8
      }
     ]
    }
@@ -1413,11 +1108,11 @@
    "nama": "Eksperimen · Akumulasi Senyap Dekat Puncak",
    "NAIK": {
     "status": "istirahat",
-    "n": 29,
-    "win_rate": 17.2,
-    "rata_r": -0.28,
-    "profit_factor": 0.67,
-    "dasar": "29 trade saat IHSG uptrend"
+    "n": 28,
+    "win_rate": 14.3,
+    "rata_r": -0.4,
+    "profit_factor": 0.37,
+    "dasar": "28 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
@@ -1429,17 +1124,17 @@
    },
    "TURUN": {
     "status": "istirahat",
-    "n": 36,
-    "win_rate": 30.6,
+    "n": 37,
+    "win_rate": 29.7,
     "rata_r": -0.21,
-    "profit_factor": 0.39,
-    "dasar": "36 trade saat IHSG downtrend"
+    "profit_factor": 0.38,
+    "dasar": "37 trade saat IHSG downtrend"
    },
    "12_bulan": {
     "n": 111,
-    "win_rate": 20.7,
-    "rata_r": -0.24,
-    "profit_factor": 0.46
+    "win_rate": 19.8,
+    "rata_r": -0.27,
+    "profit_factor": 0.35
    },
    "forward": {
     "selesai": 1,
@@ -1452,39 +1147,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.06,
-     "n_latih": 188,
+     "latih_r": 0.05,
+     "n_latih": 189,
      "uji_r": -0.44,
-     "n_uji": 28
+     "n_uji": 27
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.08,
-      "n_latih": 179,
+      "latih_r": 0.07,
+      "n_latih": 180,
       "uji_r": -0.44,
-      "n_uji": 27
+      "n_uji": 26
      },
      {
       "batas": 80,
       "latih_r": 0.12,
-      "n_latih": 149,
-      "uji_r": -0.39,
-      "n_uji": 21
+      "n_latih": 151,
+      "uji_r": -0.41,
+      "n_uji": 19
      },
      {
       "batas": 85,
       "latih_r": 0.14,
-      "n_latih": 126,
-      "uji_r": -0.42,
-      "n_uji": 15
+      "n_latih": 128,
+      "uji_r": -0.45,
+      "n_uji": 13
      },
      {
       "batas": 90,
-      "latih_r": 0.14,
-      "n_latih": 102,
-      "uji_r": -0.27,
-      "n_uji": 8
+      "latih_r": 0.13,
+      "n_latih": 104,
+      "uji_r": -0.29,
+      "n_uji": 6
      }
     ]
    }
@@ -1523,7 +1218,7 @@
    },
    "forward": {
     "selesai": 0,
-    "terbuka": 5,
+    "terbuka": 7,
     "win_rate": null,
     "rata_r": null
    },
@@ -1532,16 +1227,16 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.15,
-     "n_latih": 115,
+     "latih_r": -0.2,
+     "n_latih": 110,
      "uji_r": -0.93,
      "n_uji": 22
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.07,
-      "n_latih": 103,
+      "latih_r": -0.12,
+      "n_latih": 98,
       "uji_r": -0.93,
       "n_uji": 21
      },
@@ -1581,11 +1276,11 @@
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 18,
-    "win_rate": 27.8,
-    "rata_r": -0.5,
-    "profit_factor": 0.31,
-    "dasar": "18 trade saat IHSG sideways"
+    "n": 19,
+    "win_rate": 26.3,
+    "rata_r": -0.49,
+    "profit_factor": 0.3,
+    "dasar": "19 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -1596,12 +1291,17 @@
     "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 26,
-    "win_rate": 23.1,
-    "rata_r": -0.52,
+    "n": 27,
+    "win_rate": 22.2,
+    "rata_r": -0.51,
     "profit_factor": 0.3
    },
-   "forward": null,
+   "forward": {
+    "selesai": 1,
+    "terbuka": 0,
+    "win_rate": 0.0,
+    "rata_r": -0.34
+   },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
@@ -1648,11 +1348,11 @@
    "nama": "Eksperimen · Momentum 20 Hari Moderat",
    "NAIK": {
     "status": "istirahat",
-    "n": 53,
-    "win_rate": 9.4,
+    "n": 51,
+    "win_rate": 9.8,
     "rata_r": -0.48,
     "profit_factor": 0.18,
-    "dasar": "53 trade saat IHSG uptrend"
+    "dasar": "51 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "aktif",
@@ -1664,21 +1364,21 @@
    },
    "TURUN": {
     "status": "istirahat",
-    "n": 45,
-    "win_rate": 8.9,
-    "rata_r": -0.46,
-    "profit_factor": 0.07,
-    "dasar": "45 trade saat IHSG downtrend"
+    "n": 46,
+    "win_rate": 10.9,
+    "rata_r": -0.45,
+    "profit_factor": 0.09,
+    "dasar": "46 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 182,
-    "win_rate": 18.1,
-    "rata_r": -0.25,
-    "profit_factor": 0.44
+    "n": 181,
+    "win_rate": 18.8,
+    "rata_r": -0.24,
+    "profit_factor": 0.45
    },
    "forward": {
     "selesai": 6,
-    "terbuka": 4,
+    "terbuka": 7,
     "win_rate": 0.0,
     "rata_r": -0.7
    },
@@ -1688,38 +1388,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.15,
-     "n_latih": 298,
-     "uji_r": -0.49,
-     "n_uji": 48
+     "n_latih": 299,
+     "uji_r": -0.47,
+     "n_uji": 47
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.17,
-      "n_latih": 263,
-      "uji_r": -0.46,
-      "n_uji": 46
+      "n_latih": 264,
+      "uji_r": -0.45,
+      "n_uji": 45
      },
      {
       "batas": 80,
       "latih_r": 0.2,
-      "n_latih": 224,
+      "n_latih": 226,
       "uji_r": -0.45,
-      "n_uji": 38
+      "n_uji": 36
      },
      {
       "batas": 85,
       "latih_r": 0.14,
-      "n_latih": 180,
-      "uji_r": -0.43,
-      "n_uji": 28
+      "n_latih": 181,
+      "uji_r": -0.42,
+      "n_uji": 27
      },
      {
       "batas": 90,
-      "latih_r": 0.18,
-      "n_latih": 139,
-      "uji_r": -0.46,
-      "n_uji": 16
+      "latih_r": 0.17,
+      "n_latih": 140,
+      "uji_r": -0.45,
+      "n_uji": 15
      }
     ]
    }
@@ -1727,20 +1427,20 @@
   "n_tren_tenang": {
    "nama": "Eksperimen · Tren Naik yang Tenang",
    "NAIK": {
-    "status": "hati",
-    "n": 60,
-    "win_rate": 40.0,
-    "rata_r": -0.16,
-    "profit_factor": 0.73,
-    "dasar": "60 trade saat IHSG uptrend"
+    "status": "istirahat",
+    "n": 56,
+    "win_rate": 35.7,
+    "rata_r": -0.25,
+    "profit_factor": 0.47,
+    "dasar": "56 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 76,
-    "win_rate": 34.2,
+    "n": 74,
+    "win_rate": 35.1,
     "rata_r": -0.3,
-    "profit_factor": 0.46,
-    "dasar": "76 trade saat IHSG sideways"
+    "profit_factor": 0.49,
+    "dasar": "74 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "hati",
@@ -1751,10 +1451,10 @@
     "dasar": "49 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 185,
-    "win_rate": 35.7,
-    "rata_r": -0.21,
-    "profit_factor": 0.58
+    "n": 179,
+    "win_rate": 34.6,
+    "rata_r": -0.24,
+    "profit_factor": 0.48
    },
    "forward": {
     "selesai": 0,
@@ -1767,39 +1467,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.12,
-     "n_latih": 338,
-     "uji_r": -0.25,
-     "n_uji": 49
+     "latih_r": 0.13,
+     "n_latih": 342,
+     "uji_r": -0.34,
+     "n_uji": 44
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.13,
-      "n_latih": 334,
-      "uji_r": -0.24,
-      "n_uji": 48
+      "n_latih": 338,
+      "uji_r": -0.32,
+      "n_uji": 43
      },
      {
       "batas": 80,
-      "latih_r": 0.13,
-      "n_latih": 278,
-      "uji_r": -0.2,
-      "n_uji": 36
+      "latih_r": 0.14,
+      "n_latih": 283,
+      "uji_r": -0.31,
+      "n_uji": 31
      },
      {
       "batas": 85,
       "latih_r": 0.16,
-      "n_latih": 263,
-      "uji_r": -0.27,
-      "n_uji": 34
+      "n_latih": 268,
+      "uji_r": -0.41,
+      "n_uji": 29
      },
      {
       "batas": 90,
-      "latih_r": 0.17,
-      "n_latih": 199,
-      "uji_r": 0.25,
-      "n_uji": 15
+      "latih_r": 0.18,
+      "n_latih": 204,
+      "uji_r": 0.13,
+      "n_uji": 10
      }
     ]
    }
@@ -1808,16 +1508,16 @@
    "nama": "Eksperimen · Higher Low Setelah Koreksi",
    "NAIK": {
     "status": "hati",
-    "n": 82,
-    "win_rate": 36.6,
+    "n": 78,
+    "win_rate": 35.9,
     "rata_r": -0.08,
-    "profit_factor": 0.94,
-    "dasar": "82 trade saat IHSG uptrend"
+    "profit_factor": 0.93,
+    "dasar": "78 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
     "n": 94,
-    "win_rate": 43.6,
+    "win_rate": 42.6,
     "rata_r": -0.06,
     "profit_factor": 0.89,
     "dasar": "94 trade saat IHSG sideways"
@@ -1831,55 +1531,55 @@
     "dasar": "88 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 264,
-    "win_rate": 34.8,
+    "n": 260,
+    "win_rate": 34.2,
     "rata_r": -0.2,
-    "profit_factor": 0.72
+    "profit_factor": 0.71
    },
    "forward": {
-    "selesai": 5,
+    "selesai": 6,
     "terbuka": 4,
-    "win_rate": 40.0,
-    "rata_r": -0.04
+    "win_rate": 33.3,
+    "rata_r": -0.1
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.07,
-     "n_latih": 441,
-     "uji_r": -0.27,
-     "n_uji": 74
+     "latih_r": 0.08,
+     "n_latih": 447,
+     "uji_r": -0.35,
+     "n_uji": 70
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.07,
-      "n_latih": 428,
-      "uji_r": -0.26,
-      "n_uji": 71
+      "latih_r": 0.08,
+      "n_latih": 434,
+      "uji_r": -0.35,
+      "n_uji": 67
      },
      {
       "batas": 80,
-      "latih_r": 0.1,
-      "n_latih": 350,
-      "uji_r": -0.15,
-      "n_uji": 50
+      "latih_r": 0.11,
+      "n_latih": 356,
+      "uji_r": -0.26,
+      "n_uji": 45
      },
      {
       "batas": 85,
-      "latih_r": 0.12,
-      "n_latih": 327,
-      "uji_r": -0.13,
-      "n_uji": 49
+      "latih_r": 0.14,
+      "n_latih": 333,
+      "uji_r": -0.24,
+      "n_uji": 44
      },
      {
       "batas": 90,
-      "latih_r": 0.12,
-      "n_latih": 245,
-      "uji_r": -0.1,
-      "n_uji": 32
+      "latih_r": 0.13,
+      "n_latih": 251,
+      "uji_r": -0.29,
+      "n_uji": 26
      }
     ]
    }
@@ -1888,11 +1588,11 @@
    "nama": "Eksperimen · Big Cap Tertinggal",
    "NAIK": {
     "status": "istirahat",
-    "n": 12,
-    "win_rate": 33.3,
-    "rata_r": -0.72,
-    "profit_factor": 0.25,
-    "dasar": "sampel kecil (12 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 11,
+    "win_rate": 27.3,
+    "rata_r": -0.8,
+    "profit_factor": 0.24,
+    "dasar": "sampel kecil (11 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "SAMPING": {
     "status": "istirahat",
@@ -1911,12 +1611,17 @@
     "dasar": "sampel kecil (1 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 27,
-    "win_rate": 33.3,
-    "rata_r": -0.47,
+    "n": 26,
+    "win_rate": 30.8,
+    "rata_r": -0.49,
     "profit_factor": 0.38
    },
-   "forward": null,
+   "forward": {
+    "selesai": 0,
+    "terbuka": 1,
+    "win_rate": null,
+    "rata_r": null
+   },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
@@ -1963,11 +1668,11 @@
    "nama": "Eksperimen · Tembus High 52 Minggu",
    "NAIK": {
     "status": "istirahat",
-    "n": 32,
-    "win_rate": 15.6,
-    "rata_r": -0.47,
-    "profit_factor": 0.06,
-    "dasar": "32 trade saat IHSG uptrend"
+    "n": 31,
+    "win_rate": 12.9,
+    "rata_r": -0.49,
+    "profit_factor": 0.05,
+    "dasar": "31 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
@@ -1979,11 +1684,11 @@
    },
    "TURUN": {
     "status": "istirahat",
-    "n": 16,
-    "win_rate": 12.5,
-    "rata_r": -0.48,
-    "profit_factor": 0.12,
-    "dasar": "16 trade saat IHSG downtrend"
+    "n": 17,
+    "win_rate": 17.6,
+    "rata_r": -0.43,
+    "profit_factor": 0.15,
+    "dasar": "17 trade saat IHSG downtrend"
    },
    "12_bulan": {
     "n": 67,
@@ -1997,39 +1702,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.33,
-     "n_latih": 156,
+     "latih_r": 0.32,
+     "n_latih": 158,
      "uji_r": -0.38,
-     "n_uji": 14
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.31,
-      "n_latih": 155,
+      "n_latih": 157,
       "uji_r": -0.38,
-      "n_uji": 14
+      "n_uji": 13
      },
      {
       "batas": 80,
-      "latih_r": 0.33,
-      "n_latih": 136,
-      "uji_r": -0.3,
-      "n_uji": 12
+      "latih_r": 0.32,
+      "n_latih": 138,
+      "uji_r": -0.35,
+      "n_uji": 10
      },
      {
       "batas": 85,
-      "latih_r": 0.32,
-      "n_latih": 117,
-      "uji_r": -0.25,
-      "n_uji": 11
+      "latih_r": 0.31,
+      "n_latih": 119,
+      "uji_r": -0.31,
+      "n_uji": 9
      },
      {
       "batas": 90,
-      "latih_r": 0.32,
-      "n_latih": 98,
-      "uji_r": -0.31,
-      "n_uji": 9
+      "latih_r": 0.31,
+      "n_latih": 100,
+      "uji_r": -0.39,
+      "n_uji": 7
      }
     ]
    }
@@ -2077,18 +1782,18 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 1.59,
-     "n_latih": 106,
-     "uji_r": -0.05,
-     "n_uji": 11
+     "latih_r": 1.64,
+     "n_latih": 107,
+     "uji_r": -0.8,
+     "n_uji": 10
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 1.66,
-      "n_latih": 91,
-      "uji_r": -0.13,
-      "n_uji": 9
+      "latih_r": 1.73,
+      "n_latih": 92,
+      "uji_r": -1.09,
+      "n_uji": 8
      },
      {
       "batas": 80,
@@ -2118,19 +1823,19 @@
    "nama": "Eksperimen · Pantulan Bawah Range",
    "NAIK": {
     "status": "istirahat",
-    "n": 4,
-    "win_rate": 75.0,
-    "rata_r": 1.34,
-    "profit_factor": 5.77,
-    "dasar": "sampel kecil (4 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 2,
+    "win_rate": 100.0,
+    "rata_r": 1.95,
+    "profit_factor": 99.0,
+    "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 120,
-    "win_rate": 29.2,
-    "rata_r": -0.33,
-    "profit_factor": 0.51,
-    "dasar": "120 trade saat IHSG sideways"
+    "n": 121,
+    "win_rate": 28.9,
+    "rata_r": -0.34,
+    "profit_factor": 0.5,
+    "dasar": "121 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -2141,16 +1846,16 @@
     "dasar": "sampel kecil (12 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 136,
-    "win_rate": 28.7,
-    "rata_r": -0.32,
-    "profit_factor": 0.5
+    "n": 135,
+    "win_rate": 28.1,
+    "rata_r": -0.34,
+    "profit_factor": 0.47
    },
    "forward": {
-    "selesai": 12,
-    "terbuka": 1,
-    "win_rate": 16.7,
-    "rata_r": -0.71
+    "selesai": 13,
+    "terbuka": 4,
+    "win_rate": 15.4,
+    "rata_r": -0.76
    },
    "siap_beli": {
     "siap_min": 70,
@@ -2197,20 +1902,20 @@
   "n_lonjakan_nilai_awal": {
    "nama": "Eksperimen · Lonjakan Nilai Transaksi Awal",
    "NAIK": {
-    "status": "hati",
-    "n": 38,
-    "win_rate": 34.2,
-    "rata_r": -0.18,
-    "profit_factor": 0.71,
-    "dasar": "38 trade saat IHSG uptrend"
+    "status": "istirahat",
+    "n": 35,
+    "win_rate": 31.4,
+    "rata_r": -0.24,
+    "profit_factor": 0.61,
+    "dasar": "35 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 39,
-    "win_rate": 35.9,
-    "rata_r": -0.23,
-    "profit_factor": 0.58,
-    "dasar": "39 trade saat IHSG sideways"
+    "n": 38,
+    "win_rate": 34.2,
+    "rata_r": -0.25,
+    "profit_factor": 0.57,
+    "dasar": "38 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -2221,14 +1926,14 @@
     "dasar": "21 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 98,
-    "win_rate": 30.6,
-    "rata_r": -0.32,
-    "profit_factor": 0.52
+    "n": 94,
+    "win_rate": 28.7,
+    "rata_r": -0.36,
+    "profit_factor": 0.48
    },
    "forward": {
     "selesai": 6,
-    "terbuka": 0,
+    "terbuka": 1,
     "win_rate": 16.7,
     "rata_r": -0.86
    },
@@ -2238,38 +1943,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": -0.28,
-     "n_latih": 90,
-     "uji_r": -0.6,
-     "n_uji": 18
+     "n_latih": 95,
+     "uji_r": -0.69,
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.12,
-      "n_latih": 72,
-      "uji_r": -0.47,
-      "n_uji": 14
+      "latih_r": -0.14,
+      "n_latih": 77,
+      "uji_r": -0.53,
+      "n_uji": 9
      },
      {
       "batas": 80,
       "latih_r": -0.16,
-      "n_latih": 50,
-      "uji_r": -0.31,
-      "n_uji": 11
-     },
-     {
-      "batas": 85,
-      "latih_r": -0.27,
-      "n_latih": 36,
-      "uji_r": -0.44,
+      "n_latih": 54,
+      "uji_r": -0.38,
       "n_uji": 7
      },
      {
-      "batas": 90,
+      "batas": 85,
       "latih_r": -0.26,
-      "n_latih": 24,
-      "uji_r": -0.34,
-      "n_uji": 6
+      "n_latih": 40,
+      "uji_r": -0.8,
+      "n_uji": 3
+     },
+     {
+      "batas": 90,
+      "latih_r": -0.25,
+      "n_latih": 28,
+      "uji_r": -0.67,
+      "n_uji": 2
      }
     ]
    }
@@ -2278,19 +1983,19 @@
    "nama": "Eksperimen · Momentum RSI Kuat",
    "NAIK": {
     "status": "istirahat",
-    "n": 63,
-    "win_rate": 31.7,
-    "rata_r": -0.26,
-    "profit_factor": 0.69,
-    "dasar": "63 trade saat IHSG uptrend"
+    "n": 61,
+    "win_rate": 31.1,
+    "rata_r": -0.29,
+    "profit_factor": 0.66,
+    "dasar": "61 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 40,
-    "win_rate": 35.0,
-    "rata_r": -0.17,
-    "profit_factor": 0.42,
-    "dasar": "40 trade saat IHSG sideways"
+    "n": 42,
+    "win_rate": 35.7,
+    "rata_r": -0.16,
+    "profit_factor": 0.43,
+    "dasar": "42 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -2303,8 +2008,8 @@
    "12_bulan": {
     "n": 142,
     "win_rate": 29.6,
-    "rata_r": -0.26,
-    "profit_factor": 0.51
+    "rata_r": -0.27,
+    "profit_factor": 0.5
    },
    "forward": {
     "selesai": 1,
@@ -2318,38 +2023,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.04,
-     "n_latih": 259,
-     "uji_r": -0.34,
-     "n_uji": 55
+     "n_latih": 264,
+     "uji_r": -0.39,
+     "n_uji": 51
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.04,
-      "n_latih": 254,
-      "uji_r": -0.33,
-      "n_uji": 53
+      "n_latih": 259,
+      "uji_r": -0.38,
+      "n_uji": 49
      },
      {
       "batas": 80,
       "latih_r": 0.09,
-      "n_latih": 221,
-      "uji_r": -0.33,
-      "n_uji": 47
+      "n_latih": 227,
+      "uji_r": -0.38,
+      "n_uji": 43
      },
      {
       "batas": 85,
       "latih_r": 0.1,
-      "n_latih": 212,
-      "uji_r": -0.31,
-      "n_uji": 46
+      "n_latih": 218,
+      "uji_r": -0.37,
+      "n_uji": 42
      },
      {
       "batas": 90,
-      "latih_r": 0.01,
-      "n_latih": 154,
-      "uji_r": -0.12,
-      "n_uji": 31
+      "latih_r": 0.02,
+      "n_latih": 160,
+      "uji_r": -0.19,
+      "n_uji": 25
      }
     ]
    }
@@ -2357,20 +2062,20 @@
   "n_tenang_sebelum_lanjut": {
    "nama": "Eksperimen · Tenang Sebelum Lanjut",
    "NAIK": {
-    "status": "istirahat",
-    "n": 66,
-    "win_rate": 33.3,
-    "rata_r": -0.21,
-    "profit_factor": 0.67,
-    "dasar": "66 trade saat IHSG uptrend"
+    "status": "hati",
+    "n": 65,
+    "win_rate": 33.8,
+    "rata_r": -0.19,
+    "profit_factor": 0.69,
+    "dasar": "65 trade saat IHSG uptrend"
    },
    "SAMPING": {
-    "status": "aktif",
-    "n": 55,
-    "win_rate": 41.8,
-    "rata_r": 0.02,
-    "profit_factor": 1.14,
-    "dasar": "55 trade saat IHSG sideways"
+    "status": "hati",
+    "n": 57,
+    "win_rate": 40.4,
+    "rata_r": -0.0,
+    "profit_factor": 1.07,
+    "dasar": "57 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -2381,55 +2086,55 @@
     "dasar": "30 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 151,
-    "win_rate": 32.5,
+    "n": 152,
+    "win_rate": 32.2,
     "rata_r": -0.26,
     "profit_factor": 0.59
    },
    "forward": {
-    "selesai": 8,
-    "terbuka": 7,
-    "win_rate": 12.5,
-    "rata_r": -0.87
+    "selesai": 10,
+    "terbuka": 8,
+    "win_rate": 10.0,
+    "rata_r": -0.82
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.26,
-     "n_latih": 146,
-     "uji_r": -0.14,
-     "n_uji": 40
+     "latih_r": -0.23,
+     "n_latih": 151,
+     "uji_r": -0.26,
+     "n_uji": 35
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.27,
-      "n_latih": 138,
-      "uji_r": -0.13,
-      "n_uji": 39
+      "latih_r": -0.24,
+      "n_latih": 143,
+      "uji_r": -0.24,
+      "n_uji": 34
      },
      {
       "batas": 80,
-      "latih_r": -0.29,
-      "n_latih": 107,
-      "uji_r": -0.17,
-      "n_uji": 30
+      "latih_r": -0.26,
+      "n_latih": 111,
+      "uji_r": -0.3,
+      "n_uji": 26
      },
      {
       "batas": 85,
-      "latih_r": -0.29,
-      "n_latih": 49,
-      "uji_r": -0.35,
-      "n_uji": 15
+      "latih_r": -0.24,
+      "n_latih": 52,
+      "uji_r": -0.61,
+      "n_uji": 12
      },
      {
       "batas": 90,
-      "latih_r": -0.26,
-      "n_latih": 35,
-      "uji_r": -0.38,
-      "n_uji": 13
+      "latih_r": -0.19,
+      "n_latih": 38,
+      "uji_r": -0.7,
+      "n_uji": 10
      }
     ]
    }
@@ -2454,23 +2159,23 @@
    },
    "TURUN": {
     "status": "istirahat",
-    "n": 87,
-    "win_rate": 18.4,
+    "n": 88,
+    "win_rate": 18.2,
     "rata_r": -0.36,
     "profit_factor": 0.24,
-    "dasar": "87 trade saat IHSG downtrend"
+    "dasar": "88 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 92,
-    "win_rate": 19.6,
+    "n": 93,
+    "win_rate": 19.4,
     "rata_r": -0.34,
     "profit_factor": 0.29
    },
    "forward": {
-    "selesai": 1,
-    "terbuka": 5,
+    "selesai": 2,
+    "terbuka": 4,
     "win_rate": 0.0,
-    "rata_r": -0.9
+    "rata_r": -0.69
    },
    "siap_beli": {
     "siap_min": 70,
@@ -2478,17 +2183,17 @@
     "dasar": {
      "batas": 70,
      "latih_r": -0.13,
-     "n_latih": 39,
-     "uji_r": -0.77,
-     "n_uji": 12
+     "n_latih": 38,
+     "uji_r": -0.72,
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": -0.12,
-      "n_latih": 37,
-      "uji_r": -0.77,
-      "n_uji": 12
+      "n_latih": 36,
+      "uji_r": -0.72,
+      "n_uji": 13
      },
      {
       "batas": 80,
@@ -2518,19 +2223,19 @@
    "nama": "Eksperimen · Koreksi dengan Volume Kering",
    "NAIK": {
     "status": "istirahat",
-    "n": 60,
-    "win_rate": 25.0,
-    "rata_r": -0.35,
-    "profit_factor": 0.6,
-    "dasar": "60 trade saat IHSG uptrend"
+    "n": 56,
+    "win_rate": 21.4,
+    "rata_r": -0.55,
+    "profit_factor": 0.39,
+    "dasar": "56 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 55,
-    "win_rate": 21.8,
+    "n": 53,
+    "win_rate": 18.9,
     "rata_r": 0.41,
-    "profit_factor": 0.46,
-    "dasar": "55 trade saat IHSG sideways"
+    "profit_factor": 0.45,
+    "dasar": "53 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -2541,34 +2246,34 @@
     "dasar": "36 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 151,
-    "win_rate": 21.2,
-    "rata_r": -0.16,
-    "profit_factor": 0.46
+    "n": 145,
+    "win_rate": 18.6,
+    "rata_r": -0.24,
+    "profit_factor": 0.38
    },
    "forward": {
-    "selesai": 4,
-    "terbuka": 6,
+    "selesai": 5,
+    "terbuka": 9,
     "win_rate": 0.0,
-    "rata_r": -0.84
+    "rata_r": -0.71
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.14,
-     "n_latih": 74,
-     "uji_r": -0.61,
-     "n_uji": 14
+     "latih_r": 0.12,
+     "n_latih": 75,
+     "uji_r": -0.58,
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.14,
-      "n_latih": 74,
-      "uji_r": -0.61,
-      "n_uji": 14
+      "latih_r": 0.12,
+      "n_latih": 75,
+      "uji_r": -0.58,
+      "n_uji": 13
      },
      {
       "batas": 80,
@@ -2681,11 +2386,11 @@
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 38,
-    "win_rate": 28.9,
-    "rata_r": -0.31,
-    "profit_factor": 0.59,
-    "dasar": "38 trade saat IHSG sideways"
+    "n": 37,
+    "win_rate": 27.0,
+    "rata_r": -0.38,
+    "profit_factor": 0.51,
+    "dasar": "37 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "hati",
@@ -2696,10 +2401,10 @@
     "dasar": "30 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 102,
-    "win_rate": 30.4,
-    "rata_r": -0.17,
-    "profit_factor": 0.79
+    "n": 101,
+    "win_rate": 29.7,
+    "rata_r": -0.19,
+    "profit_factor": 0.76
    },
    "forward": {
     "selesai": 4,
@@ -2708,43 +2413,43 @@
     "rata_r": -1.08
    },
    "siap_beli": {
-    "siap_min": 75,
-    "alasan": "skor ≥ 75 memperbaiki rata R dari -0.16 → -0.06 (latih, 145 trade) dan -0.02 → +0.12 (uji 4 bulan terakhir, 16 trade)",
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.16,
-     "n_latih": 170,
-     "uji_r": -0.02,
-     "n_uji": 20
+     "latih_r": -0.14,
+     "n_latih": 171,
+     "uji_r": -0.15,
+     "n_uji": 19
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.06,
-      "n_latih": 145,
-      "uji_r": 0.12,
-      "n_uji": 16
+      "latih_r": -0.05,
+      "n_latih": 146,
+      "uji_r": -0.03,
+      "n_uji": 15
      },
      {
       "batas": 80,
-      "latih_r": -0.14,
-      "n_latih": 125,
-      "uji_r": 0.29,
-      "n_uji": 14
+      "latih_r": -0.12,
+      "n_latih": 126,
+      "uji_r": 0.14,
+      "n_uji": 13
      },
      {
       "batas": 85,
-      "latih_r": -0.17,
-      "n_latih": 114,
-      "uji_r": 0.52,
-      "n_uji": 12
+      "latih_r": -0.15,
+      "n_latih": 115,
+      "uji_r": 0.36,
+      "n_uji": 11
      },
      {
       "batas": 90,
-      "latih_r": -0.04,
-      "n_latih": 64,
-      "uji_r": 0.6,
-      "n_uji": 11
+      "latih_r": -0.01,
+      "n_latih": 65,
+      "uji_r": 0.43,
+      "n_uji": 10
      }
     ]
    }
@@ -2753,11 +2458,11 @@
    "nama": "Eksperimen · Konsolidasi Ketat di Zona Aman",
    "NAIK": {
     "status": "aktif",
-    "n": 30,
-    "win_rate": 36.7,
-    "rata_r": 0.24,
-    "profit_factor": 1.38,
-    "dasar": "30 trade saat IHSG uptrend"
+    "n": 27,
+    "win_rate": 37.0,
+    "rata_r": 0.23,
+    "profit_factor": 1.33,
+    "dasar": "27 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
@@ -2776,14 +2481,14 @@
     "dasar": "sampel kecil (8 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 61,
-    "win_rate": 29.5,
-    "rata_r": 0.01,
-    "profit_factor": 1.09
+    "n": 58,
+    "win_rate": 29.3,
+    "rata_r": -0.01,
+    "profit_factor": 1.05
    },
    "forward": {
     "selesai": 1,
-    "terbuka": 1,
+    "terbuka": 2,
     "win_rate": 0.0,
     "rata_r": -1.08
    },
@@ -2793,38 +2498,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": -0.22,
-     "n_latih": 42,
-     "uji_r": -0.28,
-     "n_uji": 3
+     "n_latih": 44,
+     "uji_r": -0.63,
+     "n_uji": 1
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.24,
-      "n_latih": 33,
-      "uji_r": -0.11,
-      "n_uji": 2
+      "latih_r": -0.23,
+      "n_latih": 35,
+      "uji_r": null,
+      "n_uji": 0
      },
      {
       "batas": 80,
-      "latih_r": -0.15,
-      "n_latih": 15,
-      "uji_r": -0.58,
-      "n_uji": 1
+      "latih_r": -0.18,
+      "n_latih": 16,
+      "uji_r": null,
+      "n_uji": 0
      },
      {
       "batas": 85,
-      "latih_r": -0.45,
-      "n_latih": 7,
-      "uji_r": -0.58,
-      "n_uji": 1
+      "latih_r": -0.47,
+      "n_latih": 8,
+      "uji_r": null,
+      "n_uji": 0
      },
      {
       "batas": 90,
-      "latih_r": -0.35,
-      "n_latih": 3,
-      "uji_r": -0.58,
-      "n_uji": 1
+      "latih_r": -0.4,
+      "n_latih": 4,
+      "uji_r": null,
+      "n_uji": 0
      }
     ]
    }
@@ -2833,19 +2538,19 @@
    "nama": "Eksperimen · Momentum Awal Pasca Basing",
    "NAIK": {
     "status": "istirahat",
-    "n": 27,
-    "win_rate": 11.1,
-    "rata_r": -0.68,
-    "profit_factor": 0.26,
-    "dasar": "27 trade saat IHSG uptrend"
+    "n": 25,
+    "win_rate": 12.0,
+    "rata_r": -0.67,
+    "profit_factor": 0.28,
+    "dasar": "25 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "aktif",
-    "n": 15,
-    "win_rate": 46.7,
-    "rata_r": 0.3,
-    "profit_factor": 1.59,
-    "dasar": "15 trade saat IHSG sideways"
+    "n": 16,
+    "win_rate": 50.0,
+    "rata_r": 0.29,
+    "profit_factor": 1.61,
+    "dasar": "16 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -2856,10 +2561,10 @@
     "dasar": "sampel kecil (3 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 45,
-    "win_rate": 24.4,
-    "rata_r": -0.35,
-    "profit_factor": 0.53
+    "n": 44,
+    "win_rate": 27.3,
+    "rata_r": -0.32,
+    "profit_factor": 0.56
    },
    "forward": {
     "selesai": 1,
@@ -2872,18 +2577,18 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.16,
-     "n_latih": 33,
-     "uji_r": -0.55,
-     "n_uji": 9
+     "latih_r": -0.09,
+     "n_latih": 35,
+     "uji_r": -0.98,
+     "n_uji": 7
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.21,
-      "n_latih": 20,
-      "uji_r": -0.44,
-      "n_uji": 7
+      "latih_r": 0.28,
+      "n_latih": 22,
+      "uji_r": -1.0,
+      "n_uji": 5
      },
      {
       "batas": 80,
@@ -2988,19 +2693,19 @@
    "nama": "Eksperimen · Kenaikan Stabil Dengan Likuiditas",
    "NAIK": {
     "status": "hati",
-    "n": 74,
-    "win_rate": 36.5,
-    "rata_r": -0.15,
-    "profit_factor": 0.73,
-    "dasar": "74 trade saat IHSG uptrend"
+    "n": 70,
+    "win_rate": 34.3,
+    "rata_r": -0.19,
+    "profit_factor": 0.66,
+    "dasar": "70 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
-    "n": 118,
-    "win_rate": 34.7,
+    "n": 119,
+    "win_rate": 34.5,
     "rata_r": -0.21,
     "profit_factor": 0.54,
-    "dasar": "118 trade saat IHSG sideways"
+    "dasar": "119 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -3011,55 +2716,55 @@
     "dasar": "79 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 271,
-    "win_rate": 31.4,
-    "rata_r": -0.28,
-    "profit_factor": 0.54
+    "n": 268,
+    "win_rate": 30.6,
+    "rata_r": -0.3,
+    "profit_factor": 0.51
    },
    "forward": {
-    "selesai": 15,
-    "terbuka": 4,
+    "selesai": 18,
+    "terbuka": 5,
     "win_rate": 0.0,
-    "rata_r": -0.89
+    "rata_r": -0.87
    },
    "siap_beli": {
     "siap_min": 70,
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.08,
-     "n_latih": 371,
-     "uji_r": -0.54,
-     "n_uji": 54
+     "latih_r": -0.07,
+     "n_latih": 375,
+     "uji_r": -0.63,
+     "n_uji": 50
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": -0.06,
-      "n_latih": 317,
-      "uji_r": -0.61,
-      "n_uji": 41
+      "n_latih": 321,
+      "uji_r": -0.74,
+      "n_uji": 37
      },
      {
       "batas": 80,
-      "latih_r": -0.07,
-      "n_latih": 273,
-      "uji_r": -0.6,
-      "n_uji": 30
+      "latih_r": -0.06,
+      "n_latih": 277,
+      "uji_r": -0.78,
+      "n_uji": 26
      },
      {
       "batas": 85,
-      "latih_r": -0.07,
-      "n_latih": 208,
-      "uji_r": -0.65,
-      "n_uji": 25
+      "latih_r": -0.06,
+      "n_latih": 212,
+      "uji_r": -0.87,
+      "n_uji": 21
      },
      {
       "batas": 90,
-      "latih_r": -0.09,
-      "n_latih": 150,
-      "uji_r": -0.66,
-      "n_uji": 23
+      "latih_r": -0.08,
+      "n_latih": 154,
+      "uji_r": -0.91,
+      "n_uji": 19
      }
     ]
    }
@@ -3067,19 +2772,19 @@
   "n_ai_bounce_ma150_volume_konfirmasi": {
    "nama": "Eksperimen · Bounce MA150 Volume Konfirmasi",
    "NAIK": {
-    "status": "hati",
-    "n": 12,
-    "win_rate": 25.0,
-    "rata_r": -0.25,
-    "profit_factor": 0.64,
-    "dasar": "sampel kecil (12 trade) — memakai hasil 12 bulan keseluruhan"
+    "status": "istirahat",
+    "n": 11,
+    "win_rate": 18.2,
+    "rata_r": -0.49,
+    "profit_factor": 0.15,
+    "dasar": "sampel kecil (11 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "SAMPING": {
     "status": "istirahat",
     "n": 25,
     "win_rate": 28.0,
-    "rata_r": -0.25,
-    "profit_factor": 0.63,
+    "rata_r": -0.23,
+    "profit_factor": 0.62,
     "dasar": "25 trade saat IHSG sideways"
    },
    "TURUN": {
@@ -3091,10 +2796,10 @@
     "dasar": "34 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 71,
-    "win_rate": 31.0,
-    "rata_r": -0.19,
-    "profit_factor": 0.52
+    "n": 70,
+    "win_rate": 30.0,
+    "rata_r": -0.22,
+    "profit_factor": 0.46
    },
    "forward": null,
    "siap_beli": {
@@ -3143,11 +2848,11 @@
    "nama": "Eksperimen · Kenaikan Bertahap Strong Trend",
    "NAIK": {
     "status": "hati",
-    "n": 38,
-    "win_rate": 47.4,
-    "rata_r": -0.01,
-    "profit_factor": 1.25,
-    "dasar": "38 trade saat IHSG uptrend"
+    "n": 37,
+    "win_rate": 48.6,
+    "rata_r": -0.0,
+    "profit_factor": 1.26,
+    "dasar": "37 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
@@ -3166,14 +2871,14 @@
     "dasar": "17 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 81,
-    "win_rate": 39.5,
+    "n": 80,
+    "win_rate": 40.0,
     "rata_r": -0.18,
-    "profit_factor": 0.88
+    "profit_factor": 0.89
    },
    "forward": {
     "selesai": 1,
-    "terbuka": 1,
+    "terbuka": 2,
     "win_rate": 0.0,
     "rata_r": -2.99
    },
@@ -3182,39 +2887,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.12,
-     "n_latih": 127,
-     "uji_r": -0.17,
-     "n_uji": 40
+     "latih_r": 0.14,
+     "n_latih": 131,
+     "uji_r": -0.27,
+     "n_uji": 36
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.11,
-      "n_latih": 125,
-      "uji_r": -0.23,
-      "n_uji": 39
+      "latih_r": 0.13,
+      "n_latih": 129,
+      "uji_r": -0.33,
+      "n_uji": 35
      },
      {
       "batas": 80,
-      "latih_r": 0.13,
-      "n_latih": 108,
-      "uji_r": -0.17,
-      "n_uji": 33
+      "latih_r": 0.15,
+      "n_latih": 112,
+      "uji_r": -0.29,
+      "n_uji": 29
      },
      {
       "batas": 85,
-      "latih_r": 0.11,
-      "n_latih": 105,
-      "uji_r": -0.15,
-      "n_uji": 32
+      "latih_r": 0.14,
+      "n_latih": 109,
+      "uji_r": -0.26,
+      "n_uji": 28
      },
      {
       "batas": 90,
-      "latih_r": 0.07,
-      "n_latih": 79,
-      "uji_r": -0.0,
-      "n_uji": 23
+      "latih_r": 0.1,
+      "n_latih": 83,
+      "uji_r": -0.14,
+      "n_uji": 19
      }
     ]
    }
@@ -3303,19 +3008,19 @@
    "nama": "Eksperimen · MA5 Cross MA20 Fresh Momentum",
    "NAIK": {
     "status": "istirahat",
-    "n": 80,
-    "win_rate": 31.2,
-    "rata_r": -0.28,
-    "profit_factor": 0.72,
-    "dasar": "80 trade saat IHSG uptrend"
+    "n": 76,
+    "win_rate": 30.3,
+    "rata_r": -0.31,
+    "profit_factor": 0.68,
+    "dasar": "76 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 120,
-    "win_rate": 37.5,
-    "rata_r": -0.11,
-    "profit_factor": 0.68,
-    "dasar": "120 trade saat IHSG sideways"
+    "n": 119,
+    "win_rate": 37.0,
+    "rata_r": -0.13,
+    "profit_factor": 0.66,
+    "dasar": "119 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -3326,15 +3031,15 @@
     "dasar": "79 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 279,
-    "win_rate": 34.4,
-    "rata_r": -0.21,
-    "profit_factor": 0.72
+    "n": 274,
+    "win_rate": 33.9,
+    "rata_r": -0.22,
+    "profit_factor": 0.7
    },
    "forward": {
-    "selesai": 8,
-    "terbuka": 5,
-    "win_rate": 25.0,
+    "selesai": 9,
+    "terbuka": 6,
+    "win_rate": 22.2,
     "rata_r": -0.25
    },
    "siap_beli": {
@@ -3343,38 +3048,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.02,
-     "n_latih": 501,
-     "uji_r": -0.38,
-     "n_uji": 75
+     "n_latih": 507,
+     "uji_r": -0.41,
+     "n_uji": 70
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.03,
-      "n_latih": 444,
-      "uji_r": -0.35,
-      "n_uji": 64
+      "n_latih": 450,
+      "uji_r": -0.38,
+      "n_uji": 59
      },
      {
       "batas": 80,
       "latih_r": 0.02,
-      "n_latih": 400,
-      "uji_r": -0.29,
-      "n_uji": 52
+      "n_latih": 406,
+      "uji_r": -0.32,
+      "n_uji": 47
      },
      {
       "batas": 85,
       "latih_r": 0.0,
-      "n_latih": 296,
-      "uji_r": -0.22,
-      "n_uji": 43
+      "n_latih": 302,
+      "uji_r": -0.25,
+      "n_uji": 37
      },
      {
       "batas": 90,
       "latih_r": -0.04,
-      "n_latih": 222,
-      "uji_r": -0.17,
-      "n_uji": 29
+      "n_latih": 228,
+      "uji_r": -0.22,
+      "n_uji": 23
      }
     ]
    }
@@ -3383,11 +3088,11 @@
    "nama": "Eksperimen · Kepemimpinan Relatif Pasar Sideways",
    "NAIK": {
     "status": "hati",
-    "n": 6,
+    "n": 4,
     "win_rate": 50.0,
-    "rata_r": 0.36,
-    "profit_factor": 3.5,
-    "dasar": "sampel kecil (6 trade) — memakai hasil 12 bulan keseluruhan"
+    "rata_r": -0.06,
+    "profit_factor": 1.01,
+    "dasar": "sampel kecil (4 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "SAMPING": {
     "status": "hati",
@@ -3406,14 +3111,14 @@
     "dasar": "sampel kecil (9 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 86,
-    "win_rate": 24.4,
-    "rata_r": -0.15,
-    "profit_factor": 0.74
+    "n": 84,
+    "win_rate": 23.8,
+    "rata_r": -0.18,
+    "profit_factor": 0.66
    },
    "forward": {
     "selesai": 0,
-    "terbuka": 3,
+    "terbuka": 4,
     "win_rate": null,
     "rata_r": null
    },
@@ -3554,16 +3259,16 @@
    },
    "TURUN": {
     "status": "istirahat",
-    "n": 13,
-    "win_rate": 15.4,
-    "rata_r": -0.44,
+    "n": 14,
+    "win_rate": 14.3,
+    "rata_r": -0.41,
     "profit_factor": 0.15,
-    "dasar": "sampel kecil (13 trade) — memakai hasil 12 bulan keseluruhan"
+    "dasar": "sampel kecil (14 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 67,
-    "win_rate": 22.4,
-    "rata_r": -0.28,
+    "n": 68,
+    "win_rate": 22.1,
+    "rata_r": -0.27,
     "profit_factor": 0.31
    },
    "forward": null,
@@ -3573,38 +3278,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.09,
-     "n_latih": 140,
-     "uji_r": -0.43,
-     "n_uji": 20
+     "n_latih": 142,
+     "uji_r": -0.46,
+     "n_uji": 19
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.1,
-      "n_latih": 135,
-      "uji_r": -0.43,
-      "n_uji": 20
+      "n_latih": 137,
+      "uji_r": -0.46,
+      "n_uji": 19
      },
      {
       "batas": 80,
       "latih_r": 0.13,
-      "n_latih": 121,
-      "uji_r": -0.41,
-      "n_uji": 18
+      "n_latih": 123,
+      "uji_r": -0.47,
+      "n_uji": 16
      },
      {
       "batas": 85,
       "latih_r": 0.12,
-      "n_latih": 98,
-      "uji_r": -0.38,
-      "n_uji": 15
+      "n_latih": 100,
+      "uji_r": -0.44,
+      "n_uji": 13
      },
      {
       "batas": 90,
-      "latih_r": 0.18,
-      "n_latih": 78,
-      "uji_r": -0.4,
-      "n_uji": 13
+      "latih_r": 0.17,
+      "n_latih": 80,
+      "uji_r": -0.47,
+      "n_uji": 11
      }
     ]
    }
@@ -3613,19 +3318,19 @@
    "nama": "Eksperimen · Koreksi Terbatas di Zona Kuat",
    "NAIK": {
     "status": "istirahat",
-    "n": 64,
-    "win_rate": 23.4,
+    "n": 62,
+    "win_rate": 22.6,
     "rata_r": -0.38,
-    "profit_factor": 0.55,
-    "dasar": "64 trade saat IHSG uptrend"
+    "profit_factor": 0.56,
+    "dasar": "62 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 70,
-    "win_rate": 28.6,
-    "rata_r": 0.5,
-    "profit_factor": 0.78,
-    "dasar": "70 trade saat IHSG sideways"
+    "n": 69,
+    "win_rate": 27.5,
+    "rata_r": 0.49,
+    "profit_factor": 0.75,
+    "dasar": "69 trade saat IHSG sideways"
    },
    "TURUN": {
     "status": "istirahat",
@@ -3636,14 +3341,14 @@
     "dasar": "55 trade saat IHSG downtrend"
    },
    "12_bulan": {
-    "n": 189,
-    "win_rate": 21.2,
+    "n": 186,
+    "win_rate": 20.4,
     "rata_r": -0.12,
-    "profit_factor": 0.56
+    "profit_factor": 0.55
    },
    "forward": {
     "selesai": 0,
-    "terbuka": 5,
+    "terbuka": 8,
     "win_rate": null,
     "rata_r": null
    },
@@ -3652,25 +3357,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.12,
-     "n_latih": 188,
+     "latih_r": -0.13,
+     "n_latih": 192,
      "uji_r": -0.49,
-     "n_uji": 27
+     "n_uji": 23
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.11,
-      "n_latih": 174,
+      "latih_r": -0.12,
+      "n_latih": 178,
       "uji_r": -0.49,
-      "n_uji": 27
+      "n_uji": 23
      },
      {
       "batas": 80,
-      "latih_r": -0.1,
-      "n_latih": 149,
-      "uji_r": -0.47,
-      "n_uji": 26
+      "latih_r": -0.11,
+      "n_latih": 153,
+      "uji_r": -0.46,
+      "n_uji": 22
      },
      {
       "batas": 85,
@@ -3768,11 +3473,11 @@
    "nama": "Eksperimen · Big Volume Modest Gain",
    "NAIK": {
     "status": "istirahat",
-    "n": 15,
-    "win_rate": 6.7,
-    "rata_r": -1.01,
+    "n": 13,
+    "win_rate": 7.7,
+    "rata_r": -0.88,
     "profit_factor": 0.01,
-    "dasar": "15 trade saat IHSG uptrend"
+    "dasar": "sampel kecil (13 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "SAMPING": {
     "status": "istirahat",
@@ -3791,10 +3496,10 @@
     "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 19,
-    "win_rate": 15.8,
-    "rata_r": -0.72,
-    "profit_factor": 0.23
+    "n": 17,
+    "win_rate": 17.6,
+    "rata_r": -0.58,
+    "profit_factor": 0.26
    },
    "forward": null,
    "siap_beli": {
@@ -3839,22 +3544,552 @@
     ]
    }
   },
-  "o_sw_kor_naik": {
-   "nama": "Swing · Beli Saat Koreksi · Uptrend+",
+  "n_ai_rebound_cepat_dari_ma20_volume": {
+   "nama": "Eksperimen · Rebound Cepat dari MA20 Volume Tinggi",
    "NAIK": {
     "status": "istirahat",
-    "n": 60,
-    "win_rate": 28.3,
-    "rata_r": -0.35,
-    "profit_factor": 0.51,
-    "dasar": "60 trade saat IHSG uptrend"
+    "n": 56,
+    "win_rate": 28.6,
+    "rata_r": -0.31,
+    "profit_factor": 0.53,
+    "dasar": "56 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 35,
+    "win_rate": 31.4,
+    "rata_r": -0.22,
+    "profit_factor": 0.82,
+    "dasar": "35 trade saat IHSG sideways"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 37,
+    "win_rate": 21.6,
+    "rata_r": -0.48,
+    "profit_factor": 0.35,
+    "dasar": "37 trade saat IHSG downtrend"
+   },
+   "12_bulan": {
+    "n": 128,
+    "win_rate": 27.3,
+    "rata_r": -0.34,
+    "profit_factor": 0.55
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.01,
+     "n_latih": 235,
+     "uji_r": -0.4,
+     "n_uji": 31
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.05,
+      "n_latih": 221,
+      "uji_r": -0.45,
+      "n_uji": 28
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.09,
+      "n_latih": 189,
+      "uji_r": -0.46,
+      "n_uji": 21
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.08,
+      "n_latih": 176,
+      "uji_r": -0.4,
+      "n_uji": 17
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.09,
+      "n_latih": 133,
+      "uji_r": -0.76,
+      "n_uji": 10
+     }
+    ]
+   }
+  },
+  "n_ai_tight_flag_pattern_break": {
+   "nama": "Eksperimen · Tight Flag Pattern Break",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 10,
+    "win_rate": 10.0,
+    "rata_r": -0.67,
+    "profit_factor": 0.05,
+    "dasar": "sampel kecil (10 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 5,
+    "win_rate": 60.0,
+    "rata_r": 0.18,
+    "profit_factor": 0.94,
+    "dasar": "sampel kecil (5 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 2,
+    "win_rate": 0.0,
+    "rata_r": -0.85,
+    "profit_factor": 0.0,
+    "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 17,
+    "win_rate": 23.5,
+    "rata_r": -0.44,
+    "profit_factor": 0.34
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": -0.38,
+     "n_latih": 18,
+     "uji_r": -0.36,
+     "n_uji": 9
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": -0.38,
+      "n_latih": 18,
+      "uji_r": -0.36,
+      "n_uji": 9
+     },
+     {
+      "batas": 80,
+      "latih_r": -0.38,
+      "n_latih": 18,
+      "uji_r": -0.3,
+      "n_uji": 8
+     },
+     {
+      "batas": 85,
+      "latih_r": -0.47,
+      "n_latih": 16,
+      "uji_r": -0.3,
+      "n_uji": 6
+     },
+     {
+      "batas": 90,
+      "latih_r": -0.45,
+      "n_latih": 14,
+      "uji_r": -0.64,
+      "n_uji": 3
+     }
+    ]
+   }
+  },
+  "o_sw_kor_hari_jumat": {
+   "nama": "Swing · Beli Saat Koreksi · Hari Jumat+",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 11,
+    "win_rate": 36.4,
+    "rata_r": -0.26,
+    "profit_factor": 0.55,
+    "dasar": "sampel kecil (11 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 7,
+    "win_rate": 28.6,
+    "rata_r": -0.39,
+    "profit_factor": 0.42,
+    "dasar": "sampel kecil (7 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 18,
+    "win_rate": 33.3,
+    "rata_r": -0.31,
+    "profit_factor": 0.5
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.93,
+     "n_latih": 42,
+     "uji_r": -0.23,
+     "n_uji": 4
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.95,
+      "n_latih": 41,
+      "uji_r": -0.23,
+      "n_uji": 4
+     },
+     {
+      "batas": 80,
+      "latih_r": 1.03,
+      "n_latih": 39,
+      "uji_r": -0.91,
+      "n_uji": 3
+     },
+     {
+      "batas": 85,
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
+     },
+     {
+      "batas": 90,
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
+     }
+    ]
+   }
+  },
+  "o_ftt_vol_normal_bcd88421": {
+   "nama": "Follow The Trend · Volatilitas IHSG normal+",
+   "NAIK": {
+    "status": "aktif",
+    "n": 29,
+    "win_rate": 24.1,
+    "rata_r": 0.02,
+    "profit_factor": 1.64,
+    "dasar": "29 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "hati",
+    "n": 7,
+    "win_rate": 57.1,
+    "rata_r": -0.03,
+    "profit_factor": 0.49,
+    "dasar": "sampel kecil (7 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "hati",
+    "n": 1,
+    "win_rate": 0.0,
+    "rata_r": -0.77,
+    "profit_factor": 0.0,
+    "dasar": "sampel kecil (1 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 37,
+    "win_rate": 29.7,
+    "rata_r": -0.01,
+    "profit_factor": 1.22
+   },
+   "forward": {
+    "selesai": 0,
+    "terbuka": 2,
+    "win_rate": null,
+    "rata_r": null
+   },
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.43,
+     "n_latih": 55,
+     "uji_r": -0.13,
+     "n_uji": 20
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.45,
+      "n_latih": 54,
+      "uji_r": -0.13,
+      "n_uji": 20
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.43,
+      "n_latih": 52,
+      "uji_r": -0.15,
+      "n_uji": 19
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.44,
+      "n_latih": 44,
+      "uji_r": -0.05,
+      "n_uji": 16
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.44,
+      "n_latih": 35,
+      "uji_r": 0.14,
+      "n_uji": 13
+     }
+    ]
+   }
+  },
+  "o_ftt_breadth_lebar_92403124": {
+   "nama": "Follow The Trend · Breadth lebar+",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 44,
+    "win_rate": 18.2,
+    "rata_r": -0.3,
+    "profit_factor": 0.65,
+    "dasar": "44 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 10,
+    "win_rate": 50.0,
+    "rata_r": 0.24,
+    "profit_factor": 3.96,
+    "dasar": "sampel kecil (10 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 54,
+    "win_rate": 24.1,
+    "rata_r": -0.2,
+    "profit_factor": 0.83
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.23,
+     "n_latih": 105,
+     "uji_r": -0.14,
+     "n_uji": 21
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.2,
+      "n_latih": 104,
+      "uji_r": -0.14,
+      "n_uji": 21
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.18,
+      "n_latih": 100,
+      "uji_r": -0.14,
+      "n_uji": 21
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.12,
+      "n_latih": 90,
+      "uji_r": -0.09,
+      "n_uji": 19
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.07,
+      "n_latih": 77,
+      "uji_r": -0.13,
+      "n_uji": 16
+     }
+    ]
+   }
+  },
+  "o_ma50_ftt_vol_normal_13c22d01": {
+   "nama": "Follow The Trend · IHSG > MA50 · Volatilitas IHSG normal+",
+   "NAIK": {
+    "status": "aktif",
+    "n": 29,
+    "win_rate": 24.1,
+    "rata_r": 0.02,
+    "profit_factor": 1.64,
+    "dasar": "29 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "hati",
+    "n": 7,
+    "win_rate": 57.1,
+    "rata_r": -0.03,
+    "profit_factor": 0.49,
+    "dasar": "sampel kecil (7 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "hati",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 36,
+    "win_rate": 30.6,
+    "rata_r": 0.01,
+    "profit_factor": 1.38
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.38,
+     "n_latih": 52,
+     "uji_r": -0.13,
+     "n_uji": 20
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.38,
+      "n_latih": 52,
+      "uji_r": -0.13,
+      "n_uji": 20
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.4,
+      "n_latih": 51,
+      "uji_r": -0.15,
+      "n_uji": 19
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.43,
+      "n_latih": 46,
+      "uji_r": -0.05,
+      "n_uji": 16
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.43,
+      "n_latih": 37,
+      "uji_r": 0.14,
+      "n_uji": 13
+     }
+    ]
+   }
+  },
+  "o_ma50_ftt_breadth_lebar_95b755e3": {
+   "nama": "Follow The Trend · IHSG > MA50 · Breadth lebar+",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 44,
+    "win_rate": 18.2,
+    "rata_r": -0.3,
+    "profit_factor": 0.63,
+    "dasar": "44 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 10,
+    "win_rate": 50.0,
+    "rata_r": 0.24,
+    "profit_factor": 3.96,
+    "dasar": "sampel kecil (10 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 54,
+    "win_rate": 24.1,
+    "rata_r": -0.2,
+    "profit_factor": 0.81
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.24,
+     "n_latih": 106,
+     "uji_r": -0.15,
+     "n_uji": 21
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.2,
+      "n_latih": 105,
+      "uji_r": -0.15,
+      "n_uji": 21
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.19,
+      "n_latih": 101,
+      "uji_r": -0.15,
+      "n_uji": 21
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.13,
+      "n_latih": 91,
+      "uji_r": -0.1,
+      "n_uji": 19
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.07,
+      "n_latih": 78,
+      "uji_r": -0.14,
+      "n_uji": 16
+     }
+    ]
+   }
+  },
+  "o_pocket_pivot_naik_57266d3a": {
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Uptrend+",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 74,
+    "win_rate": 29.7,
+    "rata_r": -0.27,
+    "profit_factor": 0.54,
+    "dasar": "74 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "istirahat",
     "n": 6,
-    "win_rate": 0.0,
-    "rata_r": -0.94,
-    "profit_factor": 0.0,
+    "win_rate": 33.3,
+    "rata_r": -0.2,
+    "profit_factor": 0.99,
     "dasar": "sampel kecil (6 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "TURUN": {
@@ -3866,10 +4101,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 66,
-    "win_rate": 25.8,
-    "rata_r": -0.41,
-    "profit_factor": 0.45
+    "n": 80,
+    "win_rate": 30.0,
+    "rata_r": -0.26,
+    "profit_factor": 0.56
    },
    "forward": null,
    "siap_beli": {
@@ -3877,25 +4112,175 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.24,
-     "n_latih": 196,
+     "latih_r": 0.18,
+     "n_latih": 269,
      "uji_r": -0.46,
-     "n_uji": 29
+     "n_uji": 28
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.06,
-      "n_latih": 177,
+      "latih_r": 0.18,
+      "n_latih": 269,
       "uji_r": -0.46,
-      "n_uji": 29
+      "n_uji": 28
      },
      {
       "batas": 80,
-      "latih_r": 0.05,
-      "n_latih": 170,
+      "latih_r": 0.18,
+      "n_latih": 269,
       "uji_r": -0.46,
-      "n_uji": 29
+      "n_uji": 28
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.18,
+      "n_latih": 269,
+      "uji_r": -0.46,
+      "n_uji": 28
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.18,
+      "n_latih": 269,
+      "uji_r": -0.46,
+      "n_uji": 28
+     }
+    ]
+   }
+  },
+  "o_pocket_pivot_breadth_lebar_14bb73c8": {
+   "nama": "Pocket Pivot · keluar ala Aseng ACC · Breadth lebar+",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 69,
+    "win_rate": 30.4,
+    "rata_r": -0.22,
+    "profit_factor": 0.59,
+    "dasar": "69 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "hati",
+    "n": 28,
+    "win_rate": 46.4,
+    "rata_r": -0.03,
+    "profit_factor": 1.25,
+    "dasar": "28 trade saat IHSG sideways"
+   },
+   "TURUN": {
+    "status": "hati",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 97,
+    "win_rate": 35.1,
+    "rata_r": -0.16,
+    "profit_factor": 0.72
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.14,
+     "n_latih": 216,
+     "uji_r": -0.27,
+     "n_uji": 32
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.14,
+      "n_latih": 216,
+      "uji_r": -0.27,
+      "n_uji": 32
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.14,
+      "n_latih": 216,
+      "uji_r": -0.27,
+      "n_uji": 32
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.15,
+      "n_latih": 211,
+      "uji_r": -0.27,
+      "n_uji": 32
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.11,
+      "n_latih": 173,
+      "uji_r": -0.39,
+      "n_uji": 27
+     }
+    ]
+   }
+  },
+  "o_sw_kor_naik": {
+   "nama": "Swing · Beli Saat Koreksi · Uptrend+",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 58,
+    "win_rate": 29.3,
+    "rata_r": -0.33,
+    "profit_factor": 0.54,
+    "dasar": "58 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 4,
+    "win_rate": 0.0,
+    "rata_r": -0.95,
+    "profit_factor": 0.0,
+    "dasar": "sampel kecil (4 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 62,
+    "win_rate": 27.4,
+    "rata_r": -0.37,
+    "profit_factor": 0.49
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.22,
+     "n_latih": 202,
+     "uji_r": -0.46,
+     "n_uji": 23
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.04,
+      "n_latih": 183,
+      "uji_r": -0.46,
+      "n_uji": 23
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.03,
+      "n_latih": 176,
+      "uji_r": -0.46,
+      "n_uji": 23
      },
      {
       "batas": 85,
@@ -3952,25 +4337,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": -0.15,
-     "n_latih": 124,
-     "uji_r": -0.49,
-     "n_uji": 27
+     "latih_r": -0.16,
+     "n_latih": 128,
+     "uji_r": -0.47,
+     "n_uji": 23
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": -0.21,
-      "n_latih": 116,
-      "uji_r": -0.49,
-      "n_uji": 27
+      "latih_r": -0.22,
+      "n_latih": 120,
+      "uji_r": -0.47,
+      "n_uji": 23
      },
      {
       "batas": 80,
-      "latih_r": -0.2,
-      "n_latih": 111,
-      "uji_r": -0.46,
-      "n_uji": 26
+      "latih_r": -0.21,
+      "n_latih": 114,
+      "uji_r": -0.47,
+      "n_uji": 23
      },
      {
       "batas": 85,
@@ -4027,39 +4412,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.25,
-     "n_latih": 83,
-     "uji_r": -0.01,
-     "n_uji": 24
+     "latih_r": 0.2,
+     "n_latih": 89,
+     "uji_r": 0.14,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.25,
-      "n_latih": 83,
-      "uji_r": -0.01,
-      "n_uji": 24
+      "latih_r": 0.2,
+      "n_latih": 89,
+      "uji_r": 0.14,
+      "n_uji": 18
      },
      {
       "batas": 80,
-      "latih_r": 0.28,
-      "n_latih": 80,
-      "uji_r": -0.02,
-      "n_uji": 23
+      "latih_r": 0.23,
+      "n_latih": 86,
+      "uji_r": 0.14,
+      "n_uji": 17
      },
      {
       "batas": 85,
-      "latih_r": 0.21,
-      "n_latih": 71,
-      "uji_r": 0.05,
-      "n_uji": 21
+      "latih_r": 0.15,
+      "n_latih": 77,
+      "uji_r": 0.25,
+      "n_uji": 15
      },
      {
       "batas": 90,
-      "latih_r": 0.23,
-      "n_latih": 58,
-      "uji_r": 0.17,
-      "n_uji": 18
+      "latih_r": 0.17,
+      "n_latih": 63,
+      "uji_r": 0.41,
+      "n_uji": 13
      }
     ]
    }
@@ -4103,38 +4488,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.25,
-     "n_latih": 78,
-     "uji_r": -0.07,
-     "n_uji": 25
+     "n_latih": 83,
+     "uji_r": -0.15,
+     "n_uji": 20
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.25,
-      "n_latih": 78,
-      "uji_r": -0.07,
-      "n_uji": 25
+      "n_latih": 83,
+      "uji_r": -0.15,
+      "n_uji": 20
      },
      {
       "batas": 80,
       "latih_r": 0.23,
-      "n_latih": 75,
-      "uji_r": -0.03,
-      "n_uji": 24
+      "n_latih": 80,
+      "uji_r": -0.1,
+      "n_uji": 19
      },
      {
       "batas": 85,
       "latih_r": 0.16,
-      "n_latih": 66,
-      "uji_r": -0.0,
-      "n_uji": 23
+      "n_latih": 71,
+      "uji_r": -0.07,
+      "n_uji": 18
      },
      {
       "batas": 90,
-      "latih_r": 0.14,
-      "n_latih": 57,
-      "uji_r": 0.02,
-      "n_uji": 18
+      "latih_r": 0.15,
+      "n_latih": 61,
+      "uji_r": -0.08,
+      "n_uji": 14
      }
     ]
    }
@@ -4151,11 +4536,11 @@
    },
    "SAMPING": {
     "status": "hati",
-    "n": 1,
-    "win_rate": 0.0,
-    "rata_r": -0.38,
-    "profit_factor": 0.0,
-    "dasar": "sampel kecil (1 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "TURUN": {
     "status": "hati",
@@ -4166,10 +4551,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 40,
-    "win_rate": 20.0,
-    "rata_r": -0.11,
-    "profit_factor": 1.02
+    "n": 39,
+    "win_rate": 20.5,
+    "rata_r": -0.1,
+    "profit_factor": 1.05
    },
    "forward": null,
    "siap_beli": {
@@ -4177,39 +4562,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.32,
-     "n_latih": 87,
-     "uji_r": -0.06,
-     "n_uji": 24
+     "latih_r": 0.27,
+     "n_latih": 93,
+     "uji_r": 0.07,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.32,
-      "n_latih": 87,
-      "uji_r": -0.06,
-      "n_uji": 24
+      "latih_r": 0.27,
+      "n_latih": 93,
+      "uji_r": 0.07,
+      "n_uji": 18
      },
      {
       "batas": 80,
-      "latih_r": 0.33,
-      "n_latih": 86,
-      "uji_r": -0.06,
-      "n_uji": 24
+      "latih_r": 0.28,
+      "n_latih": 92,
+      "uji_r": 0.07,
+      "n_uji": 18
      },
      {
       "batas": 85,
-      "latih_r": 0.34,
-      "n_latih": 85,
-      "uji_r": -0.0,
-      "n_uji": 22
+      "latih_r": 0.29,
+      "n_latih": 91,
+      "uji_r": 0.17,
+      "n_uji": 16
      },
      {
       "batas": 90,
-      "latih_r": 0.32,
-      "n_latih": 74,
-      "uji_r": 0.1,
-      "n_uji": 19
+      "latih_r": 0.27,
+      "n_latih": 79,
+      "uji_r": 0.31,
+      "n_uji": 14
      }
     ]
    }
@@ -4252,39 +4637,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.37,
-     "n_latih": 114,
-     "uji_r": 0.17,
-     "n_uji": 29
+     "latih_r": 0.41,
+     "n_latih": 112,
+     "uji_r": 0.04,
+     "n_uji": 27
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.37,
-      "n_latih": 114,
-      "uji_r": 0.17,
-      "n_uji": 29
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.38,
+      "latih_r": 0.41,
       "n_latih": 112,
-      "uji_r": 0.03,
+      "uji_r": 0.04,
       "n_uji": 27
      },
      {
+      "batas": 80,
+      "latih_r": 0.42,
+      "n_latih": 110,
+      "uji_r": -0.11,
+      "n_uji": 25
+     },
+     {
       "batas": 85,
-      "latih_r": 0.4,
-      "n_latih": 108,
-      "uji_r": 0.07,
-      "n_uji": 26
+      "latih_r": 0.44,
+      "n_latih": 106,
+      "uji_r": -0.07,
+      "n_uji": 24
      },
      {
       "batas": 90,
-      "latih_r": 0.31,
-      "n_latih": 76,
-      "uji_r": 0.05,
-      "n_uji": 23
+      "latih_r": 0.36,
+      "n_latih": 74,
+      "uji_r": -0.11,
+      "n_uji": 21
      }
     ]
    }
@@ -4293,19 +4678,19 @@
    "nama": "Pocket Pivot · keluar ala Aseng ACC · Uptrend+",
    "NAIK": {
     "status": "hati",
-    "n": 76,
-    "win_rate": 35.5,
-    "rata_r": -0.11,
-    "profit_factor": 0.8,
-    "dasar": "76 trade saat IHSG uptrend"
+    "n": 74,
+    "win_rate": 33.8,
+    "rata_r": -0.15,
+    "profit_factor": 0.73,
+    "dasar": "74 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 8,
-    "win_rate": 62.5,
-    "rata_r": -0.32,
-    "profit_factor": 1.55,
-    "dasar": "sampel kecil (8 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 6,
+    "win_rate": 50.0,
+    "rata_r": -0.65,
+    "profit_factor": 0.99,
+    "dasar": "sampel kecil (6 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "TURUN": {
     "status": "hati",
@@ -4316,10 +4701,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 84,
-    "win_rate": 38.1,
-    "rata_r": -0.13,
-    "profit_factor": 0.84
+    "n": 80,
+    "win_rate": 35.0,
+    "rata_r": -0.19,
+    "profit_factor": 0.74
    },
    "forward": null,
    "siap_beli": {
@@ -4328,38 +4713,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.23,
-     "n_latih": 256,
-     "uji_r": -0.29,
-     "n_uji": 33
+     "n_latih": 262,
+     "uji_r": -0.37,
+     "n_uji": 27
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.23,
-      "n_latih": 256,
-      "uji_r": -0.29,
-      "n_uji": 33
+      "n_latih": 262,
+      "uji_r": -0.37,
+      "n_uji": 27
      },
      {
       "batas": 80,
       "latih_r": 0.23,
-      "n_latih": 256,
-      "uji_r": -0.29,
-      "n_uji": 33
+      "n_latih": 262,
+      "uji_r": -0.37,
+      "n_uji": 27
      },
      {
       "batas": 85,
       "latih_r": 0.23,
-      "n_latih": 256,
-      "uji_r": -0.29,
-      "n_uji": 33
+      "n_latih": 262,
+      "uji_r": -0.37,
+      "n_uji": 27
      },
      {
       "batas": 90,
       "latih_r": 0.23,
-      "n_latih": 256,
-      "uji_r": -0.29,
-      "n_uji": 33
+      "n_latih": 262,
+      "uji_r": -0.37,
+      "n_uji": 27
      }
     ]
    }
@@ -4399,42 +4784,42 @@
    "forward": null,
    "siap_beli": {
     "siap_min": 80,
-    "alasan": "skor ≥ 80 memperbaiki rata R dari +1.23 → +1.50 (latih, 56 trade) dan +0.08 → +0.19 (uji 4 bulan terakhir, 20 trade)",
+    "alasan": "skor ≥ 80 memperbaiki rata R dari +1.29 → +1.60 (latih, 55 trade) dan +0.06 → +0.19 (uji 4 bulan terakhir, 17 trade)",
     "dasar": {
      "batas": 70,
-     "latih_r": 1.23,
-     "n_latih": 83,
-     "uji_r": 0.08,
-     "n_uji": 22
+     "latih_r": 1.29,
+     "n_latih": 82,
+     "uji_r": 0.06,
+     "n_uji": 19
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 1.26,
-      "n_latih": 76,
-      "uji_r": 0.08,
-      "n_uji": 22
+      "latih_r": 1.33,
+      "n_latih": 75,
+      "uji_r": 0.06,
+      "n_uji": 19
      },
      {
       "batas": 80,
-      "latih_r": 1.5,
-      "n_latih": 56,
+      "latih_r": 1.6,
+      "n_latih": 55,
       "uji_r": 0.19,
-      "n_uji": 20
+      "n_uji": 17
      },
      {
       "batas": 85,
-      "latih_r": 1.36,
-      "n_latih": 54,
+      "latih_r": 1.46,
+      "n_latih": 53,
       "uji_r": 0.19,
-      "n_uji": 20
+      "n_uji": 17
      },
      {
       "batas": 90,
-      "latih_r": 1.24,
-      "n_latih": 52,
-      "uji_r": 0.15,
-      "n_uji": 16
+      "latih_r": 1.34,
+      "n_latih": 51,
+      "uji_r": 0.14,
+      "n_uji": 13
      }
     ]
    }
@@ -4443,19 +4828,19 @@
    "nama": "Swing · Beli Saat Koreksi · Uptrend+ · Uptrend+",
    "NAIK": {
     "status": "aktif",
-    "n": 43,
-    "win_rate": 30.2,
-    "rata_r": 0.3,
-    "profit_factor": 1.67,
-    "dasar": "43 trade saat IHSG uptrend"
+    "n": 41,
+    "win_rate": 31.7,
+    "rata_r": 0.36,
+    "profit_factor": 1.76,
+    "dasar": "41 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
-    "n": 3,
+    "n": 2,
     "win_rate": 0.0,
     "rata_r": -1.07,
     "profit_factor": 0.0,
-    "dasar": "sampel kecil (3 trade) — memakai hasil 12 bulan keseluruhan"
+    "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "TURUN": {
     "status": "hati",
@@ -4466,10 +4851,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 46,
-    "win_rate": 28.3,
-    "rata_r": 0.21,
-    "profit_factor": 1.52
+    "n": 43,
+    "win_rate": 30.2,
+    "rata_r": 0.29,
+    "profit_factor": 1.64
    },
    "forward": null,
    "siap_beli": {
@@ -4477,25 +4862,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.84,
-     "n_latih": 99,
-     "uji_r": -0.57,
-     "n_uji": 22
+     "latih_r": 0.82,
+     "n_latih": 102,
+     "uji_r": -0.68,
+     "n_uji": 19
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.63,
-      "n_latih": 90,
-      "uji_r": -0.52,
-      "n_uji": 20
+      "latih_r": 0.62,
+      "n_latih": 93,
+      "uji_r": -0.64,
+      "n_uji": 17
      },
      {
       "batas": 80,
-      "latih_r": 0.74,
-      "n_latih": 84,
-      "uji_r": -0.66,
-      "n_uji": 19
+      "latih_r": 0.7,
+      "n_latih": 86,
+      "uji_r": -0.64,
+      "n_uji": 17
      },
      {
       "batas": 85,
@@ -4552,25 +4937,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.41,
-     "n_latih": 73,
-     "uji_r": -0.7,
-     "n_uji": 20
+     "latih_r": 0.4,
+     "n_latih": 74,
+     "uji_r": -0.68,
+     "n_uji": 19
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.36,
-      "n_latih": 67,
-      "uji_r": -0.66,
-      "n_uji": 18
+      "latih_r": 0.34,
+      "n_latih": 68,
+      "uji_r": -0.64,
+      "n_uji": 17
      },
      {
       "batas": 80,
-      "latih_r": 0.45,
-      "n_latih": 62,
-      "uji_r": -0.66,
-      "n_uji": 18
+      "latih_r": 0.43,
+      "n_latih": 63,
+      "uji_r": -0.64,
+      "n_uji": 17
      },
      {
       "batas": 85,
@@ -4627,39 +5012,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.28,
-     "n_latih": 81,
-     "uji_r": -0.01,
-     "n_uji": 24
+     "latih_r": 0.23,
+     "n_latih": 87,
+     "uji_r": 0.14,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.28,
-      "n_latih": 81,
-      "uji_r": -0.01,
-      "n_uji": 24
+      "latih_r": 0.23,
+      "n_latih": 87,
+      "uji_r": 0.14,
+      "n_uji": 18
      },
      {
       "batas": 80,
-      "latih_r": 0.31,
-      "n_latih": 78,
-      "uji_r": -0.02,
-      "n_uji": 23
+      "latih_r": 0.26,
+      "n_latih": 84,
+      "uji_r": 0.14,
+      "n_uji": 17
      },
      {
       "batas": 85,
-      "latih_r": 0.24,
-      "n_latih": 69,
-      "uji_r": 0.05,
-      "n_uji": 21
+      "latih_r": 0.19,
+      "n_latih": 75,
+      "uji_r": 0.25,
+      "n_uji": 15
      },
      {
       "batas": 90,
-      "latih_r": 0.25,
-      "n_latih": 57,
-      "uji_r": 0.17,
-      "n_uji": 18
+      "latih_r": 0.2,
+      "n_latih": 62,
+      "uji_r": 0.41,
+      "n_uji": 13
      }
     ]
    }
@@ -4707,39 +5092,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.52,
-     "n_latih": 47,
-     "uji_r": -0.01,
-     "n_uji": 24
+     "latih_r": 0.41,
+     "n_latih": 53,
+     "uji_r": 0.14,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.54,
-      "n_latih": 46,
-      "uji_r": -0.01,
-      "n_uji": 24
+      "latih_r": 0.43,
+      "n_latih": 52,
+      "uji_r": 0.14,
+      "n_uji": 18
      },
      {
       "batas": 80,
-      "latih_r": 0.52,
-      "n_latih": 44,
-      "uji_r": -0.02,
-      "n_uji": 23
+      "latih_r": 0.4,
+      "n_latih": 50,
+      "uji_r": 0.14,
+      "n_uji": 17
      },
      {
       "batas": 85,
-      "latih_r": 0.57,
-      "n_latih": 37,
-      "uji_r": 0.05,
-      "n_uji": 21
+      "latih_r": 0.43,
+      "n_latih": 43,
+      "uji_r": 0.25,
+      "n_uji": 15
      },
      {
       "batas": 90,
-      "latih_r": 0.58,
-      "n_latih": 29,
-      "uji_r": 0.17,
-      "n_uji": 18
+      "latih_r": 0.43,
+      "n_latih": 34,
+      "uji_r": 0.41,
+      "n_uji": 13
      }
     ]
    }
@@ -4782,39 +5167,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.28,
-     "n_latih": 81,
-     "uji_r": -0.01,
-     "n_uji": 24
+     "latih_r": 0.23,
+     "n_latih": 87,
+     "uji_r": 0.14,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.28,
-      "n_latih": 81,
-      "uji_r": -0.01,
-      "n_uji": 24
+      "latih_r": 0.23,
+      "n_latih": 87,
+      "uji_r": 0.14,
+      "n_uji": 18
      },
      {
       "batas": 80,
-      "latih_r": 0.31,
-      "n_latih": 78,
-      "uji_r": -0.02,
-      "n_uji": 23
+      "latih_r": 0.26,
+      "n_latih": 84,
+      "uji_r": 0.14,
+      "n_uji": 17
      },
      {
       "batas": 85,
-      "latih_r": 0.24,
-      "n_latih": 69,
-      "uji_r": 0.05,
-      "n_uji": 21
+      "latih_r": 0.19,
+      "n_latih": 75,
+      "uji_r": 0.25,
+      "n_uji": 15
      },
      {
       "batas": 90,
-      "latih_r": 0.25,
-      "n_latih": 57,
-      "uji_r": 0.17,
-      "n_uji": 18
+      "latih_r": 0.2,
+      "n_latih": 62,
+      "uji_r": 0.41,
+      "n_uji": 13
      }
     ]
    }
@@ -4857,39 +5242,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.36,
-     "n_latih": 112,
-     "uji_r": 0.05,
-     "n_uji": 28
+     "latih_r": 0.38,
+     "n_latih": 109,
+     "uji_r": -0.02,
+     "n_uji": 27
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.36,
-      "n_latih": 112,
-      "uji_r": 0.0,
-      "n_uji": 27
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.36,
-      "n_latih": 112,
+      "latih_r": 0.38,
+      "n_latih": 109,
       "uji_r": -0.07,
       "n_uji": 26
      },
      {
-      "batas": 85,
+      "batas": 80,
       "latih_r": 0.38,
-      "n_latih": 108,
-      "uji_r": -0.03,
+      "n_latih": 109,
+      "uji_r": -0.15,
       "n_uji": 25
      },
      {
+      "batas": 85,
+      "latih_r": 0.4,
+      "n_latih": 105,
+      "uji_r": -0.12,
+      "n_uji": 24
+     },
+     {
       "batas": 90,
-      "latih_r": 0.27,
-      "n_latih": 75,
-      "uji_r": -0.06,
-      "n_uji": 22
+      "latih_r": 0.3,
+      "n_latih": 72,
+      "uji_r": -0.16,
+      "n_uji": 21
      }
     ]
    }
@@ -4932,39 +5317,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.92,
-     "n_latih": 105,
-     "uji_r": 0.01,
-     "n_uji": 16
+     "latih_r": 0.89,
+     "n_latih": 108,
+     "uji_r": 0.02,
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.96,
-      "n_latih": 95,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 0.93,
+      "n_latih": 98,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 80,
-      "latih_r": 0.77,
-      "n_latih": 79,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 0.74,
+      "n_latih": 82,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 85,
-      "latih_r": 0.54,
-      "n_latih": 71,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 0.52,
+      "n_latih": 74,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 90,
-      "latih_r": 0.32,
-      "n_latih": 60,
-      "uji_r": -0.11,
-      "n_uji": 12
+      "latih_r": 0.3,
+      "n_latih": 63,
+      "uji_r": -0.13,
+      "n_uji": 9
      }
     ]
    }
@@ -5007,39 +5392,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 1.37,
-     "n_latih": 55,
-     "uji_r": 0.01,
-     "n_uji": 16
+     "latih_r": 1.34,
+     "n_latih": 57,
+     "uji_r": 0.02,
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 1.49,
-      "n_latih": 51,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 1.45,
+      "n_latih": 53,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 80,
-      "latih_r": 1.63,
-      "n_latih": 40,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 1.58,
+      "n_latih": 42,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 85,
-      "latih_r": 1.14,
-      "n_latih": 35,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 1.05,
+      "n_latih": 38,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 90,
-      "latih_r": 1.01,
-      "n_latih": 30,
-      "uji_r": -0.11,
-      "n_uji": 12
+      "latih_r": 0.91,
+      "n_latih": 33,
+      "uji_r": -0.13,
+      "n_uji": 9
      }
     ]
    }
@@ -5083,38 +5468,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.2,
-     "n_latih": 88,
-     "uji_r": -0.34,
-     "n_uji": 25
+     "n_latih": 93,
+     "uji_r": -0.48,
+     "n_uji": 20
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.2,
-      "n_latih": 88,
-      "uji_r": -0.34,
-      "n_uji": 25
+      "n_latih": 93,
+      "uji_r": -0.48,
+      "n_uji": 20
      },
      {
       "batas": 80,
       "latih_r": 0.22,
-      "n_latih": 87,
-      "uji_r": -0.34,
-      "n_uji": 25
+      "n_latih": 92,
+      "uji_r": -0.48,
+      "n_uji": 20
      },
      {
       "batas": 85,
       "latih_r": 0.21,
-      "n_latih": 84,
-      "uji_r": -0.31,
-      "n_uji": 23
+      "n_latih": 89,
+      "uji_r": -0.46,
+      "n_uji": 18
      },
      {
       "batas": 90,
-      "latih_r": 0.19,
-      "n_latih": 75,
-      "uji_r": -0.22,
-      "n_uji": 19
+      "latih_r": 0.2,
+      "n_latih": 79,
+      "uji_r": -0.38,
+      "n_uji": 15
      }
     ]
    }
@@ -5157,39 +5542,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.27,
-     "n_latih": 87,
-     "uji_r": -0.23,
-     "n_uji": 26
+     "latih_r": 0.26,
+     "n_latih": 92,
+     "uji_r": -0.31,
+     "n_uji": 21
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.27,
-      "n_latih": 87,
-      "uji_r": -0.23,
-      "n_uji": 26
+      "latih_r": 0.26,
+      "n_latih": 92,
+      "uji_r": -0.31,
+      "n_uji": 21
      },
      {
       "batas": 80,
-      "latih_r": 0.26,
-      "n_latih": 84,
-      "uji_r": -0.23,
-      "n_uji": 26
+      "latih_r": 0.25,
+      "n_latih": 89,
+      "uji_r": -0.31,
+      "n_uji": 21
      },
      {
       "batas": 85,
-      "latih_r": 0.2,
-      "n_latih": 75,
-      "uji_r": -0.19,
-      "n_uji": 24
+      "latih_r": 0.19,
+      "n_latih": 80,
+      "uji_r": -0.27,
+      "n_uji": 19
      },
      {
       "batas": 90,
-      "latih_r": 0.15,
-      "n_latih": 64,
-      "uji_r": -0.22,
-      "n_uji": 19
+      "latih_r": 0.16,
+      "n_latih": 68,
+      "uji_r": -0.34,
+      "n_uji": 15
      }
     ]
    }
@@ -5233,38 +5618,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.2,
-     "n_latih": 88,
-     "uji_r": -0.34,
-     "n_uji": 25
+     "n_latih": 93,
+     "uji_r": -0.48,
+     "n_uji": 20
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.2,
-      "n_latih": 88,
-      "uji_r": -0.34,
-      "n_uji": 25
+      "n_latih": 93,
+      "uji_r": -0.48,
+      "n_uji": 20
      },
      {
       "batas": 80,
       "latih_r": 0.22,
-      "n_latih": 87,
-      "uji_r": -0.34,
-      "n_uji": 25
+      "n_latih": 92,
+      "uji_r": -0.48,
+      "n_uji": 20
      },
      {
       "batas": 85,
       "latih_r": 0.21,
-      "n_latih": 84,
-      "uji_r": -0.31,
-      "n_uji": 23
+      "n_latih": 89,
+      "uji_r": -0.46,
+      "n_uji": 18
      },
      {
       "batas": 90,
-      "latih_r": 0.19,
-      "n_latih": 75,
-      "uji_r": -0.22,
-      "n_uji": 19
+      "latih_r": 0.2,
+      "n_latih": 79,
+      "uji_r": -0.38,
+      "n_uji": 15
      }
     ]
    }
@@ -5307,39 +5692,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.37,
-     "n_latih": 42,
-     "uji_r": -0.11,
-     "n_uji": 26
+     "latih_r": 0.36,
+     "n_latih": 47,
+     "uji_r": -0.19,
+     "n_uji": 21
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.37,
-      "n_latih": 42,
-      "uji_r": -0.11,
-      "n_uji": 26
+      "latih_r": 0.36,
+      "n_latih": 47,
+      "uji_r": -0.19,
+      "n_uji": 21
      },
      {
       "batas": 80,
-      "latih_r": 0.32,
-      "n_latih": 40,
-      "uji_r": -0.07,
-      "n_uji": 25
+      "latih_r": 0.31,
+      "n_latih": 45,
+      "uji_r": -0.14,
+      "n_uji": 20
      },
      {
       "batas": 85,
-      "latih_r": 0.32,
-      "n_latih": 37,
-      "uji_r": -0.04,
-      "n_uji": 24
+      "latih_r": 0.31,
+      "n_latih": 42,
+      "uji_r": -0.12,
+      "n_uji": 19
      },
      {
       "batas": 90,
-      "latih_r": 0.33,
-      "n_latih": 30,
-      "uji_r": -0.03,
-      "n_uji": 19
+      "latih_r": 0.34,
+      "n_latih": 34,
+      "uji_r": -0.15,
+      "n_uji": 15
      }
     ]
    }
@@ -5348,11 +5733,11 @@
    "nama": "Pocket Pivot · keluar ala Aseng ACC · Hari Rabu+",
    "NAIK": {
     "status": "hati",
-    "n": 19,
-    "win_rate": 42.1,
-    "rata_r": 0.09,
-    "profit_factor": 0.66,
-    "dasar": "19 trade saat IHSG uptrend"
+    "n": 17,
+    "win_rate": 35.3,
+    "rata_r": 0.07,
+    "profit_factor": 0.59,
+    "dasar": "17 trade saat IHSG uptrend"
    },
    "SAMPING": {
     "status": "hati",
@@ -5371,10 +5756,10 @@
     "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 27,
-    "win_rate": 44.4,
-    "rata_r": 0.15,
-    "profit_factor": 1.08
+    "n": 25,
+    "win_rate": 40.0,
+    "rata_r": 0.14,
+    "profit_factor": 1.03
    },
    "forward": null,
    "siap_beli": {
@@ -5382,39 +5767,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.33,
-     "n_latih": 74,
-     "uji_r": -0.12,
-     "n_uji": 10
+     "latih_r": 0.34,
+     "n_latih": 76,
+     "uji_r": -0.28,
+     "n_uji": 8
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.33,
-      "n_latih": 74,
-      "uji_r": -0.12,
-      "n_uji": 10
+      "latih_r": 0.34,
+      "n_latih": 76,
+      "uji_r": -0.28,
+      "n_uji": 8
      },
      {
       "batas": 80,
-      "latih_r": 0.33,
-      "n_latih": 72,
-      "uji_r": -0.12,
-      "n_uji": 10
+      "latih_r": 0.34,
+      "n_latih": 74,
+      "uji_r": -0.28,
+      "n_uji": 8
      },
      {
       "batas": 85,
-      "latih_r": 0.35,
-      "n_latih": 71,
-      "uji_r": -0.12,
-      "n_uji": 10
+      "latih_r": 0.36,
+      "n_latih": 73,
+      "uji_r": -0.28,
+      "n_uji": 8
      },
      {
       "batas": 90,
-      "latih_r": 0.28,
-      "n_latih": 52,
-      "uji_r": -0.09,
-      "n_uji": 8
+      "latih_r": 0.29,
+      "n_latih": 54,
+      "uji_r": -0.29,
+      "n_uji": 6
      }
     ]
    }
@@ -5457,39 +5842,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.03,
-     "n_latih": 189,
-     "uji_r": 0.09,
-     "n_uji": 26
+     "latih_r": 0.04,
+     "n_latih": 190,
+     "uji_r": 0.01,
+     "n_uji": 25
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.03,
-      "n_latih": 189,
-      "uji_r": 0.04,
-      "n_uji": 25
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.03,
-      "n_latih": 189,
+      "latih_r": 0.04,
+      "n_latih": 190,
       "uji_r": -0.04,
       "n_uji": 24
      },
      {
-      "batas": 85,
-      "latih_r": 0.03,
-      "n_latih": 186,
-      "uji_r": 0.0,
+      "batas": 80,
+      "latih_r": 0.04,
+      "n_latih": 190,
+      "uji_r": -0.13,
       "n_uji": 23
      },
      {
-      "batas": 90,
-      "latih_r": -0.07,
-      "n_latih": 155,
-      "uji_r": -0.07,
+      "batas": 85,
+      "latih_r": 0.04,
+      "n_latih": 187,
+      "uji_r": -0.09,
       "n_uji": 22
+     },
+     {
+      "batas": 90,
+      "latih_r": -0.06,
+      "n_latih": 156,
+      "uji_r": -0.17,
+      "n_uji": 21
      }
     ]
    }
@@ -5498,11 +5883,11 @@
    "nama": "Golden Cross MA20/50 dasar · Sideways+",
    "NAIK": {
     "status": "hati",
-    "n": 3,
-    "win_rate": 33.3,
-    "rata_r": 0.76,
-    "profit_factor": 7.11,
-    "dasar": "sampel kecil (3 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 2,
+    "win_rate": 50.0,
+    "rata_r": 1.17,
+    "profit_factor": 7.77,
+    "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "SAMPING": {
     "status": "aktif",
@@ -5521,14 +5906,14 @@
     "dasar": "sampel kecil (8 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 68,
-    "win_rate": 33.8,
-    "rata_r": 0.08,
+    "n": 67,
+    "win_rate": 34.3,
+    "rata_r": 0.09,
     "profit_factor": 1.12
    },
    "forward": {
     "selesai": 8,
-    "terbuka": 0,
+    "terbuka": 2,
     "win_rate": 12.5,
     "rata_r": -0.57
    },
@@ -5594,21 +5979,21 @@
    },
    "TURUN": {
     "status": "hati",
-    "n": 2,
-    "win_rate": 50.0,
-    "rata_r": -0.52,
-    "profit_factor": 0.06,
-    "dasar": "sampel kecil (2 trade) — memakai hasil 12 bulan keseluruhan"
+    "n": 4,
+    "win_rate": 25.0,
+    "rata_r": -0.68,
+    "profit_factor": 0.02,
+    "dasar": "sampel kecil (4 trade) — memakai hasil 12 bulan keseluruhan"
    },
    "12_bulan": {
-    "n": 28,
-    "win_rate": 32.1,
-    "rata_r": -0.03,
-    "profit_factor": 1.24
+    "n": 30,
+    "win_rate": 30.0,
+    "rata_r": -0.09,
+    "profit_factor": 1.07
    },
    "forward": {
     "selesai": 9,
-    "terbuka": 0,
+    "terbuka": 2,
     "win_rate": 11.1,
     "rata_r": -0.44
    },
@@ -5617,25 +6002,25 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.16,
-     "n_latih": 25,
-     "uji_r": -0.03,
+     "latih_r": 0.13,
+     "n_latih": 26,
+     "uji_r": -0.04,
      "n_uji": 6
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.22,
-      "n_latih": 19,
-      "uji_r": 0.12,
+      "latih_r": 0.18,
+      "n_latih": 20,
+      "uji_r": 0.11,
       "n_uji": 5
      },
      {
       "batas": 80,
       "latih_r": 0.42,
       "n_latih": 11,
-      "uji_r": 0.28,
-      "n_uji": 4
+      "uji_r": 0.11,
+      "n_uji": 5
      },
      {
       "batas": 85,
@@ -5693,38 +6078,38 @@
     "dasar": {
      "batas": 70,
      "latih_r": 0.41,
-     "n_latih": 101,
-     "uji_r": -0.2,
-     "n_uji": 28
+     "n_latih": 103,
+     "uji_r": -0.23,
+     "n_uji": 26
     },
     "kandidat": [
      {
       "batas": 75,
       "latih_r": 0.25,
-      "n_latih": 91,
-      "uji_r": -0.3,
-      "n_uji": 26
+      "n_latih": 93,
+      "uji_r": -0.35,
+      "n_uji": 24
      },
      {
       "batas": 80,
       "latih_r": 0.33,
-      "n_latih": 79,
-      "uji_r": -0.22,
-      "n_uji": 21
+      "n_latih": 81,
+      "uji_r": -0.28,
+      "n_uji": 19
      },
      {
       "batas": 85,
-      "latih_r": -0.52,
-      "n_latih": 48,
-      "uji_r": -0.2,
-      "n_uji": 13
+      "latih_r": -0.49,
+      "n_latih": 50,
+      "uji_r": -0.29,
+      "n_uji": 11
      },
      {
       "batas": 90,
-      "latih_r": -0.53,
-      "n_latih": 47,
-      "uji_r": -0.2,
-      "n_uji": 13
+      "latih_r": -0.49,
+      "n_latih": 49,
+      "uji_r": -0.29,
+      "n_uji": 11
      }
     ]
    }
@@ -5767,39 +6152,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 2.51,
-     "n_latih": 29,
-     "uji_r": -0.23,
-     "n_uji": 21
+     "latih_r": 2.4,
+     "n_latih": 30,
+     "uji_r": -0.19,
+     "n_uji": 20
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 2.48,
-      "n_latih": 19,
-      "uji_r": -0.38,
-      "n_uji": 18
+      "latih_r": 2.3,
+      "n_latih": 20,
+      "uji_r": -0.34,
+      "n_uji": 17
      },
      {
       "batas": 80,
-      "latih_r": 3.44,
-      "n_latih": 14,
-      "uji_r": -0.24,
-      "n_uji": 15
+      "latih_r": 3.14,
+      "n_latih": 15,
+      "uji_r": -0.19,
+      "n_uji": 14
      },
      {
       "batas": 85,
-      "latih_r": 0.15,
-      "n_latih": 3,
-      "uji_r": -0.38,
-      "n_uji": 8
+      "latih_r": -0.15,
+      "n_latih": 4,
+      "uji_r": -0.29,
+      "n_uji": 7
      },
      {
       "batas": 90,
-      "latih_r": 0.15,
-      "n_latih": 3,
-      "uji_r": -0.38,
-      "n_uji": 8
+      "latih_r": -0.15,
+      "n_latih": 4,
+      "uji_r": -0.29,
+      "n_uji": 7
      }
     ]
    }
@@ -5842,39 +6227,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 1.54,
-     "n_latih": 52,
-     "uji_r": 0.01,
-     "n_uji": 16
+     "latih_r": 1.5,
+     "n_latih": 54,
+     "uji_r": 0.02,
+     "n_uji": 13
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 1.68,
-      "n_latih": 48,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 1.63,
+      "n_latih": 50,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 80,
-      "latih_r": 1.64,
-      "n_latih": 37,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 1.58,
+      "n_latih": 39,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 85,
-      "latih_r": 1.1,
-      "n_latih": 32,
-      "uji_r": 0.01,
-      "n_uji": 16
+      "latih_r": 1.01,
+      "n_latih": 35,
+      "uji_r": 0.02,
+      "n_uji": 13
      },
      {
       "batas": 90,
-      "latih_r": 0.96,
-      "n_latih": 27,
-      "uji_r": -0.11,
-      "n_uji": 12
+      "latih_r": 0.86,
+      "n_latih": 30,
+      "uji_r": -0.13,
+      "n_uji": 9
      }
     ]
    }
@@ -5917,39 +6302,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.46,
-     "n_latih": 44,
-     "uji_r": -0.01,
-     "n_uji": 24
+     "latih_r": 0.35,
+     "n_latih": 50,
+     "uji_r": 0.14,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.46,
-      "n_latih": 44,
-      "uji_r": -0.01,
-      "n_uji": 24
+      "latih_r": 0.35,
+      "n_latih": 50,
+      "uji_r": 0.14,
+      "n_uji": 18
      },
      {
       "batas": 80,
-      "latih_r": 0.48,
-      "n_latih": 43,
-      "uji_r": -0.02,
-      "n_uji": 23
+      "latih_r": 0.37,
+      "n_latih": 49,
+      "uji_r": 0.14,
+      "n_uji": 17
      },
      {
       "batas": 85,
-      "latih_r": 0.56,
-      "n_latih": 39,
-      "uji_r": 0.05,
-      "n_uji": 21
+      "latih_r": 0.42,
+      "n_latih": 45,
+      "uji_r": 0.25,
+      "n_uji": 15
      },
      {
       "batas": 90,
-      "latih_r": 0.56,
-      "n_latih": 31,
-      "uji_r": 0.17,
-      "n_uji": 18
+      "latih_r": 0.42,
+      "n_latih": 36,
+      "uji_r": 0.41,
+      "n_uji": 13
      }
     ]
    }
@@ -5988,7 +6373,7 @@
    },
    "forward": {
     "selesai": 5,
-    "terbuka": 0,
+    "terbuka": 1,
     "win_rate": 20.0,
     "rata_r": -0.24
    },
@@ -6072,18 +6457,18 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.26,
-     "n_latih": 72,
-     "uji_r": 0.03,
-     "n_uji": 6
+     "latih_r": 0.25,
+     "n_latih": 73,
+     "uji_r": 0.14,
+     "n_uji": 5
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.25,
-      "n_latih": 64,
-      "uji_r": 0.03,
-      "n_uji": 6
+      "latih_r": 0.23,
+      "n_latih": 65,
+      "uji_r": 0.14,
+      "n_uji": 5
      },
      {
       "batas": 80,
@@ -6144,42 +6529,42 @@
    "forward": null,
    "siap_beli": {
     "siap_min": 85,
-    "alasan": "skor ≥ 85 memperbaiki rata R dari +1.37 → +1.65 (latih, 50 trade) dan +0.01 → +0.20 (uji 4 bulan terakhir, 17 trade)",
+    "alasan": "skor ≥ 85 memperbaiki rata R dari +1.31 → +1.58 (latih, 48 trade) dan +0.05 → +0.26 (uji 4 bulan terakhir, 15 trade)",
     "dasar": {
      "batas": 70,
-     "latih_r": 1.37,
-     "n_latih": 73,
-     "uji_r": 0.01,
-     "n_uji": 20
+     "latih_r": 1.31,
+     "n_latih": 71,
+     "uji_r": 0.05,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 1.44,
-      "n_latih": 64,
-      "uji_r": 0.01,
-      "n_uji": 20
-     },
-     {
-      "batas": 80,
-      "latih_r": 1.6,
-      "n_latih": 51,
-      "uji_r": 0.13,
+      "latih_r": 1.37,
+      "n_latih": 62,
+      "uji_r": 0.05,
       "n_uji": 18
      },
      {
+      "batas": 80,
+      "latih_r": 1.52,
+      "n_latih": 49,
+      "uji_r": 0.18,
+      "n_uji": 16
+     },
+     {
       "batas": 85,
-      "latih_r": 1.65,
-      "n_latih": 50,
-      "uji_r": 0.2,
-      "n_uji": 17
+      "latih_r": 1.58,
+      "n_latih": 48,
+      "uji_r": 0.26,
+      "n_uji": 15
      },
      {
       "batas": 90,
-      "latih_r": 1.54,
-      "n_latih": 47,
-      "uji_r": 0.25,
-      "n_uji": 12
+      "latih_r": 1.46,
+      "n_latih": 45,
+      "uji_r": 0.36,
+      "n_uji": 10
      }
     ]
    }
@@ -6222,39 +6607,39 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 0.55,
-     "n_latih": 32,
-     "uji_r": -0.06,
-     "n_uji": 24
+     "latih_r": 0.45,
+     "n_latih": 36,
+     "uji_r": -0.01,
+     "n_uji": 20
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.55,
-      "n_latih": 32,
-      "uji_r": -0.06,
-      "n_uji": 24
-     },
-     {
-      "batas": 80,
-      "latih_r": 0.49,
-      "n_latih": 30,
-      "uji_r": 0.02,
-      "n_uji": 21
-     },
-     {
-      "batas": 85,
-      "latih_r": 0.5,
-      "n_latih": 29,
-      "uji_r": 0.08,
+      "latih_r": 0.45,
+      "n_latih": 36,
+      "uji_r": -0.01,
       "n_uji": 20
      },
      {
-      "batas": 90,
-      "latih_r": 0.41,
-      "n_latih": 24,
-      "uji_r": 0.01,
+      "batas": 80,
+      "latih_r": 0.39,
+      "n_latih": 34,
+      "uji_r": 0.09,
       "n_uji": 17
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.4,
+      "n_latih": 33,
+      "uji_r": 0.18,
+      "n_uji": 16
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.31,
+      "n_latih": 28,
+      "uji_r": 0.11,
+      "n_uji": 13
      }
     ]
    }
@@ -6297,52 +6682,52 @@
     "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
     "dasar": {
      "batas": 70,
-     "latih_r": 1.01,
-     "n_latih": 47,
-     "uji_r": -0.22,
-     "n_uji": 19
+     "latih_r": 0.97,
+     "n_latih": 48,
+     "uji_r": -0.17,
+     "n_uji": 18
     },
     "kandidat": [
      {
       "batas": 75,
-      "latih_r": 0.43,
-      "n_latih": 39,
-      "uji_r": -0.39,
-      "n_uji": 17
+      "latih_r": 0.4,
+      "n_latih": 40,
+      "uji_r": -0.35,
+      "n_uji": 16
      },
      {
       "batas": 80,
-      "latih_r": 0.72,
-      "n_latih": 31,
-      "uji_r": -0.25,
-      "n_uji": 14
+      "latih_r": 0.66,
+      "n_latih": 32,
+      "uji_r": -0.19,
+      "n_uji": 13
      },
      {
       "batas": 85,
       "latih_r": -0.97,
-      "n_latih": 11,
-      "uji_r": -0.38,
-      "n_uji": 8
+      "n_latih": 12,
+      "uji_r": -0.29,
+      "n_uji": 7
      },
      {
       "batas": 90,
       "latih_r": -1.04,
-      "n_latih": 10,
-      "uji_r": -0.38,
-      "n_uji": 8
+      "n_latih": 11,
+      "uji_r": -0.29,
+      "n_uji": 7
      }
     ]
    }
   }
  },
  "situasi_kini": {
-  "tanggal": "2026-12-18",
-  "ihsg": "TURUN",
+  "tanggal": "2026-12-23",
+  "ihsg": "SAMPING",
   "breadth": "SEMPIT",
   "vol": "BERGEJOLAK",
   "bulan": "AKHIR",
   "laporan": "BIASA",
-  "hari": "JUMAT",
-  "breadth_pct": 22.3
+  "hari": "RABU",
+  "breadth_pct": 24.3
  }
 }
