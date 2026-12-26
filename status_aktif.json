@@ -2506,6 +2506,114 @@
    "aktif": false,
    "duplikat_dengan": null
   },
+  "n_ai_kepemimpinan_volume_kering_tre": {
+   "jenis": "eksperimen",
+   "akar": "b_ftt",
+   "profil_keluar": "b_ftt",
+   "basis": "b_ftt",
+   "independen": false,
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "pernah_aktif": false,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-12-23",
+    "akhir_backtest": "2026-12-23",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 114,
+   "r6": -0.06090010440682825,
+   "stress6": -0.15085444825815789,
+   "stress_pf6": 0.62,
+   "n6_12": 170,
+   "r6_12": -0.48116007819118617,
+   "stress6_12": -0.5580249212484285,
+   "stress_pf6_12": 0.11,
+   "n12_24": 520,
+   "r12_24": 0.3713146404585678,
+   "stress12_24": 0.28311683668296933,
+   "stress_pf12_24": 2.31,
+   "n12": 284,
+   "r12": -0.31246417322140885,
+   "stress12": -0.3945832525128971,
+   "stress_pf12": 0.24,
+   "n24": 804,
+   "r24": 0.12978083065121276,
+   "stress24": 0.043730238011792655,
+   "stress_pf24": 1.28,
+   "suara": [
+    false,
+    false,
+    true,
+    false
+   ],
+   "jumlah_suara": 1,
+   "aktif": false,
+   "duplikat_dengan": null
+  },
+  "n_ai_recovery_high_value_transaksi": {
+   "jenis": "eksperimen",
+   "akar": "b_aseng",
+   "profil_keluar": "b_aseng",
+   "basis": "b_aseng",
+   "independen": false,
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2",
+   "pernah_aktif": false,
+   "n_forward": 0,
+   "r_forward": null,
+   "forward_siklus": {
+    "kunci": "2026-12-23",
+    "akhir_backtest": "2026-12-23",
+    "terakhir_selesai": null,
+    "evaluasi_penutupan": null,
+    "progres": {
+     "n": 0,
+     "r": null
+    },
+    "penilaian": {
+     "n": 0,
+     "r": null
+    }
+   },
+   "n6": 0,
+   "r6": null,
+   "stress6": null,
+   "stress_pf6": null,
+   "n6_12": 0,
+   "r6_12": null,
+   "stress6_12": null,
+   "stress_pf6_12": null,
+   "n12_24": 0,
+   "r12_24": null,
+   "stress12_24": null,
+   "stress_pf12_24": null,
+   "n12": 0,
+   "r12": null,
+   "stress12": null,
+   "stress_pf12": null,
+   "n24": 0,
+   "r24": null,
+   "stress24": null,
+   "stress_pf24": null,
+   "suara": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "jumlah_suara": 0,
+   "aktif": false,
+   "duplikat_dengan": null
+  },
   "o_sw_kor_hari_jumat": {
    "jenis": "varian",
    "akar": "b_sw_kor",

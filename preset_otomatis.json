@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25",
+ "diperbarui": "2026-12-26",
  "data_sampai": "2026-12-23",
  "situasi_kini": {
   "tanggal": "2026-12-23",
@@ -3815,6 +3815,203 @@
     "win_rate": 23.5,
     "rata_r": -0.44,
     "profit_factor": 0.34
+   }
+  },
+  {
+   "id": "n_ai_kepemimpinan_volume_kering_tre",
+   "jenis": "eksperimen",
+   "induk": "b_ftt",
+   "basis": "b_ftt",
+   "independen": false,
+   "nama": "Eksperimen · Kepemimpinan Volume Kering Tren Kuat",
+   "ihsg": null,
+   "aturan_keluar": "SL support 20 hari · TP R:R 3",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "ma20",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "ma50",
+     "op": ">",
+     "kananMetrik": "ma150"
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma20"
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "chg",
+     "op": "<=",
+     "kananNilai": 4
+    },
+    {
+     "kiri": "volRasio",
+     "op": "<=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "rsi",
+     "op": ">=",
+     "kananNilai": 55
+    }
+   ],
+   "syarat": "Saham dalam tren kuat yang naik dengan volume di bawah rata-rata menunjukkan kenaikan organik tanpa hype, lebih sustainable.",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 35 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.34R)",
+   "dibuat": "2026-12-23",
+   "uji": {
+    "id": "n_ai_kepemimpinan_volume_kering_tre",
+    "nama": "Eksperimen · Kepemimpinan Volume Kering Tren Kuat",
+    "logika": "Saham dalam tren kuat yang naik dengan volume di bawah rata-rata menunjukkan kenaikan organik tanpa hype, lebih sustainable.",
+    "induk": "b_ftt",
+    "ihsg": null,
+    "n_latih": 109,
+    "r_latih": -0.25,
+    "n_uji": 35,
+    "r_uji": -0.47,
+    "r_uji_paruh1": -0.5,
+    "r_uji_paruh2": -0.11,
+    "win_uji": 20.0,
+    "r_acak_uji": -0.34,
+    "tumpang_tindih": 0.26,
+    "lolos": false,
+    "alasan_gagal": [
+     "trade uji 35 < 60",
+     "rata R uji tidak positif",
+     "tidak positif di kedua paruh uji",
+     "rata R latih tidak positif",
+     "tidak cukup unggul dari pilihan acak (-0.34R)"
+    ]
+   },
+   "backtest_12_bulan": {
+    "n": 144,
+    "win_rate": 19.4,
+    "rata_r": -0.3,
+    "profit_factor": 0.28
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 144,
+    "win_rate": 19.4,
+    "rata_r": -0.3,
+    "profit_factor": 0.28
+   }
+  },
+  {
+   "id": "n_ai_recovery_high_value_transaksi",
+   "jenis": "eksperimen",
+   "induk": "b_aseng",
+   "basis": "b_aseng",
+   "independen": false,
+   "nama": "Eksperimen · Recovery High Value Transaksi",
+   "ihsg": null,
+   "aturan_keluar": "SL bawah MA20 · TP R:R 2",
+   "kondisi": [
+    {
+     "kiri": "harga",
+     "op": ">=",
+     "kananNilai": 100
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 5
+    },
+    {
+     "kiri": "mcap",
+     "op": ">=",
+     "kananNilai": 1
+    },
+    {
+     "kiri": "rsi",
+     "op": "<=",
+     "kananNilai": 45
+    },
+    {
+     "kiri": "chg",
+     "op": ">=",
+     "kananNilai": 2
+    },
+    {
+     "kiri": "nilaiAvg20",
+     "op": ">=",
+     "kananNilai": 15
+    },
+    {
+     "kiri": "valRasio5",
+     "op": ">=",
+     "kananNilai": 2
+    },
+    {
+     "kiri": "harga",
+     "op": ">",
+     "kananMetrik": "ma50"
+    },
+    {
+     "kiri": "posTutup",
+     "op": ">=",
+     "kananNilai": 70
+    }
+   ],
+   "syarat": "Pantulan dari oversold dengan nilai transaksi besar menandakan institusi masuk agresif di harga value.",
+   "alasan": "Eksperimen Nonaktif untuk paper/forward; trade uji 0 < 60; rata R uji tidak positif; tidak positif di kedua paruh uji; rata R latih tidak positif; tidak cukup unggul dari pilihan acak (-0.35R)",
+   "dibuat": "2026-12-23",
+   "uji": {
+    "id": "n_ai_recovery_high_value_transaksi",
+    "nama": "Eksperimen · Recovery High Value Transaksi",
+    "logika": "Pantulan dari oversold dengan nilai transaksi besar menandakan institusi masuk agresif di harga value.",
+    "induk": "b_aseng",
+    "ihsg": null,
+    "n_latih": 1,
+    "r_latih": -1.18,
+    "n_uji": 0,
+    "r_uji": null,
+    "r_uji_paruh1": null,
+    "r_uji_paruh2": null,
+    "win_uji": null,
+    "r_acak_uji": -0.35,
+    "tumpang_tindih": 0.0,
+    "lolos": false,
+    "alasan_gagal": [
+     "trade uji 0 < 60",
+     "rata R uji tidak positif",
+     "tidak positif di kedua paruh uji",
+     "rata R latih tidak positif",
+     "tidak cukup unggul dari pilihan acak (-0.35R)"
+    ]
+   },
+   "backtest_12_bulan": {
+    "n": 1,
+    "win_rate": 0.0,
+    "rata_r": -1.18,
+    "profit_factor": 0.0
+   },
+   "backtest_12_bulan_kondisi": {
+    "n": 1,
+    "win_rate": 0.0,
+    "rata_r": -1.18,
+    "profit_factor": 0.0
    }
   },
   {

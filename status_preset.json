@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25",
+ "diperbarui": "2026-12-26",
  "data_sampai": "2026-12-23",
  "ihsg_sekarang": "SAMPING",
  "keterangan": "Status preset per kondisi IHSG dari backtest 12 bulan (maks 2 saham/hari, skor v2). aktif = layak dipakai; hati = pakai dengan ukuran posisi kecil; istirahat = historis rugi. Hanya label pengingat: preset tetap bisa dipakai.",
@@ -3690,6 +3690,156 @@
       "n_latih": 14,
       "uji_r": -0.64,
       "n_uji": 3
+     }
+    ]
+   }
+  },
+  "n_ai_kepemimpinan_volume_kering_tre": {
+   "nama": "Eksperimen · Kepemimpinan Volume Kering Tren Kuat",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 50,
+    "win_rate": 20.0,
+    "rata_r": -0.31,
+    "profit_factor": 0.25,
+    "dasar": "50 trade saat IHSG uptrend"
+   },
+   "SAMPING": {
+    "status": "hati",
+    "n": 47,
+    "win_rate": 17.0,
+    "rata_r": -0.18,
+    "profit_factor": 0.44,
+    "dasar": "47 trade saat IHSG sideways"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 47,
+    "win_rate": 21.3,
+    "rata_r": -0.41,
+    "profit_factor": 0.18,
+    "dasar": "47 trade saat IHSG downtrend"
+   },
+   "12_bulan": {
+    "n": 144,
+    "win_rate": 19.4,
+    "rata_r": -0.3,
+    "profit_factor": 0.28
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": 0.24,
+     "n_latih": 281,
+     "uji_r": -0.45,
+     "n_uji": 28
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": 0.23,
+      "n_latih": 267,
+      "uji_r": -0.45,
+      "n_uji": 28
+     },
+     {
+      "batas": 80,
+      "latih_r": 0.3,
+      "n_latih": 224,
+      "uji_r": -0.32,
+      "n_uji": 19
+     },
+     {
+      "batas": 85,
+      "latih_r": 0.29,
+      "n_latih": 192,
+      "uji_r": -0.32,
+      "n_uji": 16
+     },
+     {
+      "batas": 90,
+      "latih_r": 0.26,
+      "n_latih": 165,
+      "uji_r": -0.12,
+      "n_uji": 10
+     }
+    ]
+   }
+  },
+  "n_ai_recovery_high_value_transaksi": {
+   "nama": "Eksperimen · Recovery High Value Transaksi",
+   "NAIK": {
+    "status": "istirahat",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "SAMPING": {
+    "status": "istirahat",
+    "n": 1,
+    "win_rate": 0.0,
+    "rata_r": -1.18,
+    "profit_factor": 0.0,
+    "dasar": "sampel kecil (1 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "TURUN": {
+    "status": "istirahat",
+    "n": 0,
+    "win_rate": null,
+    "rata_r": null,
+    "profit_factor": null,
+    "dasar": "sampel kecil (0 trade) — memakai hasil 12 bulan keseluruhan"
+   },
+   "12_bulan": {
+    "n": 1,
+    "win_rate": 0.0,
+    "rata_r": -1.18,
+    "profit_factor": 0.0
+   },
+   "forward": null,
+   "siap_beli": {
+    "siap_min": 70,
+    "alasan": "tetap 70 — batas lebih tinggi tidak terbukti lebih baik di data latih dan data uji",
+    "dasar": {
+     "batas": 70,
+     "latih_r": null,
+     "n_latih": 0,
+     "uji_r": null,
+     "n_uji": 0
+    },
+    "kandidat": [
+     {
+      "batas": 75,
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
+     },
+     {
+      "batas": 80,
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
+     },
+     {
+      "batas": 85,
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
+     },
+     {
+      "batas": 90,
+      "latih_r": null,
+      "n_latih": 0,
+      "uji_r": null,
+      "n_uji": 0
      }
     ]
    }
