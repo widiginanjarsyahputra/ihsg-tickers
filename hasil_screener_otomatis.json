@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-23",
+ "data_sampai": "2026-12-28",
  "ihsg": "Sideways",
- "cakupan": 300,
+ "cakupan": 299,
  "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 24.3,
+ "breadth_pct": 24.7,
  "vol": "NORMAL",
  "dd25": 3,
  "zona_distribusi": "normal",
@@ -9495,11 +9495,21 @@
    },
    "kandidat": [
     {
-     "kode": "AMMN",
-     "skor": 62,
-     "close": 3560.0,
-     "sl": 3120.0,
-     "tp": 4880.0,
+     "kode": "TPIA",
+     "skor": 72,
+     "close": 1290.0,
+     "sl": 1105.0,
+     "tp": 1845.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "RAJA",
+     "skor": 55,
+     "close": 426.0,
+     "sl": 392.0,
+     "tp": 530.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
@@ -12579,11 +12589,21 @@
    },
    "kandidat": [
     {
-     "kode": "AMMN",
-     "skor": 62,
-     "close": 3560.0,
-     "sl": 3120.0,
-     "tp": 4880.0,
+     "kode": "TPIA",
+     "skor": 72,
+     "close": 1290.0,
+     "sl": 1105.0,
+     "tp": 1845.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    },
+    {
+     "kode": "RAJA",
+     "skor": 55,
+     "close": 426.0,
+     "sl": 392.0,
+     "tp": 530.0,
      "label": "PANTAU",
      "prioritas": false,
      "siap_ai": false
