@@ -1,15 +1,15 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-28",
+ "data_sampai": "2026-12-29",
  "ihsg": "Sideways",
  "cakupan": 299,
  "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 24.7,
+ "breadth_pct": 22.1,
  "vol": "NORMAL",
- "dd25": 3,
- "zona_distribusi": "normal",
+ "dd25": 4,
+ "zona_distribusi": "waspada",
  "sektor": [],
  "preset": [
   {
@@ -9493,28 +9493,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-23"
    },
-   "kandidat": [
-    {
-     "kode": "TPIA",
-     "skor": 72,
-     "close": 1290.0,
-     "sl": 1105.0,
-     "tp": 1845.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    },
-    {
-     "kode": "RAJA",
-     "skor": 55,
-     "close": 426.0,
-     "sl": 392.0,
-     "tp": 530.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "o_golden_cross_dasar_vol_normal",
@@ -12587,28 +12566,7 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-23"
    },
-   "kandidat": [
-    {
-     "kode": "TPIA",
-     "skor": 72,
-     "close": 1290.0,
-     "sl": 1105.0,
-     "tp": 1845.0,
-     "label": "SIAP",
-     "prioritas": false,
-     "siap_ai": true
-    },
-    {
-     "kode": "RAJA",
-     "skor": 55,
-     "close": 426.0,
-     "sl": 392.0,
-     "tp": 530.0,
-     "label": "PANTAU",
-     "prioritas": false,
-     "siap_ai": false
-    }
-   ]
+   "kandidat": []
   },
   {
    "id": "p_golden_cross_momentum",
@@ -12835,7 +12793,18 @@
     "duplikat_dengan": null,
     "data_sampai": "2026-12-23"
    },
-   "kandidat": []
+   "kandidat": [
+    {
+     "kode": "SMSM",
+     "skor": 72,
+     "close": 1720.0,
+     "sl": 1645.0,
+     "tp": 2020.0,
+     "label": "SIAP",
+     "prioritas": false,
+     "siap_ai": true
+    }
+   ]
   },
   {
    "id": "p_ftt_momentum70_ihsg",
