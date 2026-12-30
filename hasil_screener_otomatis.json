@@ -1,12 +1,12 @@
 {
  "versi": 2,
- "data_sampai": "2026-12-29",
+ "data_sampai": "2026-12-30",
  "ihsg": "Sideways",
- "cakupan": 299,
+ "cakupan": 298,
  "total": 300,
  "status_valid": true,
  "alasan": null,
- "breadth_pct": 22.1,
+ "breadth_pct": 22.8,
  "vol": "NORMAL",
  "dd25": 4,
  "zona_distribusi": "waspada",
@@ -12795,11 +12795,11 @@
    },
    "kandidat": [
     {
-     "kode": "SMSM",
-     "skor": 72,
-     "close": 1720.0,
-     "sl": 1645.0,
-     "tp": 2020.0,
+     "kode": "BINA",
+     "skor": 75,
+     "close": 4400.0,
+     "sl": 3740.0,
+     "tp": 7050.0,
      "label": "SIAP",
      "prioritas": false,
      "siap_ai": true
